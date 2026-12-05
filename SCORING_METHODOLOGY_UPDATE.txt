@@ -1,0 +1,73 @@
+SAFEROUTE ROUTE INDICATOR UPDATE
+================================
+
+What changed
+------------
+1. Emergency accessibility is now distance-sensitive. The previous method gave
+   full marks whenever every sample point had any facility within 5 km. That
+   binary coverage rule has been replaced.
+
+2. Ten evenly spaced points are sampled along each route. At each point, SafeRoute
+   finds the nearest hospital, police station and fire station from the currently
+   loaded Geoapify results. Each nearest distance is converted to a score:
+
+       0-500 m       = 100
+       501-1,000 m   = 90
+       1,001-2,000 m = 75
+       2,001-3,000 m = 60
+       3,001-4,000 m = 45
+       4,001-5,000 m = 30
+       >5,000 m/no result = 0
+
+   The 10 point scores are averaged per category. Category weights:
+       Hospitals 40%, Police 35%, Fire stations 25%.
+
+3. Current Open-Meteo weather is fetched at route start, middle and end for
+   every route alternative. A transparent rule-based weather hazard index uses
+   WMO weather condition codes, current precipitation, wind speed and next-hour
+   precipitation probability. Weather score = 100 - average hazard points,
+   bounded from 0 to 100. It is a situational heuristic, not an ML prediction.
+
+4. The displayed Available-Evidence Indicator combines only currently available
+   scored factors using the existing framework weights:
+       Weather 15%, Emergency accessibility 15%.
+   Missing/unverified factors are excluded and the remaining weights are
+   normalized. The card reports the portion of the original framework represented.
+   If only weather and emergency access are present, the indicator represents
+   30% of the full framework, normalized across those two factors.
+
+What is deliberately NOT scored yet
+-----------------------------------
+- Crime (30%): the current crime data is aggregated and is not verified at
+  route/road-segment level. It must not be assigned to a route by guessing.
+- Accident risk (25%): historical geocoded records include provisional,
+  unverified coordinates. Isolation Forest anomaly labels are not accident
+  probabilities or validated risk predictions. Official blackspots and ML
+  records remain visible as supporting evidence, not silently converted into
+  a false probability.
+- Traffic (15%): there is no live traffic feed. OSRM route duration is an
+  estimate and must not be presented as live congestion data.
+
+Important
+---------
+- Geoapify results can be incomplete and depend on provider coverage.
+- Distance is straight-line proximity to a facility, not road-network travel
+  distance or emergency response time.
+- Weather changes rapidly; the score is only a snapshot.
+- The available-evidence indicator is NOT an official or validated safety
+  rating and must not be used as an emergency guarantee.
+- ML remains an unsupervised historical-pattern tool and is not included in
+  the numeric route indicator.
+
+Python libraries
+----------------
+The project retains ml_service/requirements.txt and the trained model artifact.
+The Windows .venv folder is intentionally not included in this portable ZIP:
+virtual environments contain machine-specific paths. When extracting this ZIP
+OVER the existing SafeRoute folder without deleting it, your existing
+ml_service/.venv and installed packages remain in place. If you deleted or
+replaced that .venv, recreate it and run:
+    py -m venv .venv
+    .venv\Scripts\python.exe -m pip install -r requirements.txt
+Then start:
+    .venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 8001

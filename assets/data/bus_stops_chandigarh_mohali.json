@@ -1,0 +1,80 @@
+{
+  "name": "FeMnexus Chandigarh-Mohali bus stop local reference set",
+  "source": "OpenStreetMap features independently cross-checked against Mapcarta feature pages",
+  "license": "OpenStreetMap data is available under ODbL; attribute OpenStreetMap contributors.",
+  "coverage": "9 verified reference stops only. This is not a complete citywide stop inventory. Stops are displayed only when within 3 km of the selected route.",
+  "records": [
+    {
+      "id": "node/4336755819",
+      "name": "CTU Local Bus Stop",
+      "lat": 30.73674,
+      "lon": 76.77802,
+      "area": "Chandigarh, Sector 17",
+      "osm_url": "https://www.openstreetmap.org/node/4336755819"
+    },
+    {
+      "id": "node/10050998634",
+      "name": "Sector 8-17",
+      "lat": 30.69937,
+      "lon": 76.83964,
+      "area": "Panchkula edge / Chandigarh tricity",
+      "osm_url": "https://www.openstreetmap.org/node/10050998634"
+    },
+    {
+      "id": "node/10050939906",
+      "name": "Sector 17-8",
+      "lat": 30.69929,
+      "lon": 76.83943,
+      "area": "Panchkula edge / Chandigarh tricity",
+      "osm_url": "https://www.openstreetmap.org/node/10050939906"
+    },
+    {
+      "id": "node/1763327717",
+      "name": "Phase-XI",
+      "lat": 30.67826,
+      "lon": 76.748,
+      "area": "Mohali, Phase XI",
+      "osm_url": "https://www.openstreetmap.org/node/1763327717"
+    },
+    {
+      "id": "node/11053559568",
+      "name": "PGI",
+      "lat": 30.76002,
+      "lon": 76.77529,
+      "area": "Chandigarh, PGI",
+      "osm_url": "https://www.openstreetmap.org/node/11053559568"
+    },
+    {
+      "id": "node/11053565187",
+      "name": "37/38 Bus Stop",
+      "lat": 30.74187,
+      "lon": 76.74869,
+      "area": "Chandigarh, Sector 37/38",
+      "osm_url": "https://www.openstreetmap.org/node/11053565187"
+    },
+    {
+      "id": "node/5761967091",
+      "name": "Sas Nagar",
+      "lat": 30.69044,
+      "lon": 76.71162,
+      "area": "Mohali, SAS Nagar",
+      "osm_url": "https://www.openstreetmap.org/node/5761967091"
+    },
+    {
+      "id": "node/1041047045",
+      "name": "Bus Stop, Sector 34-A",
+      "lat": 30.72475,
+      "lon": 76.76606,
+      "area": "Chandigarh, Sector 34-A",
+      "osm_url": "https://www.openstreetmap.org/node/1041047045"
+    },
+    {
+      "id": "node/4306384689",
+      "name": "Sector 43-44 Road",
+      "lat": 30.71537,
+      "lon": 76.7505,
+      "area": "Chandigarh, Sector 43/44",
+      "osm_url": "https://www.openstreetmap.org/node/4306384689"
+    }
+  ]
+}

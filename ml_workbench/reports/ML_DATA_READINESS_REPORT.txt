@@ -1,0 +1,28 @@
+SAFEROUTE — ML DATA READINESS REVIEW
+Generated from the supplied integrated project datasets.
+
+1. ACCIDENT DATA
+- 1,309 FIR records across 2020–2026.
+- Year counts: {'2020': 158, '2021': 209, '2022': 240, '2023': 182, '2024': 170, '2025': 191, '2026': 159}
+- Missing location: 239 records.
+- Missing FIR sections: 189 records.
+- Missing time: 76 records.
+- These are reported accident FIR events. No matched non-accident time/location observations or exposure denominator are included.
+- Therefore these records can support descriptive analysis and incident-location analysis after careful geocoding, but cannot alone train a valid route/sector accident probability model.
+
+2. CRIME DATA
+- 72 category-year rows: 12 categories × 6 financial years.
+- Geographic level: Chandigarh city/UT aggregate.
+- Six annual observations are not sufficient for a defensible supervised time-series or sector-level risk model.
+- Do not distribute city-wide totals across sectors or treat absent sector records as zero.
+
+3. MODEL TRAINING DECISION
+No predictive model has been trained in this stage. Training a classifier on invented labels, treating all FIRs as positive and missing locations as negative, or using city-wide aggregates as sector labels would create misleading performance.
+
+4. NEXT DATA REQUIRED
+For accident risk: define a consistent unit such as sector × month (or road segment × month), collect both event and non-event periods, and obtain exposure/denominator data (traffic volume, road length, observation duration, or another defensible measure). Define a target from verified outcomes.
+For crime risk: obtain monthly/quarterly police-station or locality aggregates with consistent geography and, ideally, population/footfall/exposure. Confirm whether the geographic unit is a police-station jurisdiction or a sector.
+For model comparison: after labelled rows exist, compare Logistic Regression, Random Forest, and XGBoost using a stratified/time-aware holdout as appropriate. Report precision, recall, F1, ROC-AUC (only when defined), confusion matrix, and class balance.
+
+5. SAFEROUTE UI
+Keep the current transparent heuristic clearly labelled as a heuristic until a trained, validated model is genuinely available.

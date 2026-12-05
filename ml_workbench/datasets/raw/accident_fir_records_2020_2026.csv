@@ -1,0 +1,1310 @@
+﻿year,record_serial_no,police_station_as_reported,fir_number,accident_date,fir_sections_as_reported,accident_time_range_as_reported,accident_location_as_reported,victim_count_recorded,source_report,data_period_status,possible_duplicate_fir
+2020,1,CENTRAL SECTOR 17,0006,2020-01-06,279;337,23:20 to 00:10,KIRAN CINEMA LIGHT POINT SECTOR 22 CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,2,CENTRAL SECTOR 17,0022,2020-02-02,279,12:30 to 12:40,SECTOR 23 C CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,3,CENTRAL SECTOR 17,0043,2020-03-12,,10:33 to 23:20,22/23 Light point Chandiharh,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,4,CENTRAL SECTOR 17,0123,2020-07-05,279;337,21:00 to 21:00,22/23 Light Point,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,5,CENTRAL SECTOR 17,0164,2020-09-18,279;337,10:15 to 10:45,In Front of Fire Brigade,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,6,CENTRAL SECTOR 17,0165,2020-09-24,279;337,07:20 to 07:20,Near Arom L/Point Sec-22,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,7,CENTRAL SECTOR 17,0172,2020-10-07,279,08:50 to 18:00,In Front of Kothi No 6/8 Sec-16-D,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,8,EAST SECTOR 26,0006,2020-01-03,279;337,00:00 to 00:00,Near Pal Dhaba Sector 27/28 Dividing Road CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,9,EAST SECTOR 26,0045,2020-03-05,279;337,12:15 to 12:15,NEAR SITLA MATA MANDIR BDC SECTOR 26,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,10,EAST SECTOR 26,0051,2020-03-16,279;337,19:15 to 19:20,SUKHNA BRIDGE NEAR RAILWAY LIGHT POINT,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,11,EAST SECTOR 26,0108,2020-05-28,279;337,13:30 to 14:00,TPT LIGHT POINT BDC SECTOR 26 CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,12,EAST SECTOR 26,0138,2020-08-09,185;279;337,21:00 to 21:05,HARI MANDIR SETOR 26,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,13,EAST SECTOR 26,0154,2020-09-10,279;337,00:00 to 00:00,TPT LIGHT POINT,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,14,EAST SECTOR 26,0164,2020-10-09,279;337,22:40 to 22:45,NEAR House No 201 NEAR KBDV L/P SECTOR 7,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,15,EAST SECTOR 26,0185,2020-12-14,279;337,23:00 to 23:00,Sector 27-28 Light Point,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,16,EAST SECTOR 26,0198,2020-12-27,279;337,18:30 to 18:45,KHALSHA LIGHT POINT SECTOR 07/26 CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,17,PS INDUSTRIAL AREA,0009,2020-01-09,279;337,20:00 to 20:42,near Beat Box Colony No 4,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,18,PS INDUSTRIAL AREA,0012,2020-01-11,279,00:00 to 23:10,,,Chandigarh Accident Report 2020,annual_report,False
+2020,19,PS INDUSTRIAL AREA,0021,2020-01-19,279;337,18:30 to 18:30,near Garcha Turn Dividing road,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,20,PS INDUSTRIAL AREA,0149,2020-07-26,279;337,00:00 to 00:00,,,Chandigarh Accident Report 2020,annual_report,False
+2020,21,PS INDUSTRIAL AREA,0161,2020-08-18,,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,22,PS INDUSTRIAL AREA,0199,2020-10-31,,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,23,PS INDUSTRIAL AREA,0202,2020-11-05,,09:30 to 09:30,Garcha Light Point,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,24,PS INDUSTRIAL AREA,0203,2020-11-06,,03:30 to 03:30,"28/29, ITI Light Point Ph-1",0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,25,PS INDUSTRIAL AREA,0220,2020-12-12,185;279,01:05 to 01:05,near CTU light point Phase 1 Industrial CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,26,MANI MAJRA,0002,2020-01-03,,06:00 to 06:10,NEAR KALAGRAM LIGTH POINT MANI MAJRA,3.0,Chandigarh Accident Report 2020,annual_report,False
+2020,27,MANI MAJRA,0006,2020-01-09,279;337,10:45 to 10:50,HNO 105 DHARSHANI BHAG,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,28,MANI MAJRA,0030,2020-02-23,279;337,21:30 to 21:32,NEAR SHIVALIK GARDEN TOWN CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,29,MANI MAJRA,0068,2020-04-18,279;337,10:45 to 10:50,"Small Chowk NAC, Mani Majra",1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,30,MANI MAJRA,0079,2020-05-08,188;279;427,17:00 to 17:00,SEALED NAKA BARRIER MANSA DEVI ROAD,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,31,MANI MAJRA,0099,2020-07-06,279;337,17:15 to 17:20,NEAR SBI ATM MOTOR MARKET CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,32,MANI MAJRA,0119,2020-08-06,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,33,MANI MAJRA,0130,2020-08-19,279;337,15:35 to 15:45,NEAR SHOP NO 365 MOTOR MARKET CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,34,MANI MAJRA,0166,2020-11-08,279;337;427,17:30 to 17:40,Near Under Bridge Chowk Mani Majra CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,35,MANI MAJRA,0173,2020-11-18,279;337,15:00 to 15:30,Near Tubewell Banbhori Mata Mandir CHANDIGARH,3.0,Chandigarh Accident Report 2020,annual_report,False
+2020,36,MANI MAJRA,0178,2020-11-25,279;337,20:00 to 20:05,NEAR POST OFFICE MOTOR MARKET CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,37,P.S.NORTH,0002,2020-01-11,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,38,P.S.NORTH,0003,2020-01-12,279;337,00:00 to 00:00,,,Chandigarh Accident Report 2020,annual_report,False
+2020,39,P.S.NORTH,0012,2020-02-01,279;337,12:15 to 12:20,2/3 10/11 CHOWK,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,40,P.S.NORTH,0013,2020-02-03,,17:29 to 17:45,SECTOR 9/10 DIVIDING ROAD,2.0,Chandigarh Accident Report 2020,annual_report,False
+2020,41,P.S.NORTH,0023,2020-02-23,279;337,17:45 to 20:35,MATKA CHOWK CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,42,P.S.NORTH,0026,2020-02-26,,01:40 to 01:50,MATKA CHOWK,4.0,Chandigarh Accident Report 2020,annual_report,False
+2020,43,P.S.NORTH,0068,2020-07-13,279;337,10:07 to 10:40,near Petrol Pump Sector 10,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,44,P.S.NORTH,0069,2020-07-28,279;337;427,05:40 to 05:46,3/4 9/10 chowk sector 10,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,45,P.S.NORTH,0080,2020-09-07,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,46,P.S.NORTH,0084,2020-09-23,185;279;427,22:45 to 22:50,Golf Club Sector 6,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,47,P.S.NORTH,0088,2020-10-07,279;337,09:00 to 09:05,Sector 9/10 Dividing Road,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,48,P.S.NORTH,0092,2020-10-17,279;337,16:00 to 16:10,NEAR PETROL PUMP SECTOR 10 CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,49,PS,0065,2020-08-01,279;337,12:20 to 12:20,Sector 18/19/20/21 Chowk,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,50,PS,0078,2020-10-07,279;337,08:15 to 08:22,Near Sector 20/30 light point,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,51,SOUTH SECTOR 34,0008,2020-01-12,279;337;338,10:00 to 11:00,NEAR DISPENSARY SECTOR 34 CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,52,SOUTH SECTOR 34,0039,2020-03-14,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,53,SOUTH SECTOR 34,0097,2020-05-25,,21:00 to 22:00,OPENGROUND IN FRONT OF REHRI MARKET,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,54,SOUTH SECTOR 34,0124,2020-07-04,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,55,SOUTH SECTOR 34,0127,2020-07-10,279;337,19:15 to 20:00,32/33/45/46 CHOWK,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,56,SOUTH SECTOR 34,0166,2020-08-14,279;337,09:25 to 17:10,,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,57,SOUTH SECTOR 34,0183,2020-09-10,279;337,01:00 to 01:30,NEAR RAMDASS BHAWAN AMBALA ROAD SECTOR 20,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,58,SOUTH SECTOR 34,0196,2020-10-12,279,16:25 to 16:35,SECTOR 33/34 LIGHT POINT,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,59,SOUTH SECTOR 34,0211,2020-10-27,279;304;337,15:00 to 15:30,NEAR 32/33 DIVIDING ROAD,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,60,SOUTH SECTOR 34,0212,2020-10-28,,19:47 to 00:50,,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,61,SOUTH SECTOR 34,0247,2020-12-31,,22:00 to 22:30,sector 33/34 dividing road towards sector 33,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,62,SECTOR-31,0005,2020-01-04,279;337,00:00 to 00:00,NEAR N AREA ROAD BEHLANA CHANDIGARH,2.0,Chandigarh Accident Report 2020,annual_report,False
+2020,63,SECTOR-31,0032,2020-02-24,279,00:00 to 00:00,NEAR TRIBUNE CHOWK,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,64,SECTOR-31,0125,2020-06-12,279;337,22:45 to 23:28,Near Poultary Farm Chowk,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,65,SECTOR-31,0132,2020-06-25,,00:00 to 18:00,Sec 31/Ind Area 2 Light Point,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,66,SECTOR-31,0175,2020-08-24,279;337,00:00 to 00:00,NEAR KALI BARI LIGHT POINT,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,67,SECTOR-31,0190,2020-10-05,279;338,21:00 to 21:00,NEAR CRPF CAMP HALLO MAJRA CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,68,SECTOR-31,0219,2020-11-28,,01:30 to 01:30,"Near Makhan Majra Turn,",6.0,Chandigarh Accident Report 2020,annual_report,False
+2020,69,SECTOR-31,0221,2020-11-28,279;337,16:35 to 16:35,"In front of ICICI ATM near sector 46-47, CHANDIGARH",1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,70,WEST SECTOR 11,0039,2020-03-07,279;337,00:00 to 00:00,PGI Chowk CHANDIGARH,4.0,Chandigarh Accident Report 2020,annual_report,False
+2020,71,WEST SECTOR 11,0043,2020-03-11,279;341,18:17 to 18:34,PATEL MKT SEC 15,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,72,WEST SECTOR 11,0086,2020-05-16,279;337,19:30 to 19:30,Near Gurdwara Type 3 PGI Sec 12 CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,73,WEST SECTOR 11,0091,2020-06-22,279;337,21:30 to 21:30,Naya Gaon Khuda Ali Sher Road,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,74,WEST SECTOR 11,0125,2020-10-15,279;337,21:10 to 21:14,,2.0,Chandigarh Accident Report 2020,annual_report,False
+2020,75,WEST SECTOR 11,0126,2020-10-16,279;337,14:00 to 14:05,ROAD NEAR SAMSAN GHAT SECTOR 25 CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,76,WEST SECTOR 11,0132,2020-11-06,279;337,19:50 to 19:54,NEAR KALI MATA MANDIR DHANAS ROAD CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,77,WEST SECTOR 11,0134,2020-11-09,279;337,09:00 to 09:00,Main Road PU Gate No 3,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,78,WEST SECTOR 11,0135,2020-11-10,279;337,18:30 to 18:35,NEAR SHAMSHAN GHAT SEC 25 CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,79,WEST SECTOR 11,0139,2020-12-01,279;337,20:18 to 22:25,Near 66 KV Light Point,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,80,WEST SECTOR 11,0144,2020-12-12,,21:50 to 22:00,14/25 Dividing Road gate No 3,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,81,WEST SECTOR 11,0145,2020-12-18,279,00:30 to 01:00,Near Gujrat Bhawan Sec 24,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,82,SECTOR-36,0008,2020-01-19,279;337,20:00 to 20:00,Sector 35 D CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,83,SECTOR-36,0012,2020-01-25,279;337,08:00 to 08:00,,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,84,SECTOR-36,0033,2020-02-16,,21:10 to 21:10,Kajheri Chowk CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,85,SECTOR-36,0040,2020-02-22,279;337,00:00 to 00:00,"Chowk 42/43, Back Side District Court CHANDIGARH",0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,86,SECTOR-36,0059,2020-03-22,,23:45 to 23:45,Dividing Road Sector 43/44,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,87,SECTOR-36,0079,2020-04-11,279;337,13:30 to 13:30,Near Lake Sector 42 turn,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,88,SECTOR-36,0120,2020-06-04,279,19:45 to 19:45,,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,89,SECTOR-36,0131,2020-07-05,,22:00 to 22:00,South end chowk,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,90,SECTOR-36,0138,2020-07-15,279,14:00 to 14:00,"Near Hno 2251, sector 35C,",0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,91,SECTOR-36,0140,2020-07-16,279;337,07:15 to 07:15,Sector 35 Market,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,92,SECTOR-36,0146,2020-07-26,279;337,18:30 to 18:30,,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,93,SECTOR-36,0166,2020-08-24,279;337,07:45 to 07:45,51/52 Light Point CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,94,SECTOR-36,0195,2020-10-18,279;337,06:30 to 06:30,,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,95,SECTOR-36,0217,2020-11-22,279;337,19:30 to 20:00,"36/37,41/42 Chowk",0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,96,SECTOR-36,0222,2020-12-04,279;337,21:50 to 21:50,36/37 Light Point,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,97,SECTOR-36,0229,2020-12-12,279;337,23:30 to 23:30,Petrol Pump Sector 52,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,98,SECTOR-36,0236,2020-12-20,279;337,22:30 to 22:30,,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,99,SECTOR-39,0003,2020-01-02,279;337,01:30 to 02:00,37/41 Light Point,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,100,SECTOR-39,0025,2020-01-24,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,101,SECTOR-39,0031,2020-01-30,279;337,21:30 to 22:00,Sec 38/38West Sec 39/40 Chowk,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,102,SECTOR-39,0055,2020-02-18,279;337,22:10 to 22:20,,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,103,SECTOR-39,0077,2020-02-28,279;337,23:30 to 23:40,Sec 39/40 Light Point,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,104,SECTOR-39,0160,2020-05-06,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,105,SECTOR-39,0181,2020-05-23,185;279,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,106,SECTOR-39,0202,2020-06-19,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,107,SECTOR-39,0205,2020-06-23,,08:04 to 12:15,near Pole Street Light no 15,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,108,SECTOR-39,0220,2020-07-12,279,05:11 to 08:30,Near Citco Petrol Pump,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,109,SECTOR-39,0222,2020-07-14,279;337;338,20:30 to 20:40,Near Gurudwara Sec 38,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,110,SECTOR-39,0236,2020-08-01,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,111,SECTOR-39,0247,2020-08-06,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,112,SECTOR-39,0256,2020-08-14,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,113,SECTOR-39,0260,2020-08-19,279;337;338,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,114,SECTOR-39,0267,2020-08-30,,20:30 to 20:40,"Slip Road Sector 39/40, 55/56",0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,115,SECTOR-39,0273,2020-09-04,279,21:45 to 21:50,Near Gurudwara Sec 38 West Dividing Road Sec 38D Side,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,116,SECTOR-39,0309,2020-10-09,279;337,15:00 to 15:15,Near Sampark Center Sector 40 CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,117,SECTOR-39,0343,2020-11-01,279;337,00:00 to 00:00,,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,118,SECTOR-39,0346,2020-11-05,279,15:30 to 19:42,near 1061 sector 37B,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,119,SECTOR-39,0350,2020-11-07,279;337,13:15 to 13:25,र Sector 41D,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,120,SECTOR-39,0398,2020-12-24,279;337,19:30 to 15:40,Bhaskar Chowk CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,121,SECTOR-39,0399,2020-12-24,279;337,18:30 to 21:35,ब ी चौक CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,122,SARANGPUR,0016,2020-02-08,279;337,00:00 to 00:00,SHIV MANDIR CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,123,SARANGPUR,0040,2020-04-09,279,00:10 to 01:00,MULLANPUR BARRIER,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,124,SARANGPUR,0108,2020-08-06,279;337,20:30 to 20:42,OPPOSIT CHAWALA SEND बजर ल यर CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,125,SARANGPUR,0115,2020-09-10,279;337,21:00 to 21:00,DHANAS BRIDGE,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,126,SARANGPUR,0123,2020-09-28,279;337,20:55 to 21:05,क PARKING TURN EWS COLONY CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,127,SARANGPUR,0125,2020-10-04,,16:20 to 16:32,NEAR WINE SHOP MILK COLONY CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,128,SARANGPUR,0130,2020-10-23,279;337,19:55 to 20:10,Tonga Light Point,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,129,SARANGPUR,0141,2020-12-30,279;337,13:51 to 14:30,NEAR GARG MARBLE MARKET DHANAS,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,130,MAULI,0005,2020-01-10,279,15:40 to 15:56,NEAR VIKAS NAGAR LIGHT POINT VIKAS NAGAR,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,131,MAULI,0019,2020-02-07,279;337,09:00 to 09:00,NEAR NIRANKARI BHAWAN SMALL CHOWK PS MAULI JAGRAN CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,132,MAULI,0034,2020-03-11,279;337,21:45 to 21:45,Near Prachin Shiv Mander Railway Road Mauli Complex,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,133,MAULI,0119,2020-05-26,279;337,18:30 to 18:30,NEAR AASHTA NURSARY NEAR EWS LIGHT POINT,2.0,Chandigarh Accident Report 2020,annual_report,False
+2020,134,MAULI,0146,2020-07-11,279;337,23:20 to 23:20,T POINT NEAR NAKA JOSHI HONDA CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,135,MAULI,0213,2020-12-21,279;337;338,20:30 to 20:30,NEAR ATTA CHAKKI MAULI JAGRAN CHANDIGARH,6.0,Chandigarh Accident Report 2020,annual_report,False
+2020,136,I T PARK,0037,2020-02-29,279;429,07:59 to 14:50,,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,137,I T PARK,0094,2020-04-23,279;337,11:43 to 11:55,RAILWAY LIGHT POINT,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,138,I T PARK,0166,2020-07-17,279;337,08:40 to 08:50,RAILWAY LIGHT POINT,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,139,I T PARK,0197,2020-10-31,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,140,MALOYA,0018,2020-02-07,279;337,08:57 to 14:02,Sec-39 Maloya Colony,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,141,MALOYA,0026,2020-02-21,279;337,23:30 to 23:45,"NEAR DUMPING GROUND DMC UT, CHANDIGARH",0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,142,MALOYA,0029,2020-02-24,279;337,04:40 to 04:50,"NEAR DUMPING GROUND DMC UT, CHANDIGARH",2.0,Chandigarh Accident Report 2020,annual_report,False
+2020,143,MALOYA,0039,2020-03-11,,21:30 to 21:35,near Snehalaya Maloya,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,144,MALOYA,0043,2020-03-21,279;337,21:30 to 21:40,"NEAR GOVT SCHOOL DMC UT, CHANDIGARH",2.0,Chandigarh Accident Report 2020,annual_report,False
+2020,145,MALOYA,0084,2020-05-07,,17:20 to 17:30,,,Chandigarh Accident Report 2020,annual_report,False
+2020,146,MALOYA,0112,2020-07-29,279;337,,,,Chandigarh Accident Report 2020,annual_report,False
+2020,147,MALOYA,0115,2020-08-03,279;337,18:00 to 18:15,"near H NO 3155, Maloya",1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,148,MALOYA,0121,2020-08-13,279;337,08:30 to 08:35,Near CITCO Petrol Pump Sector-38 West CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,149,MALOYA,0126,2020-08-26,279;337,07:40 to 07:49,,,Chandigarh Accident Report 2020,annual_report,False
+2020,150,MALOYA,0131,2020-09-06,279;337,20:30 to 20:40,"NEAR SATSANG BHAWAN MALOYA UT, CHANDIGARH",0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,151,MALOYA,0135,2020-09-11,279;337,13:15 to 13:16,Near Karan Taxi Stand Dadumajra Colony,2.0,Chandigarh Accident Report 2020,annual_report,False
+2020,152,MALOYA,0141,2020-09-19,,06:30 to 06:57,GH Se-16 CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,153,MALOYA,0145,2020-10-04,279;337,20:50 to 20:55,Man Road EWS Maloya Colony near 600 Block CHANDIGARH,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,154,MALOYA,0176,2020-12-22,,10:50 to 11:11,Near Chowk EWS Colony Maloya CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,155,SECTOR 49,0020,2020-03-07,279;337;338,23:00 to 23:12,"Light Point, Sector 46/47/48/49",1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,156,SECTOR 49,0021,2020-03-07,279;337,05:05 to 05:27,Sector 46/47/48/49 Light Point,1.0,Chandigarh Accident Report 2020,annual_report,False
+2020,157,SECTOR 49,0047,2020-06-06,,18:00 to 18:10,Sector-49 Near Patrol Pump,0.0,Chandigarh Accident Report 2020,annual_report,False
+2020,158,SECTOR 49,0049,2020-06-23,279;332;337;353,17:37 to 17:45,Naka Sector 48 near motor market CHANDIGARH,1.0,Chandigarh Accident Report 2020,annual_report,False
+2021,1,CENTRAL SECTOR 17,0061,2021-04-23,279;337,09:50 to 20:00,Near Bank of India Sector 17,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,2,CENTRAL SECTOR 17,0085,2021-06-05,279,22:30 to 22:30,Parking Infront of H No-2821/1 Sector-22C CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,3,CENTRAL SECTOR 17,0098,2021-06-29,279;337,22:15 to 22:30,17/18 light Point Main Road,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,4,CENTRAL SECTOR 17,0161,2021-10-15,279;337,17:30 to 18:00,Near Park Sector-22A,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,5,EAST SECTOR 26,0003,2021-01-05,185;279;337,01:15 to 01:15,BETWEEN TPT AND RAILWAY L/P ON SUKHNA BRIDGE BDC SECTOR 26 CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,6,EAST SECTOR 26,0004,2021-01-08,279;337,08:23 to 08:48,NEAR BEAT BOX SECTOR 27,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,7,EAST SECTOR 26,0011,2021-01-11,279;337,00:40 to 00:40,KALSHA LIGHT POINT SECTOR 26 CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,8,EAST SECTOR 26,0012,2021-01-15,279;337,00:20 to 00:27,In Front of Booth No 102,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,9,EAST SECTOR 26,0028,2021-02-01,279;337,22:00 to 22:10,Near Khalsa College Sector 26,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,10,EAST SECTOR 26,0032,2021-02-03,,17:10 to 17:15,NEAR TPT LIGHT POINT BDC,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,11,EAST SECTOR 26,0035,2021-02-06,279;337,00:00 to 09:10,SIDE OF PUNJAB RAJBHAWAN GOLF TRUN,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,12,EAST SECTOR 26,0038,2021-02-14,279;337,21:25 to 21:25,Near Car Life Sec 28,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,13,EAST SECTOR 26,0043,2021-03-05,279;337,21:00 to 21:00,Near Sukhna Bridge PP BDC Sec 26 CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,14,EAST SECTOR 26,0047,2021-03-11,279;337,11:00 to 11:00,Sector 27/28 Light Point,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,15,EAST SECTOR 26,0062,2021-04-17,279;337,14:00 to 14:38,NEAR KB DAV SCHOOL LIGHT POINT SECTOR 07,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,16,EAST SECTOR 26,0069,2021-04-24,279;337,00:00 to 00:00,SECTOR 26 CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,17,EAST SECTOR 26,0070,2021-04-26,279;337,20:45 to 20:45,Railway L/Point to TPT L/Point,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,18,EAST SECTOR 26,0112,2021-05-18,279;337,10:10 to 10:14,BACK SIDE POLICE LINE SECTOR 26 CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,19,EAST SECTOR 26,0121,2021-05-24,279;337,00:00 to 16:30,ROUND ABOUT 19/27/7/26 CHOWK CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,20,EAST SECTOR 26,0126,2021-05-27,279;337,21:00 to 21:41,27/28 LIGHT POINT,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,21,EAST SECTOR 26,0138,2021-06-15,,12:30 to 12:35,NEAR TUBEWELL SUKHNA BRIDE MADYA MARG,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,22,EAST SECTOR 26,0143,2021-07-01,,04:30 to 04:30,TPT L/POINT SECTOR 26,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,23,EAST SECTOR 26,0151,2021-07-20,279;337,15:15 to 15:15,27/30 Dividing Road Side Sector 27 CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,24,EAST SECTOR 26,0152,2021-07-22,,23:30 to 23:30,Sector- 27/28-29/30,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,25,EAST SECTOR 26,0153,2021-07-28,279;427,15:20 to 15:20,BDC Light Point CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,26,EAST SECTOR 26,0156,2021-08-08,,23:15 to 00:19,SLIP ROAD NEAR ASOD CLUB SECTOR 26 CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,27,EAST SECTOR 26,0164,2021-08-28,279;337,22:20 to 22:20,Near Gurudwara CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,28,EAST SECTOR 26,0169,2021-09-04,279;337,02:30 to 02:30,Sant Kabir Light Point,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,29,EAST SECTOR 26,0171,2021-09-05,279;337,03:00 to 03:30,Near KBDAV Light Point Sector 7 CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,30,EAST SECTOR 26,0173,2021-09-06,279;337;338,13:45 to 13:45,IN FRONT OF HIMACHAL BHAWAN CHANDIGARH,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,31,EAST SECTOR 26,0176,2021-09-15,279;337,21:15 to 21:30,TPT LIGHT POINT SECOR 26,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,32,EAST SECTOR 26,0190,2021-10-10,279;337,22:40 to 22:40,Light point Sec 07/26,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,33,EAST SECTOR 26,0220,2021-11-28,185;279;337,18:45 to 18:45,27/28 Light Point CHANDIGARH,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,34,EAST SECTOR 26,0247,2021-12-17,279;337,19:55 to 19:55,NEAR NANAKSAR GURUDWARA SECTOR 28 A,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,35,PS INDUSTRIAL AREA,0005,2021-01-06,279;337,01:25 to 01:25,Near Guru Nank Dharm Kata Village Dariya CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,36,PS INDUSTRIAL AREA,0011,2021-01-20,279;337,09:00 to 09:00,Near Centra Mall Ph-1 Ind Area,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,37,PS INDUSTRIAL AREA,0012,2021-01-21,279;337,18:00 to 18:00,,,Chandigarh Accident Report 2021,annual_report,False
+2021,38,PS INDUSTRIAL AREA,0018,2021-02-02,279;337,09:15 to 09:15,Near Entry gate Railway station towards dariya CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,39,PS INDUSTRIAL AREA,0039,2021-03-07,279;337,00:00 to 00:00,NEAR LUBHANA BHAWAN,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,40,PS INDUSTRIAL AREA,0050,2021-03-23,279;337,19:55 to 21:30,Tata Steel Jarad CHANDIGARH,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,41,PS INDUSTRIAL AREA,0059,2021-04-14,,13:20 to 13:20,Tribune chowk Slip road Ambala Road CHANDIGARH,3.0,Chandigarh Accident Report 2021,annual_report,False
+2021,42,PS INDUSTRIAL AREA,0061,2021-04-17,,09:45 to 09:45,NEAR GARCHA LIGHT POINT,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,43,PS INDUSTRIAL AREA,0066,2021-04-18,279;337,21:40 to 21:40,Community Centre,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,44,PS INDUSTRIAL AREA,0090,2021-05-23,279;337,22:20 to 22:20,near SDM office light point phase 1 industrial Area,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,45,PS INDUSTRIAL AREA,0102,2021-07-01,,00:00 to 00:00,IN BETWEEN POULTRY FARM CHOWK CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,46,PS INDUSTRIAL AREA,0111,2021-07-17,279;337,10:30 to 11:43,Near GS Service Station,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,47,PS INDUSTRIAL AREA,0124,2021-08-11,,10:00 to 16:14,Near CSIO Slip road Sec-30,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,48,PS INDUSTRIAL AREA,0125,2021-08-13,279;337,11:30 to 12:00,Near Sukhna light point,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,49,PS INDUSTRIAL AREA,0136,2021-09-02,,21:25 to 23:40,गचा Turn CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,50,PS INDUSTRIAL AREA,0148,2021-09-26,279;337,14:00 to 14:00,Mandella light point,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,51,PS INDUSTRIAL AREA,0167,2021-10-19,,08:00 to 08:00,Near Chandigarh Sweets Phase 1 Ind area CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,52,PS INDUSTRIAL AREA,0184,2021-11-11,279;427,15:25 to 15:25,Dividing road Sec 29/30,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,53,PS INDUSTRIAL AREA,0193,2021-11-21,279;337,23:30 to 23:30,Sector 29/30 light point,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,54,PS INDUSTRIAL AREA,0198,2021-11-23,279;337,11:30 to 11:30,"MW area, Ind area Phase 1",0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,55,PS INDUSTRIAL AREA,0201,2021-11-29,279;337,11:00 to 11:00,Near Gaushala Phase 1 Ind Area CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,56,PS INDUSTRIAL AREA,0209,2021-12-10,279;337,00:00 to 16:25,Near Haryana roadways workshop crossing,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,57,MANI MAJRA,0008,2021-01-16,185;279;337,21:30 to 21:30,Stadium sport complex,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,58,MANI MAJRA,0039,2021-03-07,279;337,04:35 to 09:00,NEAR KALAGRAM LIGHT POINT CHANDIGARH,5.0,Chandigarh Accident Report 2021,annual_report,False
+2021,59,MANI MAJRA,0041,2021-03-16,279;337;427,22:45 to 23:00,NEAR POLICE STATION MANIMAJRA CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,60,MANI MAJRA,0082,2021-05-08,279;337;338,11:15 to 11:15,AT HOUSING BOARD LIGHT POINT CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,61,MANI MAJRA,0123,2021-07-09,279,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,62,MANI MAJRA,0129,2021-07-25,279;337,12:46 to 15:48,IN FRONT OF SAMPRAK CENTER CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,63,MANI MAJRA,0160,2021-09-22,279;337,12:03 to 12:07,KALAGRAM LIGHT POINT,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,64,MANI MAJRA,0170,2021-10-08,,22:40 to 22:40,CAR PARKING NEAR VISHAL DAIRY CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,65,MANI MAJRA,0178,2021-10-19,279;337,14:30 to 15:00,HOUSING BOARD LIGHT POINT CHANDIGARH,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,66,MANI MAJRA,0188,2021-11-02,279;337,21:30 to 21:40,BITTA PATROL PUMP NEAR KALAGRAM LIGHT POINT,3.0,Chandigarh Accident Report 2021,annual_report,False
+2021,67,MANI MAJRA,0203,2021-12-03,,23:20 to 23:25,"FUN REPUBLIC LIGHT POINT NEAR VISHAL DAIRY, MAIN ROAD CHANDIGARH",0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,68,MANI MAJRA,0209,2021-12-09,279;337,21:00 to 21:30,NEAR GOVT SCHOOL POCKET NO 08 CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,69,MANI MAJRA,0211,2021-12-17,279;337,04:10 to 04:10,HOUSING BOARD LIGHT POINT CHANDIGARH,3.0,Chandigarh Accident Report 2021,annual_report,False
+2021,70,MANI MAJRA,0218,2021-12-28,279;337,19:25 to 19:25,NEAR FR LIGHT POINT,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,71,P.S.NORTH,0005,2021-01-18,279;337,11:30 to 11:37,Press Light Chandigarh,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,72,P.S.NORTH,0009,2021-01-29,279,07:30 to 07:40,Press Light Point CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,73,P.S.NORTH,0019,2021-03-02,279;337,09:00 to 09:10,Sector 5/8 Dividing Road,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,74,P.S.NORTH,0023,2021-03-09,,01:40 to 03:29,"Press Light Point 8/9,17/18",3.0,Chandigarh Accident Report 2021,annual_report,False
+2021,75,P.S.NORTH,0024,2021-03-12,,21:30 to 22:14,Sector 8/18 Dividing Road Sec18 Bus Stop Madhya Marg,4.0,Chandigarh Accident Report 2021,annual_report,False
+2021,76,P.S.NORTH,0036,2021-04-23,,23:00 to 23:55,Press Light Point Sector 08/09 17/18 Light CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,77,P.S.NORTH,0046,2021-06-18,279;337,22:15 to 22:20,Hira Singh Chowk near PRB,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,78,P.S.NORTH,0048,2021-06-21,279;337,23:15 to 23:20,Press light point,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,79,P.S.NORTH,0050,2021-06-25,185;279;337,22:59 to 23:10,Near 4/5 Dividing Road Turn,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,80,P.S.NORTH,0056,2021-07-27,279;337,16:00 to 16:30,Sector 3/4/9/10 Small Chowk,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,81,P.S.NORTH,0062,2021-08-26,279;336;427,18:57 to 19:00,Near KFC 8/18 Dividing Road Madhya Marg CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,82,P.S.NORTH,0072,2021-09-28,279;337,21:33 to 22:01,Near Matka Chowk,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,83,P.S.NORTH,0086,2021-11-03,279;337,21:21 to 21:52,Punjab Police Headquartor Back side 9/10 Dividng Road,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,84,P.S.NORTH,0092,2021-12-06,279;336,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,85,PS,0001,2021-01-02,279;337;338,20:30 to 20:40,Near Gate No 6 Sec-19/27 D/Road sadar bazar,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,86,PS,0022,2021-04-26,,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,87,PS,0023,2021-04-26,279;427,05:05 to 05:15,Sector 19/27 Light Point,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,88,PS,0041,2021-07-18,,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,89,PS,0044,2021-07-26,279,20:40 to 20:50,Near Krishna Chat Bhandar Sector 18C CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,90,PS,0045,2021-07-27,279,18:20 to 18:40,Near 18-19/20-21 Chowk,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,91,PS,0049,2021-08-26,279;337,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,92,PS,0054,2021-09-24,,23:05 to 23:15,18/19 Dividing Road From 7/8/18/19 Chowk -18/19 LP,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,93,PS,0061,2021-11-09,279;337,00:00 to 00:00,Towards Labour chowk 20/21 Dividing Raod CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,94,PS,0064,2021-11-26,,22:54 to 23:34,Near Bus Stand Chowk Sector 17 CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,95,PS,0066,2021-11-30,279;337,18:30 to 18:30,20/21 light point,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,96,PS,0072,2021-12-15,279,02:48 to 02:53,Turn Sector 21D,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,97,SOUTH SECTOR 34,0020,2021-02-02,,13:30 to 17:30,NEAR GOVT MODEL SCHOOL,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,98,SOUTH SECTOR 34,0033,2021-02-17,279;337,11:15 to 11:30,IN FRONT OF ORBIT HOTEL PARKING ROAD SEC 34,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,99,SOUTH SECTOR 34,0096,2021-06-05,186;279;332;337,18:45 to 18:50,45/46/49/50 LIGHT POINT SLIP ROAD SECTOR 46-D SIDE,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,100,SOUTH SECTOR 34,0097,2021-06-06,279;337,00:00 to 00:00,45/46 dividing road NEAR DEV SMAJ COLLEGE SEC 45,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,101,SOUTH SECTOR 34,0127,2021-08-13,,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,102,SOUTH SECTOR 34,0131,2021-08-23,279;304;337,09:45 to 10:00,21/22-34/35 chowk Sec 34 side,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,103,SOUTH SECTOR 34,0132,2021-08-24,,21:20 to 21:40,SECTOR 30/32 29/31 CHOWK,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,104,SOUTH SECTOR 34,0140,2021-09-03,279;337,01:15 to 01:35,NEAR GURUDWARA CHOWK SECTOR 20 CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,105,SOUTH SECTOR 34,0165,2021-10-13,279;337,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,106,SECTOR-31,0004,2021-01-03,279,07:15 to 07:15,"Indusland Bank ATM, Hallo Majra, CHANDIGARH",0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,107,SECTOR-31,0015,2021-01-25,279;337,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,108,SECTOR-31,0018,2021-02-02,279;337,16:30 to 16:30,NEAR TRIBUNE CHOWK,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,109,SECTOR-31,0025,2021-02-22,279,21:30 to 21:30,"Beat Box, Village Faidan,",0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,110,SECTOR-31,0028,2021-03-02,,16:45 to 16:45,"Near 3BRD Road,",1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,111,SECTOR-31,0030,2021-03-05,,00:50 to 04:00,HALLO MAJRA LIGHT POINT,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,112,SECTOR-31,0066,2021-05-14,279,17:00 to 17:00,"Light point Sector 47C, Near Gurudwara, CHANDIGARH",0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,113,SECTOR-31,0068,2021-05-20,279;337,13:15 to 13:15,"Railway, Near Kali Badi Mandir, Industrial Area, Phase-2,",1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,114,SECTOR-31,0070,2021-05-21,,18:00 to 18:00,Iron Chowk CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,115,SECTOR-31,0092,2021-07-12,,22:00 to 22:00,Sector 31/32 Light point,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,116,SECTOR-31,0095,2021-07-14,279;337,07:28 to 07:35,NEAR GURUDWARA PHASE 1 RAMDARBAR CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,117,SECTOR-31,0104,2021-08-01,,21:00 to 22:00,"Iron Chowk, Near Iron market Road",1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,118,SECTOR-31,0110,2021-08-15,279;337,00:20 to 00:30,AIRPORT LIGHT POINT,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,119,SECTOR-31,0113,2021-08-22,,19:00 to 19:10,NEAR RAMAN GAS AGENCY IND AREA PH 2 CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,120,SECTOR-31,0130,2021-09-14,279;337,22:45 to 22:50,"in front of Gurudwara Sahib Phase-2, Industrial Area",1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,121,SECTOR-31,0141,2021-10-02,279;337,11:20 to 11:25,TRIBUNE CHOWK,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,122,SECTOR-31,0156,2021-11-02,279;337,17:00 to 17:30,GOVT TOILET PHASE 1 RAMDARBAR CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,123,SECTOR-31,0169,2021-11-23,279;337,21:30 to 21:30,NEAR POULTRY FARM CHOWK HALLO MAJRA,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,124,SECTOR-31,0186,2021-12-12,279;337,07:00 to 07:20,"Near Railway Bridge, Ambala Road, CHANDIGARH",1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,125,SECTOR-31,0189,2021-12-18,279;337,19:40 to 20:00,NEAR ITBP CAMPUS GATE VILL BEHLANA CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,126,SECTOR-31,0190,2021-12-19,279;337,04:30 to 04:30,"Near Hallo Majra Light Point, Near Bus Stop, CHANDIGARH",1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,127,SECTOR-31,0193,2021-12-23,279;337,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,128,SECTOR-31,0194,2021-12-28,,19:15 to 19:37,NEAR POLTRY FARM CHOWK HALLOMAJRA CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,129,WEST SECTOR 11,0039,2021-03-23,279;337,19:30 to 19:40,PGI Chowk CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,130,WEST SECTOR 11,0089,2021-07-06,,03:00 to 03:00,Dhanas Lake Chowk,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,131,WEST SECTOR 11,0097,2021-07-18,279,19:40 to 19:40,Near SD Sr Sec School Sec 24,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,132,WEST SECTOR 11,0107,2021-08-09,,21:00 to 21:00,Khuda Lohra Bridge to dhans Lake road CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,133,WEST SECTOR 11,0126,2021-09-20,279;337,01:25 to 01:35,Near Balmiki Mandir Sector 23/24 dividing road,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,134,WEST SECTOR 11,0127,2021-09-21,279;337,22:30 to 22:30,,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,135,WEST SECTOR 11,0137,2021-10-11,279;337,18:30 to 18:30,Center New OPD and PGI Chowk Sec 12 CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,136,WEST SECTOR 11,0158,2021-11-15,279;332;353;427;452,22:30 to 22:30,Girls Hostel No 09 P U Campus Sec 25 CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,137,WEST SECTOR 11,0162,2021-11-21,279;337,15:40 to 15:40,"Near Crimination ground Gas Ageny Turn, Sector 25",1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,138,WEST SECTOR 11,0165,2021-11-27,279;337,09:35 to 09:35,Near Beat Box Sec 24C,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,139,WEST SECTOR 11,0166,2021-11-29,279;338,00:00 to 00:00,PEC Light Point,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,140,SECTOR-36,0011,2021-01-20,279;337,21:15 to 21:15,Lake Turn Sector 42,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,141,SECTOR-36,0017,2021-02-02,279;337,20:30 to 20:30,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,142,SECTOR-36,0033,2021-03-03,279;337,21:15 to 21:15,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,143,SECTOR-36,0039,2021-03-06,185;279,21:10 to 21:10,Flower Mkt Sector 35C,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,144,SECTOR-36,0041,2021-03-07,279;337,10:00 to 10:00,Dividing Road Sector 52/43,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,145,SECTOR-36,0043,2021-03-11,279;337,00:00 to 00:00,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,146,SECTOR-36,0056,2021-03-26,279;337,20:00 to 20:00,SECTOR 35/36 Small Chowk,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,147,SECTOR-36,0059,2021-03-29,279;337,11:15 to 11:15,Near 2278 Pakki Colony Main Gali,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,148,SECTOR-36,0066,2021-04-04,279;337,21:40 to 21:40,Sector 43/52 D/Road Secrtor 52 Side CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,149,SECTOR-36,0075,2021-04-20,,22:15 to 22:15,Sector 35/43 Dividing road Near South end Chowk,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,150,SECTOR-36,0087,2021-05-12,279;337,00:00 to 00:00,34/35 Light Point,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,151,SECTOR-36,0139,2021-08-08,,13:30 to 13:30,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,152,SECTOR-36,0140,2021-08-09,,23:30 to 23:30,Sector 35/36 Small Chowk,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,153,SECTOR-36,0146,2021-08-12,279;337,00:00 to 00:00,sector 36/37/41/42 Chowk,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,154,SECTOR-36,0181,2021-09-30,279;337,00:00 to 00:00,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,155,SECTOR-36,0191,2021-10-14,279,16:00 to 16:00,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,156,SECTOR-36,0192,2021-10-15,279;427,22:00 to 22:00,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,157,SECTOR-36,0196,2021-10-19,,00:00 to 00:00,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,158,SECTOR-36,0204,2021-10-22,279;337,17:45 to 17:45,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,159,SECTOR-36,0207,2021-10-28,279;337,12:40 to 12:40,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,160,SECTOR-36,0208,2021-10-30,279;337,19:15 to 19:15,Market Near Govt School,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,161,SECTOR-36,0224,2021-12-01,279;337,18:30 to 18:30,Slip Road Near Nursery Sector 53,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,162,SECTOR-36,0225,2021-12-01,279;337,06:15 to 06:15,Sector 36/37 Light Point,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,163,SECTOR-36,0232,2021-12-08,279;337;427,00:00 to 00:00,52/53 Dividing Roadnear,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,164,SECTOR-36,0240,2021-12-15,185;279;337,03:25 to 03:25,in front of ISBT Sector 43 43/52 Dividing Road CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,165,SECTOR-39,0008,2021-01-09,279;337,20:10 to 20:50,,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,166,SECTOR-39,0013,2021-01-15,279;337,15:20 to 20:55,near PNB Bank,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,167,SECTOR-39,0016,2021-01-19,279;337,16:00 to 16:30,Residential road CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,168,SECTOR-39,0034,2021-01-31,279;337;338,21:30 to 22:00,water works gate sec 39 West,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,169,SECTOR-39,0037,2021-02-02,,00:00 to 23:20,37/38 Dividing Road,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,170,SECTOR-39,0039,2021-02-03,279;337,16:30 to 21:10,"37,38,40,41 Chowk",0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,171,SECTOR-39,0065,2021-03-08,279;337,22:50 to 23:00,Near Light Point Sector 39/40,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,172,SECTOR-39,0075,2021-03-18,185;279;337,00:00 to 00:00,,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,173,SECTOR-39,0086,2021-03-28,,13:30 to 13:55,,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,174,SECTOR-39,0095,2021-04-05,,09:00 to 09:15,Chowk Sector 55/56/39/40,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,175,SECTOR-39,0103,2021-04-23,279;337,22:15 to 22:30,Near Citco Petrol Pump sec 38w,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,176,SECTOR-39,0155,2021-06-17,279;337,00:00 to 00:00,Dividing Road Sec 55/40,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,177,SECTOR-39,0168,2021-06-27,279;337,14:15 to 21:50,sec 39/40 L/Point CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,178,SECTOR-39,0199,2021-07-30,279;337,00:00 to 00:00,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,179,SECTOR-39,0208,2021-08-13,279;337,10:30 to 20:47,sector 40/41 L/point,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,180,SECTOR-39,0243,2021-09-20,279;337,00:40 to 04:20,sec 25/38 L/point CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,181,SECTOR-39,0253,2021-09-24,279;337,09:13 to 12:40,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,182,SECTOR-39,0262,2021-10-02,279;337,01:40 to 01:46,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,183,SECTOR-39,0298,2021-12-03,279;337,00:00 to 00:00,Mini Market CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,184,SECTOR-39,0300,2021-12-04,279;337,12:40 to 19:45,Ambadkar Bhawan,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,185,SECTOR-39,0316,2021-12-28,279;337,21:00 to 21:22,,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,186,SARANGPUR,0012,2021-02-05,,03:30 to 04:30,Toga Barrier Light Point Dhanas,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,187,SARANGPUR,0027,2021-03-14,279;337,09:00 to 09:00,Fish Market Dhanas,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,188,MAULI,0007,2021-01-16,279;337,17:15 to 17:15,NEAR INDIAN OIL PETROL PUMP CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,189,MAULI,0049,2021-05-07,,00:00 to 15:34,OUTSIDE H NO 20 VILL RAIPUR KHURD CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,190,MAULI,0063,2021-05-31,,12:00 to 12:00,Slip Road Near Zirakpur Barrie Village Raipur Khurd,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,191,MAULI,0156,2021-12-18,279;337,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,192,I T PARK,0016,2021-02-21,279;337,19:30 to 19:30,Near Shastri Nagar Light Point,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,193,I T PARK,0063,2021-07-22,279;337,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,194,I T PARK,0070,2021-09-16,279;337,12:50 to 12:50,Near Dog Hostel Shastri nagar,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,195,I T PARK,0077,2021-10-15,279;337,07:20 to 07:20,Railway L/Point Shastri Nagar Mani Majra CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,196,I T PARK,0094,2021-12-04,,,,,Chandigarh Accident Report 2021,annual_report,False
+2021,197,MALOYA,0014,2021-02-06,279;337,10:30 to 10:35,near Bus stop Maloya,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,198,MALOYA,0035,2021-03-30,279;337,17:40 to 17:41,,,Chandigarh Accident Report 2021,annual_report,False
+2021,199,MALOYA,0070,2021-06-03,279;337,20:10 to 20:15,Small Chowk Near Karan Taxi Stand CHANDIGARH,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,200,MALOYA,0126,2021-09-20,,09:47 to 11:19,Dumping Ground Daddu Majra,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,201,MALOYA,0166,2021-12-08,279;337,08:00 to 20:20,Gas Agency Near Radha Swami Satsang Bhawan CHANDIGARH,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,202,SECTOR 49,0005,2021-01-28,,05:30 to 06:00,Sector 44/45/50/51 Light Point,0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,203,SECTOR 49,0008,2021-02-20,,20:30 to 20:40,"Light Point Sec-44/45,50/51",1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,204,SECTOR 49,0020,2021-04-07,,19:12 to 19:25,Sector 47/48 Dividing road,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,205,SECTOR 49,0046,2021-06-21,279;337,09:30 to 09:30,near Small Chowk,6.0,Chandigarh Accident Report 2021,annual_report,False
+2021,206,SECTOR 49,0048,2021-06-24,279;337,06:25 to 06:30,near Govt School Sector-50,1.0,Chandigarh Accident Report 2021,annual_report,False
+2021,207,SECTOR 49,0057,2021-07-24,279;337,00:15 to 00:20,"46/47,48/49 Light Point",0.0,Chandigarh Accident Report 2021,annual_report,False
+2021,208,SECTOR 49,0068,2021-08-26,279;337,11:30 to 11:40,Dividing Road Sector-50/63,2.0,Chandigarh Accident Report 2021,annual_report,False
+2021,209,SECTOR 49,0109,2021-12-31,279;337,22:45 to 23:15,Light Point Sec-44/45 Light near Gaushala CHANDIGARH,4.0,Chandigarh Accident Report 2021,annual_report,False
+2022,1,CENTRAL SECTOR 17,0014,2022-01-23,279;337,18:00 to 18:05,Cricket Stadium Chowk Sec-17,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,2,CENTRAL SECTOR 17,0046,2022-02-28,,00:45 to 01:00,,,Chandigarh Accident Report 2022,annual_report,False
+2022,3,CENTRAL SECTOR 17,0048,2022-03-04,279;337,00:10 to 00:10,ISBT Chowk CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,4,CENTRAL SECTOR 17,0058,2022-03-12,,02:35 to 11:45,"Near SD mandir Sec-23,C",0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,5,CENTRAL SECTOR 17,0082,2022-04-30,279;337,23:30 to 23:30,Back Side Hotel Sunbeam Sector 22 B CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,6,CENTRAL SECTOR 17,0090,2022-05-15,279;337,10:48 to 10:54,ISBT Road Near Shivalik Hotel Turan CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,7,CENTRAL SECTOR 17,0095,2022-05-26,279;337,04:20 to 04:40,Sector 17 18 light point,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,8,CENTRAL SECTOR 17,0118,2022-07-18,279;337,01:15 to 01:15,Near Matka Chowk Side of Sector-17 CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,9,CENTRAL SECTOR 17,0120,2022-07-24,279,23:00 to 23:12,near HNo 3347 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,10,CENTRAL SECTOR 17,0141,2022-08-21,279;337,13:50 to 13:50,"Infront of Counter No-13 ISBT, Sector-17 CHANDIGARH",0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,11,CENTRAL SECTOR 17,0142,2022-08-22,279;337,14:00 to 19:18,Near Rattan Motors Sector-23,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,12,CENTRAL SECTOR 17,0165,2022-11-03,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,13,CENTRAL SECTOR 17,0176,2022-12-04,279;427,00:00 to 00:00,Near H No-3052 Sector-22D,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,14,CENTRAL SECTOR 17,0177,2022-12-08,,02:58 to 03:04,17/18 Dividing Road,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,15,EAST SECTOR 26,0003,2022-01-07,185;279;337,08:10 to 08:10,SGGS LIGH POINT 7/26,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,16,EAST SECTOR 26,0007,2022-01-14,279,23:45 to 23:45,Near Govt School Sec 07 C,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,17,EAST SECTOR 26,0018,2022-02-03,279;427,01:45 to 01:45,In between Khalsa L/Point to 07/26 L/Point CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,18,EAST SECTOR 26,0027,2022-02-17,279;337,01:45 to 01:45,INFRONT OF SCO NO 6 SK MOTOR SECTOR 28 C,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,19,EAST SECTOR 26,0049,2022-04-10,279;337,11:00 to 11:00,Bridge Between Railway L/Point,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,20,EAST SECTOR 26,0051,2022-04-13,279;337,23:20 to 23:20,LIGHT POINT NEAR SGGS COLLAGE SECTOR 26,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,21,EAST SECTOR 26,0055,2022-04-15,185;279;337,01:30 to 01:41,KHALSA LIGHT POINT,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,22,EAST SECTOR 26,0068,2022-05-27,279;337,11:30 to 11:50,GRAIN MARKET CHOWK,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,23,EAST SECTOR 26,0069,2022-05-31,279,19:00 to 19:00,Near Gate No 01,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,24,EAST SECTOR 26,0071,2022-06-02,279;337,15:30 to 15:30,Kumar Mega Mall,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,25,EAST SECTOR 26,0072,2022-06-15,279;337,08:45 to 08:45,GRAIN MARKET CHOWK,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,26,EAST SECTOR 26,0074,2022-06-18,279;323,15:30 to 15:50,OUT SIDE BOOTH NO 21 OLD MARKET SECTOR 07 C,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,27,EAST SECTOR 26,0089,2022-07-12,279;337,10:40 to 10:40,NEAR TRANSPORT LIGHT POINT CHANDIGARH,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,28,EAST SECTOR 26,0121,2022-09-13,,09:00 to 09:00,Sector 26/28 Dividing Road,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,29,EAST SECTOR 26,0122,2022-09-15,279;337,01:40 to 01:48,NEAR MAIN GATE POLITECNIC COLLAGE SECTOR 26 CHANDIGARH,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,30,EAST SECTOR 26,0123,2022-09-16,279;337,12:50 to 12:56,NEAR 7/26 LIGHT POINT,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,31,EAST SECTOR 26,0125,2022-09-21,185;279;337,00:35 to 00:40,NEAR BARSATI DHABA TURN POLICE LINE SECTOR 26,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,32,EAST SECTOR 26,0131,2022-10-06,279;337,06:00 to 06:00,Sector 27/30 Dividing Raod,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,33,EAST SECTOR 26,0134,2022-10-17,279;337;338,20:50 to 20:53,27/28 Light Point,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,34,EAST SECTOR 26,0144,2022-11-12,,21:15 to 21:15,PLOT NO 6 MADHYA MARG NEAR TPT LIGHT POINT SEC 26 CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,35,EAST SECTOR 26,0151,2022-11-24,279;337,17:00 to 17:00,Between Railway Light Point and Transport Light Point,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,36,EAST SECTOR 26,0160,2022-12-07,279;337,08:40 to 08:40,Sector 27/28 Light Point,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,37,PS INDUSTRIAL AREA,0024,2022-01-30,279;337,00:00 to 00:00,Near Poltry farm turn,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,38,PS INDUSTRIAL AREA,0031,2022-02-10,279,02:30 to 02:30,Near Sai Baba Temple T- point Sector 29 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,39,PS INDUSTRIAL AREA,0037,2022-02-16,279;337,12:30 to 13:00,,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,40,PS INDUSTRIAL AREA,0039,2022-02-19,,04:30 to 04:30,Centra Mall Ligh Point,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,41,PS INDUSTRIAL AREA,0044,2022-03-04,279;337,22:45 to 22:45,,,Chandigarh Accident Report 2022,annual_report,False
+2022,42,PS INDUSTRIAL AREA,0055,2022-03-19,,22:15 to 22:15,Near Colony NO 4 L/Point,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,43,PS INDUSTRIAL AREA,0061,2022-04-04,279;337,21:00 to 22:00,Near City Emporium PH 1 Ind Area CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,44,PS INDUSTRIAL AREA,0064,2022-04-11,279;337,01:00 to 01:00,In front of Baba Balak Nath Mandir Sector 29 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,45,PS INDUSTRIAL AREA,0069,2022-04-17,279;337,12:45 to 12:45,Slip Road Near Poltry Farm Chowk Phase 1 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,46,PS INDUSTRIAL AREA,0086,2022-05-14,279;337;338,00:00 to 00:00,Near Sai Baba Mandir Sector 29,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,47,PS INDUSTRIAL AREA,0095,2022-06-04,279;337,16:30 to 16:40,Near Burada Ground Village Dariya CHANDIGARH,3.0,Chandigarh Accident Report 2022,annual_report,False
+2022,48,PS INDUSTRIAL AREA,0097,2022-06-08,279;337,09:15 to 09:15,Near OCF turn to elante mall Ph 1 Ind area CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,49,PS INDUSTRIAL AREA,0100,2022-06-12,279;337,17:20 to 17:30,INFRONT OF VTC YARD VILLAGE DARIYA,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,50,PS INDUSTRIAL AREA,0105,2022-06-21,279;337,13:00 to 13:05,Truck parking Enterance Near Colony No-4 Light Point,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,51,PS INDUSTRIAL AREA,0110,2022-06-27,,11:30 to 11:35,"Near Railway Light Point Ind Area Phase-1, CHANDIGARH",2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,52,PS INDUSTRIAL AREA,0125,2022-07-18,279;337,01:10 to 01:16,Front of Tata Steel Yard Dariya,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,53,PS INDUSTRIAL AREA,0135,2022-08-02,185;279;336,23:00 to 23:10,Near Plot No 36 MW Market Phase 1 Ind Area,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,54,PS INDUSTRIAL AREA,0140,2022-08-06,279;337,11:20 to 11:30,VTC Yard Village Dariya,4.0,Chandigarh Accident Report 2022,annual_report,False
+2022,55,PS INDUSTRIAL AREA,0144,2022-08-11,,16:00 to 17:00,Near Sewa Bharti Sector 29,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,56,PS INDUSTRIAL AREA,0147,2022-08-14,279;337,21:40 to 21:40,Centra mall light point,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,57,PS INDUSTRIAL AREA,0148,2022-08-17,,07:15 to 07:37,"Near Sukhna Light Point Phase-1, Ind Area",0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,58,PS INDUSTRIAL AREA,0166,2022-09-12,279;337,03:00 to 12:49,Gali No 01 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,59,PS INDUSTRIAL AREA,0167,2022-09-13,,22:15 to 22:20,Near Slip Road Near Poultry farm Chowk I CHANDIGARH,3.0,Chandigarh Accident Report 2022,annual_report,False
+2022,60,PS INDUSTRIAL AREA,0183,2022-10-31,279;337,16:30 to 17:00,Near HNo-1052 Sector-29 B,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,61,PS INDUSTRIAL AREA,0194,2022-11-20,279;337,21:00 to 21:13,Near ITI Light Point Phase 1 Ind Area CHANDIGARH,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,62,MANI MAJRA,0015,2022-02-07,279;337,17:35 to 17:40,KALAGRAM LIGHT POINT,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,63,MANI MAJRA,0016,2022-02-07,279;337;427,03:50 to 03:50,Near Kalagram Light Point Bus Stand CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,64,MANI MAJRA,0018,2022-02-08,279;337,16:30 to 17:00,UNDER BRIDGE MHC,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,65,MANI MAJRA,0021,2022-02-11,279;427,16:15 to 16:25,BETWEEN HOUSING BOARD LIGHT POINT AND KALAGRAM,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,66,MANI MAJRA,0022,2022-02-12,279;427,22:00 to 22:30,NEAR KALAGRAM LGITH POINT CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,67,MANI MAJRA,0030,2022-02-22,279;337,01:30 to 01:40,NEAR MANAV DAIRY SAMADHI GATE,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,68,MANI MAJRA,0033,2022-02-22,279;337,19:00 to 20:30,SMALL CHOWK NEAR UNDER BRIDGE,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,69,MANI MAJRA,0035,2022-02-28,279;337,07:40 to 08:10,NEAR VAISHNO DHABA,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,70,MANI MAJRA,0041,2022-03-15,279;337,15:30 to 15:40,BUS STAND CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,71,MANI MAJRA,0051,2022-03-27,279;337,01:15 to 01:25,HOUSING BOARD LIGHT POINT CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,72,MANI MAJRA,0061,2022-04-22,279;427,23:00 to 23:10,KALAGRAM LIGHT POINT,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,73,MANI MAJRA,0062,2022-04-24,279;337,04:00 to 04:30,"NEAR RAILWAY BRIDGE NEAR RAILWAY LIGHT POINT,",2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,74,MANI MAJRA,0072,2022-05-08,279;337,12:50 to 13:25,Near Wine Shop L/point Mansa Devi Road Motor Mkt,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,75,MANI MAJRA,0075,2022-05-15,279;337,02:10 to 02:15,NEAR POLE NO 13 MAIN RAOD CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,76,MANI MAJRA,0083,2022-06-11,,00:10 to 10:45,in front of RIMIT School,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,77,MANI MAJRA,0086,2022-06-21,279;337,23:30 to 23:30,Kalagaram Light Point,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,78,MANI MAJRA,0090,2022-06-25,279;337,00:00 to 00:00,Near Railways Bridge,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,79,MANI MAJRA,0098,2022-07-19,,16:30 to 16:40,NEAR SPORT COMPLEX MOTOR MARKET,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,80,MANI MAJRA,0106,2022-08-24,279;427,13:07 to 14:00,NEAR SCO NO 123 NEAR BUS STAND CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,81,MANI MAJRA,0114,2022-09-07,279;337,23:30 to 23:30,Near Govt School Old Ropar Raod CHANDIGARH,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,82,MANI MAJRA,0129,2022-11-22,279;337,15:30 to 15:40,NEAR GANDA NALA HOUSING BOARD,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,83,MANI MAJRA,0133,2022-12-02,279;337,21:20 to 21:30,NEAR MASJID MANSA DEVI ROAD CHANDIGARH,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,84,P.S.NORTH,0005,2022-01-10,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,85,P.S.NORTH,0021,2022-02-19,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,86,P.S.NORTH,0025,2022-02-27,279,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,87,P.S.NORTH,0032,2022-03-15,,07:45 to 07:50,NEAR CITCO PETROL PUMP MADHYA MARG SECTOR 9,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,88,P.S.NORTH,0038,2022-03-24,279;337;338,20:40 to 21:00,Petrol Pump Sec-4,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,89,P.S.NORTH,0043,2022-03-31,279;337,09:00 to 10:30,In Front of House No 661 Sector 8B CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,90,P.S.NORTH,0053,2022-04-28,279;337,17:00 to 17:20,General Hospital Sector-16,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,91,P.S.NORTH,0054,2022-05-08,279;337,17:30 to 17:40,Sector 10/3 Dividing Road,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,92,P.S.NORTH,0058,2022-05-23,279;337;185,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,93,P.S.NORTH,0088,2022-09-05,279,21:40 to 21:45,Sec 4/5/8/9 Chowk,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,94,P.S.NORTH,0091,2022-09-09,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,95,P.S.NORTH,0100,2022-09-22,279;337,06:00 to 06:10,Near Bird Park Turn,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,96,P.S.NORTH,0101,2022-09-29,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,97,P.S.NORTH,0104,2022-10-04,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,98,P.S.NORTH,0105,2022-10-05,,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,99,P.S.NORTH,0108,2022-11-09,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,100,P.S.NORTH,0112,2022-12-22,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,101,PS,0008,2022-01-23,279,14:45 to 14:45,in front of H NO 1200 Sector 18/C,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,102,PS,0029,2022-03-23,279;337,00:00 to 00:00,Sector 18/19 Light point,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,103,PS,0031,2022-03-28,279;337;338,15:00 to 15:00,Near Verka booth Sector 21/D,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,104,PS,0032,2022-04-02,279;337,01:00 to 01:00,20/30 Light point,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,105,PS,0041,2022-04-30,279;323;354;506;509,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,106,PS,0053,2022-07-16,279;337;338,01:55 to 02:00,Sector 18/19 Light point,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,107,PS,0063,2022-10-12,279;337,18:15 to 20:00,NEAR SECTOR-20/30 L/POINT,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,108,PS,0066,2022-11-02,279;337,02:40 to 02:40,SECTOR-20/21 LIGHT POINT,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,109,PS,0080,2022-12-23,279;337,19:25 to 19:35,SECTOR-20/30 L/POINT,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,110,SOUTH SECTOR 34,0004,2022-01-06,279;337,18:20 to 18:40,B AND 34 C DIVIDING ROAD NEAR WINE SHOP,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,111,SOUTH SECTOR 34,0024,2022-02-04,279;337,00:00 to 00:00,IN FRONT OF POLICE STATION SECTOR 34 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,112,SOUTH SECTOR 34,0029,2022-02-12,279;427,23:30 to 23:46,32/33-45/46 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,113,SOUTH SECTOR 34,0043,2022-03-12,279;337,18:00 to 19:00,sector 20 30 32 33 chowk Gurudwara Chowk,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,114,SOUTH SECTOR 34,0045,2022-03-18,185;279;337,21:10 to 21:20,NEAR BRAHMA KUMARI BHAWAN TURN,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,115,SOUTH SECTOR 34,0077,2022-05-06,279;337,13:00 to 21:35,,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,116,SOUTH SECTOR 34,0095,2022-06-04,,09:00 to 17:30,,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,117,SOUTH SECTOR 34,0109,2022-07-10,279;323;427,16:55 to 17:10,IN FRONT OF H NO 3284 SECTOR 46 C CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,118,SOUTH SECTOR 34,0110,2022-07-11,279;337;427,13:45 to 13:55,NEAR GMCH 32,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,119,SOUTH SECTOR 34,0131,2022-08-10,279;337,17:30 to 17:40,NEAR CD TURN SEC 46,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,120,SOUTH SECTOR 34,0135,2022-08-30,279;337,22:30 to 22:45,NEAR SEC 44/45 LIGHT POINT,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,121,SOUTH SECTOR 34,0137,2022-09-03,185;279;337,22:00 to 22:20,Sec 33/45 dividing road Near Masjid Sec 45 Burail,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,122,SOUTH SECTOR 34,0142,2022-09-14,279;337,21:00 to 21:10,NEAR INDIAN OIL PETROL PUMP SECTOR 33,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,123,SOUTH SECTOR 34,0143,2022-09-14,279;337;338,16:20 to 16:35,near 30/32 D/road Sec 30 SIDE NEAR CSIO MAIN GATE,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,124,SOUTH SECTOR 34,0147,2022-10-02,,21:40 to 22:00,infront of Mela Ground Sector 34 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,125,SECTOR-31,0021,2022-02-20,279;337,23:30 to 23:30,Near Tribune Chowk,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,126,SECTOR-31,0026,2022-03-01,279,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,127,SECTOR-31,0027,2022-03-11,279;337,20:50 to 20:50,"Near Petrol Pump, Sector 31,",1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,128,SECTOR-31,0030,2022-03-15,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,129,SECTOR-31,0032,2022-03-15,279,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,130,SECTOR-31,0043,2022-04-05,279;337,07:10 to 07:10,Sec 31/Industrial Area Light Point,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,131,SECTOR-31,0050,2022-04-16,279;337,20:30 to 20:40,N AREA GATE BEHALANA,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,132,SECTOR-31,0084,2022-05-30,279;337,23:20 to 23:20,NEAR SHIV MANDIR HALLOMAJRA LIGHT POINT,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,133,SECTOR-31,0085,2022-06-01,279;337,08:30 to 08:40,NEAR SEC 47 LIGHT POINT SECTOR 47 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,134,SECTOR-31,0086,2022-06-05,279;337,21:00 to 21:13,NEAR TRIBUNE CHOWK SECTOR 31 SIDE,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,135,SECTOR-31,0088,2022-06-06,279;337,12:20 to 13:25,"Near Rehri Market, Ramdarbar,",0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,136,SECTOR-31,0095,2022-06-21,279;337,16:50 to 16:50,HALLO MAJRA TO,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,137,SECTOR-31,0096,2022-06-23,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,138,SECTOR-31,0107,2022-07-16,185;279;427,23:50 to 23:50,"Airport Light Point,",0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,139,SECTOR-31,0111,2022-07-21,279;427,22:37 to 22:40,"Near Tribune Chowk, Zirakpur TO Chandigarh Road,",0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,140,SECTOR-31,0119,2022-07-31,279;427,20:51 to 20:51,"Sector 31/32 Dividing Road, Near Jagan Nath Mandir,",0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,141,SECTOR-31,0131,2022-08-19,279;337,23:40 to 23:55,Airport light pioint,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,142,SECTOR-31,0134,2022-08-25,279;337,05:00 to 05:00,Kali Bari Light Point CHANDIGARH,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,143,SECTOR-31,0142,2022-09-11,279;427,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,144,SECTOR-31,0162,2022-10-10,,21:20 to 21:20,Airport Light Point,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,145,SECTOR-31,0164,2022-10-13,279;337,23:15 to 23:20,NEAR COMMUNITY CENTRE PHASE 2 RAMDARBAR,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,146,SECTOR-31,0169,2022-10-21,,23:30 to 23:45,Sector 31/32 light point,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,147,SECTOR-31,0176,2022-10-28,279;337,12:20 to 12:25,GURUDWARA LIGHT POINT SECTOR 47 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,148,SECTOR-31,0184,2022-11-04,279;337,20:05 to 22:25,PLOT NO 757 INDL AREA PHASE 2 CHD CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,149,SECTOR-31,0185,2022-11-06,279,00:00 to 09:40,NEAR PLOT NO 119 INDL AREA PHASE 2 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,150,SECTOR-31,0195,2022-11-24,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,151,SECTOR-31,0196,2022-11-25,,22:50 to 23:00,Airport light point,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,152,SECTOR-31,0203,2022-12-08,,06:00 to 06:30,NEAR BEAT BOX SECTOR 31,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,153,SECTOR-31,0204,2022-12-11,279;427,03:30 to 04:30,Zirakpur Barrier CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,154,WEST SECTOR 11,0013,2022-02-08,279,02:40 to 02:40,Sec 14/15 Dividing Road Near International Hostel,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,155,WEST SECTOR 11,0014,2022-02-12,,00:00 to 00:00,PEC Light Point Sector11/12,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,156,WEST SECTOR 11,0024,2022-03-04,279;337,20:20 to 20:20,PEC Light Point Sector 11,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,157,WEST SECTOR 11,0034,2022-04-04,279;337,00:10 to 00:10,14/15/24/25 Chwok,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,158,WEST SECTOR 11,0049,2022-05-12,279;323;337;341;506,22:10 to 22:15,Gate No 02 PU CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,159,WEST SECTOR 11,0061,2022-06-16,279;337,19:00 to 19:00,Shivalik Turn Khuda Ali Sher,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,160,WEST SECTOR 11,0070,2022-06-26,279;337,17:20 to 17:20,Near PEC Light Point Sector 11,3.0,Chandigarh Accident Report 2022,annual_report,False
+2022,161,WEST SECTOR 11,0074,2022-07-03,,21:30 to 21:40,,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,162,WEST SECTOR 11,0080,2022-07-09,279;337,21:00 to 21:00,Near Chitkara School Sec 25,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,163,WEST SECTOR 11,0082,2022-07-13,279,02:20 to 02:20,15/16/23/24 Chowk,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,164,WEST SECTOR 11,0090,2022-07-31,279;337,18:00 to 18:00,Near Chitkara School Road,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,165,WEST SECTOR 11,0112,2022-08-26,279;427,23:15 to 23:15,In Front of PEC Gate Road Sector 12 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,166,WEST SECTOR 11,0117,2022-09-01,279;337,14:15 to 14:20,Near Small Chowk Sector 11,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,167,WEST SECTOR 11,0119,2022-09-06,279;337,14:00 to 14:00,Near Mahaluxmi Kiryana Store Sector 25 CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,168,WEST SECTOR 11,0128,2022-09-18,,22:00 to 02:25,Near Relly Ground,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,169,WEST SECTOR 11,0153,2022-11-17,279;337,00:00 to 00:00,Khudda Lohra to Naya Gaon Raod CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,170,WEST SECTOR 11,0154,2022-11-17,279;337,22:30 to 22:35,Near Guru Gobind Singh Bhawan CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,171,WEST SECTOR 11,0168,2022-12-03,279;337,21:45 to 21:55,Near Post Office CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,172,WEST SECTOR 11,0174,2022-12-09,,19:15 to 19:15,Khuda Lahora Brdige to towards Dhanas road,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,173,WEST SECTOR 11,0176,2022-12-12,279;337,15:50 to 15:50,11/12 T/Point Near New OPD Gate PGI Sec 11 CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,174,SECTOR-36,0016,2022-01-19,,21:35 to 21:35,Near 41/42 small Chowk,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,175,SECTOR-36,0022,2022-01-26,279;337,15:15 to 15:15,,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,176,SECTOR-36,0031,2022-02-11,185;279,19:20 to 19:20,,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,177,SECTOR-36,0045,2022-03-06,,01:00 to 01:00,Sector 52/61 Light Point,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,178,SECTOR-36,0049,2022-03-10,,03:00 to 03:00,35/34-43/44 Round About South End Chowk,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,179,SECTOR-36,0066,2022-04-07,,22:00 to 22:00,In front of Water works Dividing road Sector 52/53,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,180,SECTOR-36,0068,2022-04-10,279;336,16:00 to 16:00,In front of ISBT Sector 43 Dividing Road 43/52 CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,181,SECTOR-36,0098,2022-05-13,279;337,17:00 to 17:00,,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,182,SECTOR-36,0100,2022-05-16,,08:45 to 08:45,Road near House No-1849,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,183,SECTOR-36,0116,2022-06-05,279;337,00:00 to 00:00,Light Point Sector 36/37,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,184,SECTOR-36,0119,2022-06-18,,07:45 to 08:10,42/43 Dividing Road,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,185,SECTOR-36,0133,2022-07-23,279;337,23:50 to 23:50,,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,186,SECTOR-36,0149,2022-08-16,185;279;337,02:15 to 02:15,,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,187,SECTOR-36,0174,2022-09-06,,13:15 to 14:00,Sector 34/35 Road,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,188,SECTOR-36,0244,2022-09-22,279;337,10:30 to 10:30,,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,189,SECTOR-36,0260,2022-09-29,279;337,10:00 to 10:00,"Sector 52/53, Dividing road नजदीक कािी कबाडी दुकान",0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,190,SECTOR-36,0282,2022-10-06,,01:00 to 01:00,Near Community center Sec 52/53 Dividing road,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,191,SECTOR-36,0283,2022-10-10,279;337,00:00 to 00:00,IN FRONT OF INSCOL TEMPLE,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,192,SECTOR-36,0288,2022-10-17,,20:30 to 20:50,Sector 23/36 Dividing road Near Iskcon temple Sector 36,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,193,SECTOR-36,0293,2022-11-04,279;337,19:15 to 19:15,,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,194,SECTOR-39,0017,2022-02-04,279;337,13:00 to 13:25,Sector 39/56 dividing road,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,195,SECTOR-39,0018,2022-02-08,279;337,10:00 to 22:25,Sr Sec School sec 56,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,196,SECTOR-39,0027,2022-02-23,,00:00 to 00:00,Sector 41-54 Dividing Road Infront Petrol Pump,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,197,SECTOR-39,0039,2022-03-14,279;337,23:20 to 21:35,sec 40/55 Dividing Road,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,198,SECTOR-39,0059,2022-04-23,279;337,16:44 to 00:30,near Petrol pump main road,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,199,SECTOR-39,0077,2022-05-22,279;337,14:30 to 00:15,Palsora Road sec 55,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,200,SECTOR-39,0090,2022-06-08,279;337,16:30 to 23:20,Dispensary sec 56,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,201,SECTOR-39,0138,2022-09-05,279;337,00:00 to 00:00,Near Guga madi Bus Stop,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,202,SECTOR-39,0140,2022-09-07,279;337,00:00 to 00:00,Sec 38/40 dividing road,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,203,SECTOR-39,0153,2022-09-29,279;337,23:00 to 04:14,,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,204,SECTOR-39,0160,2022-10-08,279;337,14:10 to 16:10,,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,205,SARANGPUR,0027,2022-04-14,,22:40 to 22:55,Near Chowki Wala Peer Ews Colony CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,206,SARANGPUR,0038,2022-06-29,279;337,16:18 to 16:18,Botanical Garden Gate No 1,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,207,SARANGPUR,0045,2022-08-06,279;337,21:40 to 22:10,Near Mullanpur Barrier IRB Complex Trun CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,208,SARANGPUR,0061,2022-09-23,279;337,21:45 to 22:10,Near Laxmi Marble in front of Petrol Pump CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,209,SARANGPUR,0075,2022-11-22,279;337,17:55 to 18:25,Near Shree Ram Marble Dhanas,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,210,MAULI,0002,2022-01-07,279;337,09:00 to 09:00,HALLO MAJRA LIGHT POINT TO CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,211,MAULI,0004,2022-01-08,,09:20 to 09:20,Back Side Tribune Colony Mall Godam CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,212,MAULI,0041,2022-03-22,279;337,11:00 to 11:00,near Govt Sr Sec School Raipur Kalan CHANDIGARH,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,213,MAULI,0071,2022-05-27,279;337,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,214,MAULI,0101,2022-08-14,,20:00 to 20:00,NEAR 2171 MAULI JAGRAN COMPLEX CHANDIGARH,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,215,MAULI,0112,2022-09-03,,20:15 to 20:15,,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,216,MAULI,0117,2022-09-10,279;337,19:00 to 19:00,NEAR KOYLA DEPOT,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,217,MAULI,0122,2022-09-16,279;337,18:00 to 18:00,RD MOTOR MAIN ROAD,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,218,MAULI,0123,2022-09-17,279;337,13:34 to 13:34,NEAR HOLY HEART SCHOOL MJ NEAR GURUDWARA VILL MAULI CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,219,MAULI,0147,2022-11-25,279;337,22:00 to 22:00,MAULI COMPLEX,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,220,I T PARK,0086,2022-12-06,,19:00 to 19:00,"Near Beat Box, Shastri Nagar Mani Majra CHANDIGARH",0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,221,I T PARK,0098,2022-12-23,279;337,21:40 to 21:40,Railway Light Point,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,222,MALOYA,0010,2022-02-12,,11:15 to 11:15,Near Jhampur Barrier,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,223,MALOYA,0019,2022-02-20,279;337,10:45 to 10:45,Near Ziri Mandi Maloya Turn Maloya CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,224,MALOYA,0029,2022-03-20,279;337;338,20:15 to 17:55,Near Dumping Ground,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,225,MALOYA,0033,2022-04-02,279;337,23:30 to 23:40,NEAR SHANI MANDIR MALOYA CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,226,MALOYA,0091,2022-07-30,,,,,Chandigarh Accident Report 2022,annual_report,False
+2022,227,MALOYA,0094,2022-08-02,279;337,20:00 to 20:00,Near Sec 38/38 W Light Point,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,228,MALOYA,0118,2022-09-08,279;337,04:00 to 04:00,Sec 39C to Maloya CHANDIGARH,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,229,MALOYA,0120,2022-09-10,279;337,22:45 to 22:45,Near Snehalya Maloya Road,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,230,MALOYA,0130,2022-10-10,279;337,21:00 to 21:00,Near Gate Dumping Ground Near Dharas Bridge,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,231,MALOYA,0135,2022-10-27,185;279;337,14:00 to 21:55,Near Snehalaya Maloya,1.0,Chandigarh Accident Report 2022,annual_report,False
+2022,232,MALOYA,0153,2022-12-15,,12:00 to 12:00,Near H No 491 Vill Maloya,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,233,MALOYA,0154,2022-12-15,279;337,10:30 to 10:30,Near Govt School EWS Colony Maloya Colony CHANDIGARH,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,234,SECTOR 49,0004,2022-01-19,,22:45 to 22:50,"Sec-45/46,49/50 Light Point",2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,235,SECTOR 49,0007,2022-01-26,279;337,07:00 to 07:00,Sector 44/45/50/51 L/Point,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,236,SECTOR 49,0015,2022-03-03,,20:15 to 08:13,"Sector 44/45,50/51 Light Point",2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,237,SECTOR 49,0031,2022-04-22,,22:25 to 22:30,Sector-45/50 dividing road,4.0,Chandigarh Accident Report 2022,annual_report,False
+2022,238,SECTOR 49,0041,2022-06-06,279;337,19:10 to 19:20,Faida Barrier CHANDIGARH,2.0,Chandigarh Accident Report 2022,annual_report,False
+2022,239,SECTOR 49,0050,2022-08-10,,13:00 to 13:10,45/46/49/50 L/POINT,0.0,Chandigarh Accident Report 2022,annual_report,False
+2022,240,SECTOR 49,0071,2022-11-26,279;337,22:15 to 22:30,NEAR BSNL SOCIETY SECTOR 50 CHANDIGARH,4.0,Chandigarh Accident Report 2022,annual_report,False
+2023,1,CENTRAL SECTOR 17,0004,2023-01-05,279;427,,,,Chandigarh Accident Report 2023,annual_report,False
+2023,2,CENTRAL SECTOR 17,0014,2023-01-28,185;279;337,00:00 to 00:00,Press Light Point Sec 18 Side Dividing Road CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,3,CENTRAL SECTOR 17,0030,2023-03-08,279;337,11:00 to 11:45,In front of H NO 1480,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,4,CENTRAL SECTOR 17,0032,2023-03-12,59,,,,Chandigarh Accident Report 2023,annual_report,False
+2023,5,CENTRAL SECTOR 17,0081,2023-05-21,,02:45 to 03:00,17/18 Dividing Road towards Sec 17 CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,6,CENTRAL SECTOR 17,0082,2023-05-22,279;337,00:53 to 00:53,"Near Bal Bhawan Sector 23, Ward 4 CHANDIGARH",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,7,CENTRAL SECTOR 17,0127,2023-07-22,279;337,00:05 to 00:05,"ISBT Sec 17 Chowk Junction 27, Sector 17 CHANDIGARH",2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,8,CENTRAL SECTOR 17,0129,2023-07-26,279;337;427,08:15 to 20:17,Lenskart Shop SCO No 39 Sec 22 CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,9,CENTRAL SECTOR 17,0130,2023-07-28,279;337,13:30 to 13:30,"Chandigarh ISBT, Sector 17",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,10,CENTRAL SECTOR 17,0135,2023-08-02,279;337,23:03 to 23:03,"Sector 17, Ward 3",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,11,CENTRAL SECTOR 17,0150,2023-08-28,,21:30 to 23:55,Slip Road ISBT Sector-17,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,12,CENTRAL SECTOR 17,0154,2023-09-04,,03:13 to 07:20,Press Light Point Slip Road,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,13,CENTRAL SECTOR 17,0156,2023-09-11,279;337,07:26 to 13:15,Sector 16/17 Light Point,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,14,CENTRAL SECTOR 17,0157,2023-09-16,279;337,18:15 to 19:55,H NO 71 Sector 16 A,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,15,CENTRAL SECTOR 17,0160,2023-09-21,279;337,00:00 to 00:00,Sector 16 CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,16,EAST SECTOR 26,0028,2023-03-06,279;337,09:15 to 09:15,NEAR DC TURN SECTOR 07/08 DIVIDING ROAD,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,17,EAST SECTOR 26,0051,2023-04-27,279;337,11:25 to 11:25,Sec 27/08 Dividing Road,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,18,EAST SECTOR 26,0059,2023-05-16,279;337,08:11 to 08:11,in front of CCET College,3.0,Chandigarh Accident Report 2023,annual_report,False
+2023,19,EAST SECTOR 26,0062,2023-05-26,279;304,09:50 to 09:50,"Sukhna Path, Sector 26",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,20,EAST SECTOR 26,0065,2023-05-29,185;279;337,00:02 to 00:10,Near Gobind sweets Sector 7,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,21,EAST SECTOR 26,0094,2023-07-09,279;337,17:35 to 17:35,"Sukhna Path, Sector 26",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,22,EAST SECTOR 26,0095,2023-07-11,279;337,21:00 to 21:19,"Sector 26E, Ward 19",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,23,EAST SECTOR 26,0100,2023-07-24,,16:00 to 16:15,"Sacred Heart Senior Secondary School, Chandi Path",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,24,EAST SECTOR 26,0104,2023-08-04,279;337,19:00 to 19:52,Near Park No 23,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,25,EAST SECTOR 26,0107,2023-08-11,279;337,00:00 to 00:00,"28/29 dividing road Udyog Path, Sector 29 CHANDIGARH",2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,26,EAST SECTOR 26,0110,2023-08-19,279;337,16:00 to 17:00,07/26 Light Point CHANDIGARH,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,27,EAST SECTOR 26,0114,2023-09-06,279;337,22:10 to 22:10,Dividing Road 28/27 Sector,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,28,EAST SECTOR 26,0120,2023-09-26,279;337,00:00 to 00:00,"Sector 7, Ward 1 CHANDIGARH",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,29,EAST SECTOR 26,0134,2023-11-17,279;337,11:15 to 11:15,"near bargain booze choraha ,Sector 26 CHANDIGARH",2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,30,EAST SECTOR 26,0135,2023-11-29,,10:50 to 10:50,"Sector 29, Ward 20",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,31,PS INDUSTRIAL AREA,0005,2023-01-17,279;337,14:00 to 14:30,"Anda Turn, CHANDIGARH",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,32,PS INDUSTRIAL AREA,0012,2023-02-01,279;427,20:50 to 20:50,Near Railway Bridge Near Colony No 4 light point,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,33,PS INDUSTRIAL AREA,0013,2023-02-06,279;337,23:20 to 23:23,NEAR SAI BABA MANDIR SECTOR 29 CHANDIGARH,3.0,Chandigarh Accident Report 2023,annual_report,False
+2023,34,PS INDUSTRIAL AREA,0026,2023-03-16,279;337,21:00 to 21:00,Near Chandigarh Sweets Phase 1 Ind Area CHANDIGARH,4.0,Chandigarh Accident Report 2023,annual_report,False
+2023,35,PS INDUSTRIAL AREA,0030,2023-04-03,279;337,12:30 to 12:35,Near Garcha Light Point Village Dariya CHANDIGARH,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,36,PS INDUSTRIAL AREA,0043,2023-04-29,279;337,07:15 to 07:30,"Purv Marg, Ward 20",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,37,PS INDUSTRIAL AREA,0052,2023-05-10,279;337,10:20 to 10:20,Near TPT light point,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,38,PS INDUSTRIAL AREA,0058,2023-05-20,279;337,06:15 to 06:15,"Sector 29, Ward 20",2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,39,PS INDUSTRIAL AREA,0062,2023-05-30,279;338,19:30 to 19:40,Village Dariya CHANDIGARH,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,40,PS INDUSTRIAL AREA,0075,2023-06-28,,19:45 to 20:16,Near Plot No 70 Phase I Ind Area CHANDIGARH,6.0,Chandigarh Accident Report 2023,annual_report,False
+2023,41,PS INDUSTRIAL AREA,0094,2023-08-13,279;337,22:20 to 22:34,TPT light point to Sukhna light point side CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,42,PS INDUSTRIAL AREA,0099,2023-08-29,279;337,10:30 to 10:35,Near Tribune Chowk Ind Area Ph I CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,43,PS INDUSTRIAL AREA,0117,2023-09-27,279;337,13:20 to 13:20,NEAR TRIBUNE CHOWK,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,44,PS INDUSTRIAL AREA,0122,2023-10-22,279;337,15:30 to 15:35,Near ACC Cement Godam Village Dariya CHANDIGARH,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,45,PS INDUSTRIAL AREA,0130,2023-11-14,279;337,10:45 to 10:48,"Near Centra Mall, Purv Marg Ind Area chd CHANDIGARH",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,46,MANI MAJRA,0005,2023-02-01,279;336;337,00:00 to 21:50,KALAGRAM LIGHT POINT,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,47,MANI MAJRA,0010,2023-03-13,279;336;337,21:20 to 21:20,MAIN GATE SHIVALIK GARDEN CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,48,MANI MAJRA,0014,2023-03-30,,02:40 to 02:40,HOUSING BOARD TO KALGRAM L/P CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,49,MANI MAJRA,0015,2023-03-30,279,18:30 to 18:35,HOUSING BOARD LIGHT POINT CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,50,MANI MAJRA,0019,2023-04-16,279;336;337,22:40 to 11:40,RMIT SCHOOL CHANDIGARH,12.0,Chandigarh Accident Report 2023,annual_report,False
+2023,51,MANI MAJRA,0048,2023-06-03,279;337,22:15 to 22:15,HOUSING BOARD LIGHT POINT CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,52,MANI MAJRA,0051,2023-06-07,,04:50 to 04:50,"BETWEEN H/B, LIGHT POINT AND FR CINEMA LIGHT POINT",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,53,MANI MAJRA,0105,2023-09-14,279;337,19:30 to 19:30,NEAR HP PETROL PUMP,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,54,MANI MAJRA,0128,2023-11-07,279;337,04:00 to 04:00,"Ward 25, Chandigarh",6.0,Chandigarh Accident Report 2023,annual_report,False
+2023,55,P.S.NORTH,0001,2023-01-02,279,08:00 to 04:30,Near Santri Post Lake,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,56,P.S.NORTH,0003,2023-01-13,,20:07 to 20:38,In front of Bougain Villa Garden Chandigarh CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,57,P.S.NORTH,0004,2023-01-28,279,09:30 to 13:25,,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,58,P.S.NORTH,0014,2023-02-25,279;337,00:00 to 00:00,Sector 10-16 Dividing road Near Matka Chowk CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,59,P.S.NORTH,0049,2023-06-14,279;337,15:07 to 15:07,Near MLA Hostel Sector 3/10 Dividing Road CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,60,P.S.NORTH,0050,2023-06-17,279;337,15:00 to 15:10,Secritriat Turn Sector 9,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,61,P.S.NORTH,0064,2023-07-25,279;337;427,02:16 to 02:16,Near Gurudwara Sector 8,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,62,P.S.NORTH,0067,2023-08-03,,23:00 to 23:00,10/16 Dividing Road,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,63,P.S.NORTH,0077,2023-10-02,279,11:20 to 11:20,Sector 2/3 Small Chowk,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,64,P.S.NORTH,0084,2023-10-15,279;337,23:20 to 23:20,Press Light point CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,65,P.S.NORTH,0093,2023-12-04,279;337,22:30 to 22:36,Near Verka Booth Sector 02/11 Dividing road CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,66,P.S.NORTH,0096,2023-12-13,279;337,14:00 to 14:00,"Kansal Turn, Near Wine shop Kaimbwala CHANDIGARH",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,67,PS,0002,2023-01-12,279;337,08:25 to 08:30,Near HNo 2684 Sector 20C,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,68,PS,0003,2023-01-14,,00:00 to 00:30,SECTOR-21/A CHANDIGARH,8.0,Chandigarh Accident Report 2023,annual_report,False
+2023,69,PS,0057,2023-07-16,279;337,02:30 to 02:30,21 DIVIDING ROAD,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,70,PS,0094,2023-11-02,279;337,,,,Chandigarh Accident Report 2023,annual_report,False
+2023,71,PS,0095,2023-11-02,279;337,18:43 to 19:00,18/19 Dividing Road,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,72,PS,0096,2023-11-03,279;323;332;353;506,14:20 to 14:30,Electronic Market,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,73,PS,0099,2023-11-22,279;337,18:00 to 18:00,19 DIVIDING ROAD,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,74,SOUTH SECTOR 34,0001,2023-01-01,279;337,00:30 to 00:40,Light Point Sector 33/45,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,75,SOUTH SECTOR 34,0030,2023-03-27,,00:20 to 00:31,SECTOR 33/45 DIVIDING ROAD CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,76,SOUTH SECTOR 34,0047,2023-04-23,185;279;427,03:40 to 07:15,sector 33B/33C DIV ROAD,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,77,SOUTH SECTOR 34,0085,2023-06-02,279;337,,,,Chandigarh Accident Report 2023,annual_report,False
+2023,78,SOUTH SECTOR 34,0113,2023-07-24,279;337,19:20 to 19:40,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,79,SOUTH SECTOR 34,0114,2023-07-25,279;427,16:00 to 16:30,NEAR HNO 624 SECTOR 46A,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,80,SOUTH SECTOR 34,0118,2023-07-29,185;279;427,06:00 to 06:15,Outside H No 1042 Sector 46,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,81,SOUTH SECTOR 34,0126,2023-08-10,279;337,19:50 to 20:00,Near H No 1163 Near Radha Madhav Mandir CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,82,SOUTH SECTOR 34,0169,2023-10-23,,18:30 to 20:00,33/34 Dividing Road Near 33/34 44/45 chwok CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,83,SOUTH SECTOR 34,0179,2023-11-16,279;337,14:00 to 16:00,DIV/ROAD SECTOR 30/32 TOWARDS SEC 32 PEDESTERIAN CROSSING,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,84,SOUTH SECTOR 34,0196,2023-12-06,279;337,21:20 to 22:20,NEAR HOUSE No 3601 SECTOR 32 D CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,85,SECTOR-31,0002,2023-01-01,,02:35 to 02:45,Airport light point,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,86,SECTOR-31,0008,2023-01-09,279;337,11:00 to 11:10,VILLAGE BEHLANA,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,87,SECTOR-31,0022,2023-02-18,279;337;427,05:50 to 06:10,BSNL Office turn Industrial Area Ph-2 CHANDIGARH,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,88,SECTOR-31,0048,2023-04-14,279;337,03:30 to 03:40,Airport Light Point,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,89,SECTOR-31,0054,2023-04-25,279,,,,Chandigarh Accident Report 2023,annual_report,False
+2023,90,SECTOR-31,0070,2023-05-15,,17:10 to 17:20,31/IND AREA PHASE 2 LIGHT POINT CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,91,SECTOR-31,0118,2023-07-17,,15:00 to 15:10,NEAR WINE SHOP INDL AREA PHASE 2 CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,92,SECTOR-31,0136,2023-08-16,,21:00 to 11:00,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,93,SECTOR-31,0171,2023-10-12,,16:45 to 18:10,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,94,SECTOR-31,0173,2023-10-16,279;337,14:08 to 17:18,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,95,SECTOR-31,0175,2023-10-22,185;279,03:10 to 08:40,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,96,SECTOR-31,0180,2023-11-14,279,20:00 to 19:25,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,97,SECTOR-31,0191,2023-11-27,,11:00 to 19:05,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,98,SECTOR-31,0212,2023-12-30,,13:18 to 19:05,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,99,WEST SECTOR 11,0003,2023-01-03,279;337,,,,Chandigarh Accident Report 2023,annual_report,False
+2023,100,WEST SECTOR 11,0014,2023-01-18,279;337,10:00 to 10:00,T Point near OPD Gate PGI,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,101,WEST SECTOR 11,0032,2023-02-20,279,13:45 to 13:45,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,102,WEST SECTOR 11,0034,2023-02-21,279;337,08:40 to 08:50,Near PGI Small Chowk,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,103,WEST SECTOR 11,0035,2023-02-23,,23:30 to 23:30,Khudda Lohra Bridge towards Naya Gaon Road,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,104,WEST SECTOR 11,0060,2023-04-13,279;337,00:00 to 00:00,म री गट sector -25,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,105,WEST SECTOR 11,0078,2023-05-07,279;337,19:45 to 19:45,Near HNo 34 Sector 11A,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,106,WEST SECTOR 11,0081,2023-05-13,279,00:00 to 20:25,15/16 Light Point,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,107,WEST SECTOR 11,0130,2023-07-27,279,00:00 to 00:00,Near Saini Bhawan,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,108,WEST SECTOR 11,0135,2023-08-06,279;337,03:43 to 03:43,"Sector 24, Ward 4",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,109,WEST SECTOR 11,0147,2023-08-27,,16:00 to 21:45,PGI Chowk Sector-12,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,110,WEST SECTOR 11,0150,2023-09-05,185;279;337,15:00 to 15:30,JNV School sector 25,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,111,WEST SECTOR 11,0163,2023-09-26,279;337,08:20 to 08:40,"PEC Light Point Vidya Marg, Sector 11 CHANDIGARH",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,112,WEST SECTOR 11,0189,2023-11-01,279;337,09:46 to 09:46,PGI sports complex,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,113,WEST SECTOR 11,0202,2023-11-28,279;337,,,,Chandigarh Accident Report 2023,annual_report,False
+2023,114,SECTOR-36,0026,2023-01-16,279;337,23:35 to 23:35,Road near Furniture Market,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,115,SECTOR-36,0061,2023-02-05,279;337,14:00 to 14:00,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,116,SECTOR-36,0093,2023-04-10,279;337,14:00 to 14:00,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,117,SECTOR-36,0096,2023-04-18,279;337,02:40 to 02:40,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,118,SECTOR-36,0101,2023-04-23,279;337,13:30 to 13:33,,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,119,SECTOR-36,0102,2023-04-24,,15:10 to 15:10,"NH5, Sector 53 CHANDIGARH",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,120,SECTOR-36,0258,2023-08-18,279;337,07:35 to 07:35,,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,121,SECTOR-36,0265,2023-08-20,279;337,10:00 to 10:00,Road near Furniture Market,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,122,SECTOR-36,0267,2023-08-23,279;337,09:00 to 09:00,,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,123,SECTOR-36,0275,2023-08-30,,00:00 to 00:00,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,124,SECTOR-36,0327,2023-09-25,279;337,03:30 to 14:34,Attawa Chowk Between,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,125,SECTOR-36,0387,2023-10-27,279;337,23:30 to 23:30,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,126,SECTOR-36,0403,2023-11-04,,21:25 to 21:25,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,127,SECTOR-36,0439,2023-11-27,279;337,09:00 to 09:00,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,128,SECTOR-36,0448,2023-12-07,279,16:15 to 16:15,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,129,SECTOR-36,0449,2023-12-11,279;337,14:00 to 14:00,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,130,SECTOR-36,0473,2023-12-24,279;337,00:00 to 00:00,,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,131,SECTOR-36,0481,2023-12-27,279;337,11:40 to 11:40,,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,132,SECTOR-39,0003,2023-01-06,,19:40 to 03:04,Near PNB Bank CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,133,SECTOR-39,0033,2023-03-12,,00:00 to 03:01,,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,134,SECTOR-39,0046,2023-03-25,279;337,00:00 to 16:30,,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,135,SECTOR-39,0066,2023-04-23,279;337,00:05 to 00:05,Near Ram leela Ground Sector 40 CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,136,SECTOR-39,0084,2023-05-13,,14:30 to 15:00,,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,137,SECTOR-39,0109,2023-06-16,279,18:15 to 18:15,"NH5, Sector 55 CHANDIGARH",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,138,SECTOR-39,0115,2023-07-13,,15:50 to 15:50,Near Kashyap Rajput Dharmshala CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,139,SECTOR-39,0137,2023-08-04,,05:00 to 05:00,Near Community Centre,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,140,SECTOR-39,0143,2023-08-20,279;337,07:30 to 07:30,Near Community Centre,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,141,SECTOR-39,0147,2023-08-26,279;337,00:00 to 00:00,,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,142,SECTOR-39,0154,2023-09-07,279,18:30 to 18:30,Near 38/38W Light Point,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,143,SECTOR-39,0165,2023-09-26,279;337,21:30 to 21:30,"Sector 38, Ward 8",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,144,SECTOR-39,0166,2023-09-26,279;337,18:50 to 19:00,"infront of SCO No 76,",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,145,SECTOR-39,0181,2023-10-26,279;337,10:15 to 10:15,"Police Station, Sector 39",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,146,SECTOR-39,0184,2023-11-08,279;337,20:00 to 21:50,,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,147,SARANGPUR,0015,2023-02-23,279;337,15:30 to 16:00,"Near HNo 1041 EWS Colony, Dhanas CHANDIGARH",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,148,SARANGPUR,0033,2023-05-17,279;304;337,17:45 to 17:52,"Near Community Center EWS Colony, Dhanas CHANDIGARH",2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,149,SARANGPUR,0035,2023-05-26,279;337,19:30 to 20:00,"On road infront of HNo 1072, HBC Dhanas CHANDIGARH",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,150,SARANGPUR,0069,2023-08-02,279;337,20:45 to 20:45,near dushera ground dhanas,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,151,SARANGPUR,0095,2023-09-23,279;337,,,,Chandigarh Accident Report 2023,annual_report,False
+2023,152,SARANGPUR,0115,2023-11-28,,18:30 to 18:34,Zebra Crossing Near Shri Nath Marble CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,153,SARANGPUR,0118,2023-12-14,,08:45 to 09:30,Rohi marble vill sarangpur,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,154,SARANGPUR,0124,2023-12-26,279;337,23:06 to 23:06,khuda jassu near bridge,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,155,MAULI,0040,2023-04-02,279;337,22:00 to 22:00,EWS LIGHT POINT,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,156,MAULI,0097,2023-08-14,279;337,10:00 to 10:00,near Govt School Raipur Kalan,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,157,MAULI,0107,2023-09-07,,13:30 to 13:30,Near PS MJ Chowk Mauli Jagran CHANDIGARH,4.0,Chandigarh Accident Report 2023,annual_report,False
+2023,158,MAULI,0147,2023-12-11,279;337,09:28 to 09:28,citco petrol pump,4.0,Chandigarh Accident Report 2023,annual_report,False
+2023,159,I T PARK,0004,2023-02-02,279;337,21:40 to 23:14,On Road Shastri Nagar,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,160,I T PARK,0011,2023-03-07,279;337,,,,Chandigarh Accident Report 2023,annual_report,False
+2023,161,I T PARK,0055,2023-07-25,,12:20 to 12:40,SHASTRI NAGAR L/ POINT,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,162,I T PARK,0057,2023-07-30,185;279;337,00:30 to 01:15,NEAR DLF MALL,14.0,Chandigarh Accident Report 2023,annual_report,False
+2023,163,I T PARK,0067,2023-08-26,279;337,03:15 to 03:49,SHASTRI NAGAR LIGHT POINT CHANDIGARH,2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,164,I T PARK,0094,2023-12-15,279;336,10:50 to 13:05,"near KBS Farm House Shastri nagar, Kishangarh",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,165,MALOYA,0031,2023-03-21,279;337,00:00 to 00:00,Near Snehalya Maloya,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,166,MALOYA,0040,2023-04-20,,08:10 to 08:10,Near Bus Stand Maloya,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,167,MALOYA,0055,2023-05-08,279;337,18:11 to 18:11,"Near Shuni Mandir Ward 6, Chandigarh CHANDIGARH",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,168,MALOYA,0060,2023-05-14,,00:19 to 00:19,"Maloya, Ward 7 CHANDIGARH",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,169,MALOYA,0063,2023-05-25,,23:40 to 23:40,Near Sunny Mandir Maloya Colony CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,170,MALOYA,0067,2023-06-09,279;337,18:55 to 18:55,Near Beat Box EWS Colony Maloy CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,171,MALOYA,0068,2023-06-15,,22:44 to 22:44,"Maloya, Ward 7 Gwala Colony",1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,172,MALOYA,0073,2023-06-25,,20:30 to 20:30,Near H No 857 DMC Sector 38 West CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,173,MALOYA,0115,2023-09-23,279,22:40 to 22:40,Dadu Majra Light Point,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,174,MALOYA,0124,2023-10-09,279;304,06:15 to 06:15,"Maloya, Ward 7 CHANDIGARH",0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,175,SECTOR 49,0003,2023-01-07,,07:49 to 11:20,49/50/45/46 L/POint,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,176,SECTOR 49,0019,2023-03-18,279;337,17:00 to 17:05,turn near community centre Sector 50 CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,177,SECTOR 49,0036,2023-05-11,279;337,18:59 to 18:59,"near CRPF Post Sector 51, Main road Chd CHANDIGARH",2.0,Chandigarh Accident Report 2023,annual_report,False
+2023,178,SECTOR 49,0045,2023-07-05,279;337,20:00 to 20:15,Light Point CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,179,SECTOR 49,0048,2023-07-21,279;337,01:00 to 01:20,Sector 50/51 Dividing road back side Model Jail CHANDIGARH,0.0,Chandigarh Accident Report 2023,annual_report,False
+2023,180,SECTOR 49,0052,2023-08-05,185;279;337,01:30 to 01:40,Tribune Society Sector 50,4.0,Chandigarh Accident Report 2023,annual_report,False
+2023,181,SECTOR 49,0061,2023-09-19,185;279;337;353,18:45 to 18:50,Sec-51/44 Diving road Sec-44 side CHANDIGARH,1.0,Chandigarh Accident Report 2023,annual_report,False
+2023,182,SECTOR 49,0085,2023-12-25,,17:00 to 17:10,Booth no 160 Motor Market,3.0,Chandigarh Accident Report 2023,annual_report,False
+2024,1,CENTRAL SECTOR 17,0020,2024-02-20,279;337,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,2,CENTRAL SECTOR 17,0070,2024-04-18,279;337,13:00 to 13:29,Light Point near Kiran Cinema Sector 22 CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,3,CENTRAL SECTOR 17,0094,2024-05-20,279;337,01:00 to 02:00,Cricket Stadium Chowk,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,4,CENTRAL SECTOR 17,0124,2024-07-05,125,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,5,CENTRAL SECTOR 17,0165,2024-09-18,106,17:00 to 17:30,Aroma Light Point Sec 22,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,6,CENTRAL SECTOR 17,0168,2024-09-22,125,00:00 to 00:00,Sector 17/18 Light Point,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,7,CENTRAL SECTOR 17,0200,2024-11-18,125,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,8,EAST SECTOR 26,0001,2024-01-03,279;337,22:00 to 22:00,NEAR KHALSA COLLAGE SECTOR 26 CHANDIGARH,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,9,EAST SECTOR 26,0020,2024-03-10,279;337,09:30 to 09:33,Near EWS Flat Light Point,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,10,EAST SECTOR 26,0021,2024-03-20,279;337,18:40 to 18:40,"Oriental Lounge, Madhya Marg",2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,11,EAST SECTOR 26,0023,2024-03-23,,13:35 to 13:40,"Purv Marg, Sector 26E",3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,12,EAST SECTOR 26,0041,2024-04-26,,22:00 to 22:08,Near ITI Gate CHANDIGARH,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,13,EAST SECTOR 26,0043,2024-04-30,279;337,18:55 to 18:55,"Purv Marg, Sector 26E",2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,14,EAST SECTOR 26,0048,2024-05-08,,05:00 to 05:00,NEAR SCO NO 42,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,15,EAST SECTOR 26,0054,2024-05-19,279,00:15 to 00:15,Near CCET Collage Water Works CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,16,EAST SECTOR 26,0057,2024-05-22,279;337,12:55 to 13:00,"Near Gaet No 02 CCET Collage Sector 26, CHANDIGARH",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,17,EAST SECTOR 26,0058,2024-05-22,279;337;338,14:00 to 14:00,Near BDC Light Point,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,18,EAST SECTOR 26,0064,2024-06-08,279;337,13:10 to 13:40,Sector 26/27 Dividing Road,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,19,EAST SECTOR 26,0081,2024-07-16,125,08:30 to 08:40,near Golfclub kishangarh road,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,20,EAST SECTOR 26,0083,2024-07-20,125,10:00 to 10:00,Near Petrol Pump Motor Market Sector 28 CHANDIGARH,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,21,EAST SECTOR 26,0088,2024-07-30,125,19:45 to 19:45,Near CCET College wall Back side Barsati Dhaba,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,22,EAST SECTOR 26,0092,2024-08-07,125,06:30 to 06:30,27/28/29/30 Chowk,4.0,Chandigarh Accident Report 2024,annual_report,False
+2024,23,EAST SECTOR 26,0097,2024-08-28,279;337,12:15 to 12:30,Sector-26 and Sector 07 Light Point Near Khalsa,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,24,EAST SECTOR 26,0100,2024-09-04,125,19:30 to 19:33,Light Point KBDAV School Sector-7 CHANDIGARH,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,25,EAST SECTOR 26,0102,2024-09-10,125,08:51 to 08:51,"Sector 26, Ward 19",2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,26,EAST SECTOR 26,0112,2024-10-12,125,18:24 to 18:24,"Sacred Heart Senior Secondary School, Chandi Path",4.0,Chandigarh Accident Report 2024,annual_report,False
+2024,27,EAST SECTOR 26,0117,2024-10-25,125,21:45 to 21:55,"28/27 dividing road Chandi Path, Sector 28 CHANDIGARH",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,28,EAST SECTOR 26,0121,2024-11-02,125,09:54 to 09:54,DC Turn Sector 07,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,29,EAST SECTOR 26,0125,2024-11-21,125,17:00 to 17:30,19/7 Dividing road,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,30,EAST SECTOR 26,0127,2024-11-24,125,15:35 to 15:35,"Near Booth No 41 Sector 28, Ward 18 CHANDIGARH",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,31,EAST SECTOR 26,0132,2024-12-04,125,13:10 to 13:10,"27/28/29/30 Chowk Sector 27, Ward 18 CHANDIGARH",2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,32,PS INDUSTRIAL AREA,0016,2024-02-26,279;337,05:30 to 05:35,"Sector 29/30 L/Point Chandi Path, Sector 29 CHANDIGARH",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,33,PS INDUSTRIAL AREA,0026,2024-03-19,,15:40 to 15:40,"Slip road, Near Poultry farm chowk,",2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,34,PS INDUSTRIAL AREA,0040,2024-04-09,279;337,00:00 to 09:30,Near Ordinance Cable factory turn CHANDIGARH,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,35,PS INDUSTRIAL AREA,0047,2024-05-06,279,14:05 to 14:05,Near Light Point Slip Road Hallo Majra Chowk Ind Area,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,36,PS INDUSTRIAL AREA,0048,2024-05-07,279,01:10 to 01:15,"ITI light point Purv Marg,",3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,37,PS INDUSTRIAL AREA,0058,2024-06-01,279;337,17:10 to 17:16,Near Verka Plant Phase 1 Ind Area CHANDIGARH,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,38,PS INDUSTRIAL AREA,0059,2024-06-01,,12:00 to 14:46,Plot no 127 CHANDIGARH,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,39,PS INDUSTRIAL AREA,0060,2024-06-01,279;337,22:30 to 23:28,Near Burada Ground,4.0,Chandigarh Accident Report 2024,annual_report,False
+2024,40,PS INDUSTRIAL AREA,0075,2024-07-06,125,19:22 to 19:50,Near Plot no 367 Ind Area,5.0,Chandigarh Accident Report 2024,annual_report,False
+2024,41,PS INDUSTRIAL AREA,0086,2024-09-07,121,02:05 to 02:05,"Sector 29, Ward 20",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,42,PS INDUSTRIAL AREA,0087,2024-09-08,125;281,15:50 to 16:16,near Garcha Light Point,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,43,PS INDUSTRIAL AREA,0100,2024-10-18,185;125;281,23:30 to 00:15,Colony no 4 CHANDIGARH,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,44,PS INDUSTRIAL AREA,0104,2024-11-11,106;281,00:20 to 00:40,29/30 Dividing Road,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,45,MANI MAJRA,0005,2024-01-05,,20:30 to 21:30,MANSA DEVI ROAD MOTOR MARKET CHANDIGARH,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,46,MANI MAJRA,0007,2024-01-07,,12:40 to 21:30,NEAR FR BUS STOP,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,47,MANI MAJRA,0009,2024-01-17,279;337,14:30 to 14:35,NEAR BITTA PETROL PUMP NEAR KALAGRAM LIGHT POINT CHANDIGARH,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,48,MANI MAJRA,0032,2024-03-13,279;337,14:05 to 21:00,Near HOUSING BOARD LIGHT POINT CHANDIGARH,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,49,MANI MAJRA,0081,2024-05-18,279;337,13:00 to 13:00,"Ward 24, NEAR HOUSING BOARD CHANDIGARH",3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,50,MANI MAJRA,0085,2024-06-03,279;337;427,05:00 to 05:40,,10.0,Chandigarh Accident Report 2024,annual_report,False
+2024,51,MANI MAJRA,0089,2024-06-13,,20:03 to 20:03,Housing Board L/P near Red,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,52,MANI MAJRA,0104,2024-07-05,125,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,53,MANI MAJRA,0107,2024-07-08,125,09:00 to 09:30,OLD ROPAR ROAD MANSA DEVI TURN CHANDIGARH,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,54,MANI MAJRA,0108,2024-07-12,106,10:45 to 10:45,NEAR RAILWAY BRIDGE LITTLE FUTHER FROM KALAGRA M CHANDIGARH,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,55,MANI MAJRA,0119,2024-09-27,125,00:10 to 00:13,Housing Board light point,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,56,MANI MAJRA,0133,2024-11-30,125,20:15 to 20:15,Main Road NAC Mani Majra,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,57,P.S.NORTH,0002,2024-01-18,,18:34 to 13:55,Sector 8 A CHANDIGARH,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,58,P.S.NORTH,0010,2024-02-19,279;337,12:40 to 13:10,Near Petrol Pump Entry Gate,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,59,P.S.NORTH,0035,2024-05-01,,09:00 to 09:21,Sector 5/8 Dividing road,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,60,P.S.NORTH,0036,2024-05-07,,11:50 to 11:50,Sector 9/10 Dividing Road Back,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,61,P.S.NORTH,0038,2024-05-15,,22:10 to 22:10,"Back side DAV College Sector 10, Near Skating ring",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,62,P.S.NORTH,0062,2024-06-15,185;279;427,03:30 to 03:45,"Near Beat Box Sukhna Lake,",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,63,P.S.NORTH,0074,2024-07-09,125,22:52 to 16:47,2/11 Dividing Road,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,64,P.S.NORTH,0077,2024-07-16,,15:24 to 15:24,"Sector 6, Vigyan Path",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,65,P.S.NORTH,0096,2024-09-01,106,12:50 to 12:55,Sector 2/3-10/11 Chowk,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,66,P.S.NORTH,0107,2024-09-17,106,19:30 to 19:35,near meat Shop near Mehak Nursery CHANDIGARH,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,67,P.S.NORTH,0121,2024-12-08,125,04:20 to 04:40,near Punjab Governor House,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,68,PS,0001,2024-01-01,279;427,23:45 to 02:00,Booth No 4-5 CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,69,PS,0008,2024-01-28,279;337,09:57 to 10:00,20/21 Dividing road,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,70,PS,0016,2024-03-17,,22:25 to 22:25,"20/30 Light point Sukhna Path, Sector 30 CHANDIGARH",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,71,PS,0028,2024-04-26,185;279;427,02:30 to 02:42,18/19/20/21 Chowk,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,72,PS,0041,2024-05-17,279;337,16:00 to 16:00,18/19/20/21 Chowk,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,73,PS,0042,2024-05-22,,09:35 to 09:40,Sec-18/19/20/21 Chowk,6.0,Chandigarh Accident Report 2024,annual_report,False
+2024,74,PS,0043,2024-05-22,279;337,00:00 to 00:00,NEAR SEC-20/30 L/POINT,5.0,Chandigarh Accident Report 2024,annual_report,False
+2024,75,PS,0071,2024-09-03,125;281,02:00 to 02:20,,4.0,Chandigarh Accident Report 2024,annual_report,False
+2024,76,PS,0075,2024-09-16,125;281,19:30 to 19:30,Sector 19 CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,77,PS,0077,2024-09-29,281,13:08 to 13:08,SECTOR 21 B CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,78,PS,0081,2024-10-09,125;281,06:30 to 06:30,NEAR LOCAL BUS STOP,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,79,SOUTH SECTOR 34,0048,2024-04-10,279;337;338,07:30 to 07:56,Near 45/46 light point,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,80,SOUTH SECTOR 34,0078,2024-05-29,279;337,20:00 to 21:00,Near Piccadly CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,81,SOUTH SECTOR 34,0125,2024-08-10,106,15:30 to 15:30,sector 32/46/33/45 Chowk,10.0,Chandigarh Accident Report 2024,annual_report,False
+2024,82,SOUTH SECTOR 34,0156,2024-09-24,125,07:40 to 08:15,Sector 44/45 Light Point,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,83,SOUTH SECTOR 34,0178,2024-11-19,125,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,84,SOUTH SECTOR 34,0200,2024-12-16,125,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,85,SOUTH SECTOR 34,0208,2024-12-23,106;125(a);281,23:20 to 23:40,on foot path road side near main gate Police station,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,86,SECTOR-31,0003,2024-01-02,279,14:00 to 14:20,POLUTRY FARM LIGHT HALLOMAJRA CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,87,SECTOR-31,0012,2024-01-28,279;337,09:00 to 10:15,Infront of Central ware house FCI Indl/Area Ph-2,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,88,SECTOR-31,0039,2024-03-02,279;337,16:00 to 16:10,NEAR CRPF GATE NO 2 HALLOMAJRA CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,89,SECTOR-31,0063,2024-03-28,279;337,00:00 to 00:00,AIRPORT LIGHT POINT HALLOMAJRA CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,90,SECTOR-31,0084,2024-04-29,279;337,02:00 to 02:15,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,91,SECTOR-31,0087,2024-05-06,279;333;337;338;353,18:35 to 22:00,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,92,SECTOR-31,0152,2024-08-10,125,11:45 to 11:45,Hallo Majra Light point,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,93,SECTOR-31,0156,2024-08-14,125,04:15 to 15:15,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,94,SECTOR-31,0163,2024-08-26,125,21:00 to 13:25,Near Power Grid,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,95,SECTOR-31,0195,2024-10-03,125,19:00 to 02:30,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,96,SECTOR-31,0211,2024-10-18,125,10:30 to 10:30,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,97,SECTOR-31,0241,2024-11-29,125,22:30 to 22:30,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,98,SECTOR-31,0242,2024-12-03,125,22:00 to 22:00,,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,99,WEST SECTOR 11,0027,2024-02-27,,19:10 to 19:10,"Ward 5, Chandigarh",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,100,WEST SECTOR 11,0046,2024-04-03,,17:30 to 23:50,,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,101,WEST SECTOR 11,0054,2024-04-17,279;337,21:20 to 21:40,Near Wine shop Gate NO 2,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,102,WEST SECTOR 11,0059,2024-04-29,279;337,21:30 to 22:00,In between Khuda Lahora bridge,4.0,Chandigarh Accident Report 2024,annual_report,False
+2024,103,WEST SECTOR 11,0061,2024-05-03,279;337;427,03:15 to 03:20,Near HNo 12 Sector 15A,6.0,Chandigarh Accident Report 2024,annual_report,False
+2024,104,WEST SECTOR 11,0067,2024-05-23,279;337,08:30 to 09:45,,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,105,WEST SECTOR 11,0073,2024-06-17,,23:25 to 23:35,"Vidya Marg, Sector 15",4.0,Chandigarh Accident Report 2024,annual_report,False
+2024,106,WEST SECTOR 11,0116,2024-09-07,125,23:30 to 23:40,14/15 light point 14/15 light point CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,107,WEST SECTOR 11,0120,2024-09-19,106,00:00 to 00:00,Back side S D School near h no 2173 turn CHANDIGARH,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,108,WEST SECTOR 11,0133,2024-10-21,125,19:25 to 19:25,"B 179-180, Vidya Marg",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,109,WEST SECTOR 11,0151,2024-12-11,106,06:30 to 06:30,Near Dhanas Lake Turn road,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,110,SECTOR-36,0016,2024-02-07,,14:15 to 14:15,"Near HNo 2520, Sec-35/C, CHD",1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,111,SECTOR-36,0043,2024-03-07,,21:00 to 21:00,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,112,SECTOR-36,0085,2024-04-30,,17:21 to 18:25,Infront ISBT Road Sector-43,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,113,SECTOR-36,0179,2024-08-26,125,12:45 to 12:45,Sector 35/43 Dividing Road,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,114,SECTOR-36,0181,2024-08-28,125,09:30 to 09:30,41/42 Dividing Road,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,115,SECTOR-36,0190,2024-09-08,125,17:00 to 17:25,Sector 43/44 Light Point,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,116,SECTOR-36,0216,2024-10-18,106,00:18 to 00:18,In front of Gurudwara Sahib Sector 53 CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,117,SECTOR-36,0221,2024-10-24,125,20:10 to 20:10,Sector 43-44 Dividing Road In front of Hotel Park Grand,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,118,SECTOR-36,0227,2024-10-28,125,13:15 to 13:15,,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,119,SECTOR-36,0235,2024-11-06,106;125(a);281,10:45 to 10:45,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,120,SECTOR-36,0236,2024-11-06,125,09:15 to 09:15,,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,121,SECTOR-36,0252,2024-12-08,125,16:30 to 16:30,Sector 41/42 Dividing Road,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,122,SECTOR-36,0259,2024-12-29,106;125(a);281,11:02 to 11:02,"Near Kajheri Chowk Sec 42 side NH5, Sector 53 CHANDIGARH",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,123,SECTOR-39,0009,2024-01-09,279,23:15 to 23:25,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,124,SECTOR-39,0012,2024-01-16,279;337,21:25 to 21:25,Near Sec 38/38West/39/40 Chowk CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,125,SECTOR-39,0052,2024-03-27,279;337,09:30 to 09:30,Sec 37/41 Light Point,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,126,SECTOR-39,0072,2024-04-25,279,00:00 to 00:00,,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,127,SECTOR-39,0110,2024-07-09,125,16:27 to 01:02,Sector 41/54 Dividing Road,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,128,SECTOR-39,0111,2024-07-11,106,19:15 to 16:58,"Near Badheri Barrier Sector 55,",1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,129,SECTOR-39,0114,2024-07-25,121,01:30 to 12:00,25/38 Dividing Road,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,130,SECTOR-39,0130,2024-08-17,125,00:00 to 00:00,Near H No 3532 Coal Depot Sector 37 CHANDIGARH,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,131,SECTOR-39,0141,2024-09-01,106,12:15 to 12:20,Sec 40/41 L/P Sec 40 Side Near Hanuman Mandir CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,132,SECTOR-39,0159,2024-10-15,125,22:50 to 22:50,Near Vishav Karma Mandir Sector 55 Palsora,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,133,SECTOR-39,0171,2024-11-18,125,12:15 to 12:15,"Infront of H No 811, Sector 38A,",2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,134,SECTOR-39,0192,2024-12-30,125,00:50 to 00:50,Near Krishna market Chowk Sector 41 CHANDIGARH,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,135,SARANGPUR,0015,2024-02-26,279;337,00:14 to 00:14,Milk Colony Dhanas L/P,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,136,SARANGPUR,0034,2024-04-28,,12:30 to 12:30,Light Point Milk Colony,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,137,SARANGPUR,0063,2024-09-17,106,08:30 to 08:30,Near Wine Shop,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,138,SARANGPUR,0072,2024-10-28,106,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,139,SARANGPUR,0077,2024-11-16,106;281,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,140,SARANGPUR,0082,2024-12-20,125;281,19:15 to 20:00,Light point Sarangpur near Kabari Market CHANDIGARH,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,141,MAULI,0038,2024-04-06,279;304,19:51 to 19:51,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,142,MAULI,0061,2024-06-29,279;337,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,143,MAULI,0079,2024-10-08,125,00:40 to 01:00,"Near Pepsi Turn, Makhan Majra",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,144,MAULI,0081,2024-10-09,106,21:30 to 21:30,KHERA MANDIR MAULI JAGRAN CHANDIGARH,5.0,Chandigarh Accident Report 2024,annual_report,False
+2024,145,MAULI,0092,2024-11-01,125,17:30 to 19:00,,5.0,Chandigarh Accident Report 2024,annual_report,False
+2024,146,MAULI,0102,2024-12-29,125,14:30 to 14:30,T Point road CHANDIGARH,10.0,Chandigarh Accident Report 2024,annual_report,False
+2024,147,I T PARK,0013,2024-03-15,279;336,19:15 to 19:25,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,148,I T PARK,0033,2024-05-03,,05:47 to 05:47,SHASTRI NAGAR LIGHT POINT SHASTRI NAGAR L/P Chandigarh CHANDIGARH,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,149,I T PARK,0044,2024-07-03,279;337,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,150,I T PARK,0045,2024-07-08,,,,,Chandigarh Accident Report 2024,annual_report,False
+2024,151,I T PARK,0071,2024-12-12,106;281,14:40 to 14:40,"Ward 26, Chandigarh",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,152,MALOYA,0008,2024-02-06,279;337,00:00 to 00:00,Near Booth No 729-730,2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,153,MALOYA,0011,2024-02-07,279;337,23:00 to 23:00,"Sector 38 West, Ward 8",1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,154,MALOYA,0023,2024-03-01,279;337,00:00 to 22:00,NEAR SMALL PULIA,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,155,MALOYA,0034,2024-03-29,,07:16 to 23:51,"Pashchim Marg, Sector 38 West",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,156,MALOYA,0035,2024-03-29,279;337,19:15 to 23:48,"Pashchim Marg, Sector 38",1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,157,MALOYA,0043,2024-04-23,279;337,14:00 to 22:05,Ziri mandi Turn Maloya,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,158,MALOYA,0065,2024-07-27,125;185;281,22:09 to 22:09,"NEAR MANDI GROUND DMC SEC 38W Ward 8, Chandigarh",1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,159,MALOYA,0093,2024-11-21,125;281,19:15 to 19:15,Near Police Station Maloya Maloya CHANDIGARH,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,160,MALOYA,0110,2024-12-22,106;281,10:30 to 10:30,Near Main Road Petrol Pump Sector-38 West CHANDIGARH,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,161,SECTOR 49,0007,2024-02-17,279;337,23:45 to 11:45,Near Wine Shop Sector 48,1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,162,SECTOR 49,0014,2024-03-11,279;337,15:30 to 15:40,"near Sec-46,47/48,49 Chowk Opposite Petrol Pump",2.0,Chandigarh Accident Report 2024,annual_report,False
+2024,163,SECTOR 49,0024,2024-05-02,279;337,14:23 to 14:30,"near gate BSNL Society Sector 50, CHANDIGARH",1.0,Chandigarh Accident Report 2024,annual_report,False
+2024,164,SECTOR 49,0037,2024-06-26,279;337,22:30 to 22:30,Near BJ Enclave Sector 50,6.0,Chandigarh Accident Report 2024,annual_report,False
+2024,165,SECTOR 49,0047,2024-07-18,281,00:10 to 00:10,Sector 45/46/49/50 Light Point,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,166,SECTOR 49,0053,2024-07-31,106;125;281,14:53 to 14:53,"Near Sports Complex Sector 51, BJ Society CHANDIGARH",0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,167,SECTOR 49,0059,2024-08-12,11;281;325,23:38 to 23:38,,0.0,Chandigarh Accident Report 2024,annual_report,False
+2024,168,SECTOR 49,0071,2024-09-03,,17:00 to 20:00,SECTOR 51 AB CHANDIGARH,4.0,Chandigarh Accident Report 2024,annual_report,False
+2024,169,SECTOR 49,0083,2024-10-22,125,19:15 to 19:15,2197C BLOCK NO 15 SECTOR 63 CHANDIGARH,3.0,Chandigarh Accident Report 2024,annual_report,False
+2024,170,SECTOR 49,0096,2024-12-02,121;125;132;221;281;351,22:35 to 22:35,BACK SIDE BURAIL JAIL,0.0,Chandigarh Accident Report 2024,annual_report,False
+2025,1,CENTRAL SECTOR 17,0032,2025-03-20,125;281,13:30 to 16:11,Residance Area AB Road,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,2,CENTRAL SECTOR 17,0103,2025-07-05,125,19:45 to 19:45,in front of Post Office Sector 23A,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,3,CENTRAL SECTOR 17,0109,2025-07-13,106;281,,,,Chandigarh Accident Report 2025,annual_report,False
+2025,4,CENTRAL SECTOR 17,0124,2025-08-08,125,,,,Chandigarh Accident Report 2025,annual_report,False
+2025,5,CENTRAL SECTOR 17,0153,2025-10-08,125;281,07:30 to 09:15,Near Beat Box CHANDIGARH,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,6,CENTRAL SECTOR 17,0159,2025-11-15,106;281,09:00 to 09:32,,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,7,EAST SECTOR 26,0007,2025-01-15,125,14:40 to 14:40,Dividing Road Sec 27/30,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,8,EAST SECTOR 26,0008,2025-01-16,281,20:00 to 20:13,"7/26 Light Point Sector 26,",1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,9,EAST SECTOR 26,0014,2025-01-31,281,05:20 to 05:50,Railway light point towards TPT L/Point near CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,10,EAST SECTOR 26,0020,2025-02-09,125,06:00 to 06:05,"Dividing Road Sector 28/29,",4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,11,EAST SECTOR 26,0031,2025-03-06,125,23:00 to 23:00,,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,12,EAST SECTOR 26,0036,2025-03-27,125,07:51 to 07:51,"Sector 28, Ward 18",2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,13,EAST SECTOR 26,0057,2025-05-31,125,12:30 to 13:06,Grain Market Chowk towards police Line Sector 26,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,14,EAST SECTOR 26,0059,2025-06-07,125,12:40 to 12:40,Near Kothi No 195,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,15,EAST SECTOR 26,0067,2025-06-20,125,21:35 to 21:55,"Near Stair No 04 Sukhna lake Chandi Path, Sector 26",1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,16,EAST SECTOR 26,0100,2025-09-27,125,07:43 to 07:50,"DC Turn Sector 7, Ward 1",1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,17,EAST SECTOR 26,0130,2025-12-02,125,12:30 to 12:30,"Near House No 101 BDC Sector 26E, CHANDIGARH",5.0,Chandigarh Accident Report 2025,annual_report,False
+2025,18,PS INDUSTRIAL AREA,0005,2025-01-14,125,05:38 to 03:05,"Booth Market Sector 29/C, Ward 20 CHANDIGARH",2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,19,PS INDUSTRIAL AREA,0014,2025-02-09,106,22:50 to 02:00,Infront of Centra Mall Light,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,20,PS INDUSTRIAL AREA,0019,2025-02-15,125,10:00 to 23:05,Dividing Road Sector 29/30 Near H No1523/1,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,21,PS INDUSTRIAL AREA,0022,2025-02-25,125,03:15 to 03:28,Centra Mall Light Point,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,22,PS INDUSTRIAL AREA,0025,2025-03-09,125,17:00 to 17:10,TRIBUNE CHOWK SLIP ROAD NEAR HOTEL NOVOTAL,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,23,PS INDUSTRIAL AREA,0027,2025-03-21,125,21:30 to 22:00,"Near Parking CBI Office Sector 30, CHANDIGARH",4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,24,PS INDUSTRIAL AREA,0033,2025-05-02,106,13:10 to 15:00,Sector 29/30 Dividing Road,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,25,PS INDUSTRIAL AREA,0035,2025-05-13,185;281,23:30 to 04:25,CBI Colony CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,26,PS INDUSTRIAL AREA,0037,2025-05-19,125,06:25 to 06:25,"GMCH Sector 32, Chowk towards Near Sector 29/30 Light Point CHANDIGARH",4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,27,PS INDUSTRIAL AREA,0042,2025-05-30,125,10:36 to 22:57,"Near Sai Baba Mandir,",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,28,PS INDUSTRIAL AREA,0046,2025-06-08,125,06:20 to 21:48,"Road Near Geeta Press Ind/Area Phase 1,",3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,29,PS INDUSTRIAL AREA,0058,2025-06-25,125,06:30 to 06:40,"ITI Light Point Ind Area PH I Purv Marg, Sector 28 CHANDIGARH",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,30,PS INDUSTRIAL AREA,0086,2025-08-27,125,12:04 to 12:04,"Phase 1, Ward 20",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,31,PS INDUSTRIAL AREA,0089,2025-09-13,106,22:05 to 22:05,b/w Centra mall L/P to ITI L/P Purv Marg CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,32,PS INDUSTRIAL AREA,0090,2025-09-15,125,12:35 to 12:50,SlipRoad near HalloMajra Chowk CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,33,PS INDUSTRIAL AREA,0097,2025-11-04,106,13:00 to 13:20,"In Front of H No 1042, Ground Gas Colony, Village Dariya",3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,34,PS INDUSTRIAL AREA,0113,2025-12-04,106,08:30 to 19:38,"Plot No 701 Industrial Area Phase 1,",2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,35,MANI MAJRA,0009,2025-02-12,125;281,20:32 to 20:32,KALAGRAM LIGHT POINT MANIMAJRA CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,36,MANI MAJRA,0018,2025-03-25,106,22:00 to 23:00,Labour chowk Manimajra,4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,37,MANI MAJRA,0019,2025-03-25,125;281,16:00 to 16:00,Near HNo 6128 Duplex MHC,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,38,MANI MAJRA,0027,2025-04-13,106,07:05 to 07:15,NEAR TUBEWELL POCKET NO 3 MHC CHANDIGARH,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,39,MANI MAJRA,0069,2025-08-18,106;281,21:00 to 21:00,HOUSING BOARD LIGHT POINT CHANDIGARH,4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,40,MANI MAJRA,0070,2025-08-25,125,12:37 to 12:38,,4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,41,MANI MAJRA,0088,2025-11-01,125;281,10:35 to 10:40,BSNL Exchange Gobindpura,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,42,P.S.NORTH,0002,2025-01-02,125;281,12:32 to 12:50,Matka Chowk towards Sec-9,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,43,P.S.NORTH,0021,2025-03-11,106,20:05 to 01:00,Sector-3-4/9-10 round About,4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,44,P.S.NORTH,0027,2025-03-22,125,18:20 to 18:25,near Small Chowk,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,45,P.S.NORTH,0030,2025-04-12,125,13:45 to 15:30,,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,46,P.S.NORTH,0031,2025-04-23,125,04:53 to 04:58,NEAR WATER TANK SECTOR 4/9 Dividing Road,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,47,P.S.NORTH,0034,2025-05-01,125,11:20 to 20:34,LAYAL FARAM ROAD NAYA GOAN TO CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,48,P.S.NORTH,0036,2025-05-12,106,18:45 to 18:50,Sector 9/10Dividing Road Back Side PHQ CHANDIGARH,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,49,P.S.NORTH,0053,2025-06-23,281,21:30 to 21:40,Back Side Haryana and Punjab Secretariat CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,50,P.S.NORTH,0077,2025-09-06,281,09:45 to 20:00,NEAR TOURISM OFFICE,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,51,P.S.NORTH,0088,2025-11-16,106,07:55 to 07:55,"Sector 17, Ward 3",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,52,P.S.NORTH,0091,2025-11-26,125,19:00 to 19:00,petrol pump sec 10 Chd,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,53,PS,0014,2025-02-15,125,12:30 to 12:30,NEAR H NO 2070,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,54,PS,0028,2025-04-30,125;281,20:22 to 20:22,"Sector 18, 19, 20 and 21 Sector 21 CHANDIGARH",6.0,Chandigarh Accident Report 2025,annual_report,False
+2025,55,PS,0065,2025-11-06,106,13:00 to 15:00,Sector- 19/27 Dividing Road Sector-19 CHANDIGARH,4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,56,PS,0067,2025-11-14,125,16:40 to 16:40,Ward 17 Sector 18,6.0,Chandigarh Accident Report 2025,annual_report,False
+2025,57,PS,0068,2025-11-15,125,13:25 to 13:30,Sector 20 CHANDIGARH,4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,58,PS,0069,2025-11-20,125,16:38 to 16:38,"Ward 16 Sector 20,",4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,59,SOUTH SECTOR 34,0013,2025-01-26,106,17:45 to 17:45,near H No 4260 sector 46,4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,60,SOUTH SECTOR 34,0032,2025-02-28,125,11:50 to 12:50,"sector 32,33,45,46 round about",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,61,SOUTH SECTOR 34,0033,2025-03-02,125;281,,,,Chandigarh Accident Report 2025,annual_report,False
+2025,62,SOUTH SECTOR 34,0057,2025-04-09,106;281,08:15 to 08:40,Sector 33/34 Light Point,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,63,SOUTH SECTOR 34,0060,2025-04-15,125,15:00 to 15:30,near Govt Scool sector 45 A,4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,64,SOUTH SECTOR 34,0092,2025-06-21,106;281,23:00 to 23:20,Sector 32/33/45/46 Chowk,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,65,SOUTH SECTOR 34,0101,2025-07-12,125,10:50 to 11:10,"32/33, 45/46 Chowk",2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,66,SOUTH SECTOR 34,0102,2025-07-12,106;125;281,08:15 to 09:15,34-44-45 Chowk CHANDIGARH,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,67,SOUTH SECTOR 34,0157,2025-10-05,125,18:15 to 18:30,Near 31/32 Light Point Near Fire Station Sector 32 CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,68,SOUTH SECTOR 34,0158,2025-10-06,125,16:00 to 16:30,Infront of Govt Senior Secondary School,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,69,SOUTH SECTOR 34,0160,2025-10-07,125,,,,Chandigarh Accident Report 2025,annual_report,False
+2025,70,SOUTH SECTOR 34,0161,2025-10-11,125,17:00 to 17:30,Sector 32/33/20/30 Chowk,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,71,SOUTH SECTOR 34,0163,2025-10-15,106,13:55 to 13:55,sector 45/46 Dividing road sector 45 Side near Dev Samaj,6.0,Chandigarh Accident Report 2025,annual_report,False
+2025,72,SOUTH SECTOR 34,0165,2025-10-19,125;281,,,,Chandigarh Accident Report 2025,annual_report,False
+2025,73,SOUTH SECTOR 34,0187,2025-11-24,125,11:45 to 11:55,Near Gate No 1 CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,74,SOUTH SECTOR 34,0189,2025-11-29,125,09:50 to 10:50,Sector 45/46 Light point,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,75,SECTOR-31,0001,2025-01-02,125,20:00 to 20:14,Near Hallo Majra light point,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,76,SECTOR-31,0004,2025-01-03,125;281,01:24 to 06:10,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,77,SECTOR-31,0024,2025-01-26,,02:20 to 10:10,main gate 3brd air force,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,78,SECTOR-31,0035,2025-02-04,125,10:30 to 21:50,Airport Light to CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,79,SECTOR-31,0055,2025-03-14,105;125(a);281,01:55 to 08:00,Zirakpur Barrier CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,80,SECTOR-31,0061,2025-03-25,106,12:00 to 23:10,Near Tata motors Service,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,81,SECTOR-31,0069,2025-04-05,106;281,21:25 to 21:25,Zirakpur Barrier Outer road Near CRPF Camp,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,82,SECTOR-31,0126,2025-07-06,125,14:00 to 21:20,Near Delhi Sweets Ind/Area Ph,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,83,SECTOR-31,0141,2025-07-25,125,17:00 to 23:55,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,84,SECTOR-31,0158,2025-08-06,,19:15 to 23:20,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,85,SECTOR-31,0183,2025-09-15,106;125(a);281,03:25 to 09:40,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,86,SECTOR-31,0192,2025-10-08,125,09:15 to 14:55,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,87,SECTOR-31,0197,2025-10-19,106,04:35 to 12:25,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,88,SECTOR-31,0200,2025-10-25,106,12:15 to 20:55,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,89,SECTOR-31,0201,2025-10-25,125,07:30 to 20:30,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,90,SECTOR-31,0218,2025-11-18,106,14:50 to 14:50,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,91,SECTOR-31,0237,2025-12-17,115,00:00 to 00:00,NearTribune Chowk towards,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,92,SECTOR-31,0238,2025-12-21,106,18:00 to 21:50,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,93,SECTOR-31,0239,2025-12-24,106,10:15 to 14:40,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,94,WEST SECTOR 11,0005,2025-01-17,106,08:30 to 08:30,"Pashchim Marg, Sector 25",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,95,WEST SECTOR 11,0009,2025-01-28,125,20:30 to 20:30,"Sector 1, Ward 1 CHANDIGARH",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,96,WEST SECTOR 11,0016,2025-02-14,125,00:20 to 00:20,"Dhillon, Sector 1 CHANDIGARH",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,97,WEST SECTOR 11,0035,2025-03-08,125,18:25 to 18:25,Dhanas Lake Road Near Khuda Lahora Bridge,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,98,WEST SECTOR 11,0042,2025-03-17,125,19:00 to 19:43,Near Wine Shop Market Sector 15 CHANDIGARH,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,99,WEST SECTOR 11,0045,2025-03-21,106,20:45 to 20:45,"24/25 Light Point, Sector 24",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,100,WEST SECTOR 11,0054,2025-04-05,125,19:52 to 19:52,Khuda Lahoda to Dhanas road,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,101,WEST SECTOR 11,0061,2025-04-24,125,10:15 to 10:15,"Panjab University, Vidya Marg",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,102,WEST SECTOR 11,0064,2025-05-02,125,09:00 to 09:00,Khuda Lahora to Naya Gaon Road Near Govt Model High School CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,103,WEST SECTOR 11,0067,2025-05-07,125,03:05 to 03:05,"KV Light/P Sector 12,Ward 2",4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,104,WEST SECTOR 11,0076,2025-05-27,125,08:40 to 08:50,PGI CHOWK SECTOR 11,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,105,WEST SECTOR 11,0084,2025-06-06,125,17:00 to 17:04,Road Nayagaon to Khuda Alisher Near Yellow Hotal Nayagaon CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,106,WEST SECTOR 11,0091,2025-06-18,125,10:46 to 10:46,Near Nayagaon Barrier,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,107,WEST SECTOR 11,0116,2025-07-18,125,19:45 to 19:55,Near 66 KV Light Point,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,108,WEST SECTOR 11,0117,2025-07-21,281,13:00 to 13:10,PGI GATE NO 4 SECTOR 11/12 DIVIDNG CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,109,WEST SECTOR 11,0119,2025-07-21,281,00:15 to 00:25,INFRONT OF HOUSE 225 SECTOR 15 A CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,110,WEST SECTOR 11,0121,2025-08-01,106,12:00 to 12:00,"Ward 2, Chandigarh",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,111,WEST SECTOR 11,0141,2025-09-06,125,10:24 to 20:32,"Madhya Marg, Sector 12",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,112,WEST SECTOR 11,0145,2025-09-13,125,18:45 to 19:00,NEAR CHOUDHARY MEDICAL STORE SECTOR 15,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,113,WEST SECTOR 11,0147,2025-09-15,125,22:30 to 03:05,"Udyan Path, Sector 15",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,114,WEST SECTOR 11,0158,2025-10-18,125,20:15 to 20:15,Near Dhanas Lake,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,115,WEST SECTOR 11,0163,2025-10-30,125,18:00 to 18:13,15/16 Light Point CHANDIGARH,4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,116,WEST SECTOR 11,0172,2025-11-11,125,17:25 to 21:40,Khuda Lahora to Naya Gayagaon CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,117,WEST SECTOR 11,0183,2025-12-04,125,00:00 to 21:42,Sec 15 A CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,118,WEST SECTOR 11,0188,2025-12-11,106,15:15 to 16:12,CTP 24/23 Dividing road,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,119,SECTOR-36,0024,2025-02-08,125,10:23 to 10:23,,4.0,Chandigarh Accident Report 2025,annual_report,False
+2025,120,SECTOR-36,0038,2025-02-24,125,15:11 to 15:15,"Main road near D Park Sector 52, Ward 12 CHANDIGARH",1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,121,SECTOR-36,0042,2025-03-03,125,10:45 to 10:45,"Exit gate, Bus Stand CHANDIGARH",1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,122,SECTOR-36,0048,2025-03-07,125,09:25 to 10:00,Entry Gate CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,123,SECTOR-36,0053,2025-03-09,106,16:58 to 16:58,D Park Turn Sector 52,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,124,SECTOR-36,0055,2025-03-11,281;324,14:20 to 14:40,Near 1510 Sector-43 Cbandigarh CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,125,SECTOR-36,0094,2025-04-05,106;281,12:45 to 12:45,Sector 43-44 Light Point Sector-43 CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,126,SECTOR-36,0108,2025-04-18,106;281,15:15 to 16:24,Infront of Entry Gate Local Bus Stande ISBT Sec-43,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,127,SECTOR-36,0121,2025-05-19,106;281,01:50 to 01:50,Infront of ISBT-43 Sector-43/52 Dividing Road CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,128,SECTOR-36,0128,2025-06-01,106;125(a);281,17:30 to 17:30,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,129,SECTOR-36,0130,2025-06-06,125,22:25 to 22:25,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,130,SECTOR-36,0150,2025-07-03,125,15:00 to 15:00,Infront of Topiary Garden,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,131,SECTOR-36,0152,2025-07-05,125,10:00 to 11:30,Kajheri Chowk Slip Road Sec43,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,132,SECTOR-36,0181,2025-08-22,125,20:00 to 21:00,Flower Market CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,133,SECTOR-36,0190,2025-09-13,106;125(a);281,12:50 to 12:50,"Sector 43, Ward 12",1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,134,SECTOR-36,0192,2025-09-19,125,13:40 to 13:40,,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,135,SECTOR-36,0194,2025-09-23,125,08:50 to 08:59,Kisan Bhawan Chowk Sector 22 Side CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,136,SECTOR-36,0197,2025-09-25,125,03:30 to 03:30,52/53 Road CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,137,SECTOR-36,0213,2025-10-18,125,18:40 to 21:13,Back side parking,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,138,SECTOR-36,0223,2025-11-04,106;125(a);281,14:30 to 14:30,Kajheri chowk CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,139,SECTOR-36,0239,2025-11-24,125,18:30 to 18:30,"Dakshin Marg, Sector 35",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,140,SECTOR-36,0240,2025-11-25,106;281,06:54 to 07:05,"23/36 Dividing road Dakshin Marg, Sector 23 CHANDIGARH",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,141,SECTOR-36,0255,2025-12-09,125,18:30 to 18:30,"Dakshin Marg, Sector 23/36 D/R",1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,142,SECTOR-36,0258,2025-12-12,125,18:42 to 18:45,Near Attawa chowk,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,143,SECTOR-36,0266,2025-12-27,125,04:39 to 04:39,42/43 Dividing road,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,144,SECTOR-39,0003,2025-01-02,125,17:00 to 17:22,Sec 37/38 dividing road Near 37/38/24/25 Bhaskar Chowk,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,145,SECTOR-39,0004,2025-01-03,106,23:05 to 23:05,"Sec 40/41/54/55 Chowk Towards Sector 55, Ward 11",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,146,SECTOR-39,0012,2025-01-27,125,09:00 to 09:00,Near Sent Piter School,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,147,SECTOR-39,0018,2025-02-01,125,00:00 to 18:41,Road near market Sec 40B/Sec 40C CHANDIGARH,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,148,SECTOR-39,0025,2025-02-13,125,15:20 to 15:20,"Sector 55/56/39/40 Chowk, towards Sec 55 side,",3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,149,SECTOR-39,0057,2025-04-18,125,21:30 to 21:30,Infront of Both No 303 Sector 37D CHANDIGARH,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,150,SECTOR-39,0068,2025-05-25,106,14:30 to 14:43,"Sector 39/40 light point,",2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,151,SECTOR-39,0074,2025-06-06,125,20:15 to 20:15,Near Park Sector 38C,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,152,SECTOR-39,0089,2025-07-06,125,13:50 to 13:56,Near Public park Near Bus stop Sector 39 CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,153,SECTOR-39,0094,2025-07-16,125,00:00 to 00:00,Sec 25/38 Dividing Road Near Bhaskar Chowk CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,154,SECTOR-39,0107,2025-08-14,106,00:45 to 00:45,Near bus stop Sector 56/122 Dividing road CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,155,SECTOR-39,0113,2025-08-24,106,02:10 to 02:15,"Sector 40/41 Light Point Sector 41, Ward 10 CHANDIGARH",2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,156,SECTOR-39,0124,2025-09-24,125,11:37 to 11:37,"Sector 39/40/55/56 Chowk Pashchim Marg, Sector 40",2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,157,SECTOR-39,0126,2025-10-02,106,06:15 to 06:15,"Near Chowk Sector 41/42/53/54, CHANDIGARH",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,158,SECTOR-39,0130,2025-10-21,125,13:25 to 13:30,Sector 39/40 Light Point,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,159,SECTOR-39,0144,2025-12-14,125,14:14 to 14:14,38-40-41 Sector 37 Side,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,160,SARANGPUR,0008,2025-01-15,106;281,19:59 to 20:15,infront of namdhari marble dhanas CHANDIGARH,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,161,SARANGPUR,0013,2025-02-05,106,22:57 to 22:57,Near Milk Colony Light Point,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,162,SARANGPUR,0034,2025-05-06,106,04:30 to 04:30,"main gate botanical garden Sarangpur, Chandigarh",1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,163,SARANGPUR,0079,2025-09-22,125;281,21:00 to 21:00,Toga Light Point CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,164,MAULI,0001,2025-01-07,106,04:30 to 04:30,T Point Raipur Kalan,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,165,MAULI,0013,2025-01-27,106,15:30 to 15:30,HALLO MAJRA LIGHT POINT,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,166,MAULI,0053,2025-07-03,125,12:00 to 12:38,Near Hallo Majra Light Point,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,167,MAULI,0093,2025-08-26,125,17:30 to 18:00,Slip Road Near Hallomajra Light Point CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,168,MAULI,0100,2025-09-09,115,00:00 to 00:00,Foothpath near HNo 1873,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,169,MAULI,0120,2025-11-20,106;281,13:25 to 14:25,"Rajiv Colony Road,",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,170,MAULI,0125,2025-12-01,106,13:10 to 13:15,"Near Nirankari Bhawan, Mauli Jagran CHANDIGARH",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,171,I T PARK,0028,2025-04-03,125,13:28 to 13:28,GANESH NURSARY SHASTRI NAGARMM CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,172,I T PARK,0031,2025-04-14,125;281,09:50 to 10:00,,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,173,MALOYA,0032,2025-03-12,125;281,07:00 to 21:13,Near MRF Garbage Dadu majra CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,174,MALOYA,0038,2025-03-31,125;281,00:00 to 00:00,NEAR DHANAS BRIDGE,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,175,MALOYA,0044,2025-04-21,106,12:46 to 12:46,"Ward 7, Chandigarh",1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,176,MALOYA,0055,2025-05-17,106;125;281,00:15 to 00:15,"Sector 39, Ward 9",2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,177,MALOYA,0107,2025-08-22,106,11:00 to 18:40,Near Karan Taxi Stand,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,178,MALOYA,0109,2025-09-04,125,22:20 to 22:20,"Maloya, Ward 6 CHANDIGARH",1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,179,MALOYA,0115,2025-09-19,106;125(a);281,09:25 to 21:52,Infront of Gurudwara Santsar Sahib Sec-38W CHANDIGARH,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,180,MALOYA,0129,2025-10-28,125,00:00 to 17:30,NEAR OLD GURUDAWARA,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,181,MALOYA,0132,2025-11-06,125;281,07:30 to 07:53,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,182,MALOYA,0146,2025-11-30,106;281,20:30 to 12:10,Infront ShootingRange Sec-25,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,183,MALOYA,0154,2025-12-25,125,19:33 to 19:33,"Sector 38 West, Ward 8",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,184,SECTOR 49,0004,2025-01-10,106,16:05 to 16:05,T point Near Wine shop Sector 48,3.0,Chandigarh Accident Report 2025,annual_report,False
+2025,185,SECTOR 49,0007,2025-01-27,125,18:00 to 18:30,near DISPENSARY,1.0,Chandigarh Accident Report 2025,annual_report,False
+2025,186,SECTOR 49,0035,2025-06-20,125,20:15 to 20:30,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,187,SECTOR 49,0043,2025-07-10,121,15:15 to 16:03,"Near Govt School, Near Progressive Society",0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,188,SECTOR 49,0051,2025-08-03,118,00:00 to 00:00,45/46 49/50 Gaushala Chowk,2.0,Chandigarh Accident Report 2025,annual_report,False
+2025,189,SECTOR 49,0056,2025-08-17,106,21:00 to 21:12,Near Chowk Sector 45/46/49/50,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,190,SECTOR 49,0058,2025-08-28,106,10:00 to 10:00,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2025,191,SECTOR 49,0073,2025-11-03,125,07:50 to 07:50,,0.0,Chandigarh Accident Report 2025,annual_report,False
+2026,1,CENTRAL SECTOR 17,0098,2026-07-30,106,00:05 to 00:20,Sec 17/18 Dividing Road,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,2,CENTRAL SECTOR 17,0127,2026-09-16,125,15:55 to 21:32,Slip Road Kisan Bhawan Chowk Sector 23 CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,3,CENTRAL SECTOR 17,0146,2026-10-13,125,17:05 to 01:10,Near ISBT Outer Gate Sec-17,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,4,CENTRAL SECTOR 17,0150,2026-10-25,125,04:00 to 04:40,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,5,CENTRAL SECTOR 17,0152,2026-10-31,106,22:23 to 22:23,"Jan Marg, Sector 16",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,6,EAST SECTOR 26,0029,2026-02-20,125,20:10 to 20:10,"Sector 26E, Ward 19",2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,7,EAST SECTOR 26,0037,2026-04-04,125,06:10 to 06:10,Near Union Bank Madhya Marg,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,8,EAST SECTOR 26,0043,2026-04-18,125,14:00 to 14:30,"Near Kirpal Aasharam Dividing Road 27/28, Sector-27",1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,9,EAST SECTOR 26,0060,2026-05-16,125,05:30 to 05:35,Near patrol Pump Madhya Marg Sec-28B CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,10,EAST SECTOR 26,0069,2026-05-30,125;281,13:15 to 13:30,near jain mandhir,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,11,EAST SECTOR 26,0089,2026-07-12,115,02:00 to 03:00,KOMO House CHANDIGARH,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,12,EAST SECTOR 26,0090,2026-07-12,125,05:00 to 05:00,in front of La Villa club back side showroom CHANDIGARH,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,13,EAST SECTOR 26,0092,2026-07-16,125,12:48 to 13:00,near Petrol Pump,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,14,EAST SECTOR 26,0094,2026-07-20,125,11:30 to 11:50,Police station east chowk,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,15,EAST SECTOR 26,0101,2026-08-09,125,20:30 to 21:30,Near Market Committee office Sector 26 CHANDIGARH,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,16,EAST SECTOR 26,0131,2026-11-05,125,13:00 to 13:30,,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,17,PS INDUSTRIAL AREA,0013,2026-01-24,106,20:50 to 05:15,Near Beat Box Sector 30,4.0,Chandigarh Accident Report 2026,partial_year,False
+2026,18,PS INDUSTRIAL AREA,0025,2026-02-05,125,17:10 to 17:15,plot no 71 CHANDIGARH,4.0,Chandigarh Accident Report 2026,partial_year,False
+2026,19,PS INDUSTRIAL AREA,0030,2026-02-14,106,23:00 to 23:30,"Near Plot no 141,142",2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,20,PS INDUSTRIAL AREA,0041,2026-04-16,125,08:10 to 08:10,near IndusInd Bank,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,21,PS INDUSTRIAL AREA,0044,2026-04-28,125,03:00 to 03:45,"Near Tribune Chowk,",3.0,Chandigarh Accident Report 2026,partial_year,False
+2026,22,PS INDUSTRIAL AREA,0045,2026-04-28,106,22:30 to 19:26,,,Chandigarh Accident Report 2026,partial_year,False
+2026,23,PS INDUSTRIAL AREA,0047,2026-05-10,125,11:15 to 11:15,"Phase 1, Ward 20",3.0,Chandigarh Accident Report 2026,partial_year,False
+2026,24,PS INDUSTRIAL AREA,0053,2026-05-23,125,10:09 to 10:25,ITI Light Point toward Centra Mall Light Point CHANDIGARH,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,25,PS INDUSTRIAL AREA,0059,2026-06-09,125,00:48 to 00:48,,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,26,PS INDUSTRIAL AREA,0064,2026-07-10,125,14:30 to 01:50,Near Chandigarh Sweets,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,27,PS INDUSTRIAL AREA,0070,2026-08-11,125,20:30 to 20:55,Near SDM East Light Point,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,28,PS INDUSTRIAL AREA,0088,2026-09-17,125,12:58 to 12:58,Near Gate no 2 Elante Mall,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,29,PS INDUSTRIAL AREA,0101,2026-10-17,125,08:45 to 08:45,Near Centra Mall Light Point,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,30,PS INDUSTRIAL AREA,0104,2026-10-20,106,20:46 to 12:10,Garcha L/P Vill Daria,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,31,PS INDUSTRIAL AREA,0105,2026-10-26,106,20:15 to 20:30,Near Nexa Showroom,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,32,MANI MAJRA,0006,2026-01-16,125,21:30 to 21:30,,5.0,Chandigarh Accident Report 2026,partial_year,False
+2026,33,MANI MAJRA,0030,2026-02-13,125,22:15 to 22:15,,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,34,MANI MAJRA,0033,2026-02-25,125,23:08 to 23:08,NEAR HOUSING BOARD L/P TO CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,35,MANI MAJRA,0045,2026-04-23,125,17:15 to 17:15,,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,36,MANI MAJRA,0055,2026-05-15,125,21:30 to 21:30,"Back side Kabristhan,",1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,37,MANI MAJRA,0072,2026-07-12,106,17:30 to 21:23,GALI NO 06 INFRONT OF PUBLIC TOILET CHANDIGARH,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,38,P.S.NORTH,0004,2026-01-16,125,22:45 to 22:45,"Sector 17, Ward 3",4.0,Chandigarh Accident Report 2026,partial_year,False
+2026,39,P.S.NORTH,0014,2026-02-06,125,05:02 to 05:02,"Vigyan Path, Sector 4",1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,40,P.S.NORTH,0016,2026-02-15,105;125(a);281,16:10 to 16:10,"Sec 5/8 Divinding road Vigyan Path, Sector 5 CHANDIGARH",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,41,P.S.NORTH,0028,2026-04-08,125,01:30 to 01:30,"Sector 5, Ward 1 CHANDIGARH",1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,42,P.S.NORTH,0030,2026-04-14,125,12:10 to 12:45,,3.0,Chandigarh Accident Report 2026,partial_year,False
+2026,43,P.S.NORTH,0031,2026-04-19,106,10:12 to 11:00,,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,44,P.S.NORTH,0036,2026-05-03,125,00:38 to 00:38,"Sector 9, Ward 1 CHANDIGARH",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,45,P.S.NORTH,0055,2026-06-01,125,15:48 to 15:48,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,46,P.S.NORTH,0060,2026-06-05,125,00:00 to 22:00,KAIMBWALA TURN,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,47,P.S.NORTH,0068,2026-06-18,281,19:09 to 19:09,"Sector-8 Inner Market, Gurudwara Road CHANDIGARH",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,48,P.S.NORTH,0104,2026-09-03,125,,,,Chandigarh Accident Report 2026,partial_year,False
+2026,49,P.S.NORTH,0107,2026-09-16,106;281,03:15 to 03:15,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,50,PS,0026,2026-03-16,106,10:15 to 10:15,19/27 dividing road,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,51,PS,0036,2026-06-20,125,08:40 to 08:59,,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,52,PS,0060,2026-11-05,106,05:44 to 05:44,SECTOR 20/30 LIGHT POINT,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,53,SOUTH SECTOR 34,0006,2026-01-15,125,21:45 to 22:00,Sector 20/33 Dividing Road Sector 33 Side CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,54,SOUTH SECTOR 34,0018,2026-02-04,125,18:30 to 18:30,infront of Gate no 2 GMCH Hospital CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,55,SOUTH SECTOR 34,0020,2026-02-06,106;281,18:15 to 18:15,"sector 34/44 Dividing road ,",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,56,SOUTH SECTOR 34,0025,2026-02-15,125,00:05 to 00:30,,3.0,Chandigarh Accident Report 2026,partial_year,False
+2026,57,SOUTH SECTOR 34,0028,2026-02-17,125,10:00 to 10:30,Cycle Track Near Dev Samaj Collage Sector 45,3.0,Chandigarh Accident Report 2026,partial_year,False
+2026,58,SOUTH SECTOR 34,0029,2026-02-20,125,19:44 to 19:44,Sector 33/45 Dividing Road near Park Sector 33C,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,59,SOUTH SECTOR 34,0030,2026-03-03,125,21:00 to 21:20,near sector 33/45 Light point,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,60,SOUTH SECTOR 34,0033,2026-03-05,125,14:00 to 14:00,near SD college sector 32,4.0,Chandigarh Accident Report 2026,partial_year,False
+2026,61,SOUTH SECTOR 34,0043,2026-03-22,125,15:00 to 15:00,Sector 33/45 Dividing road towards sector 33,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,62,SOUTH SECTOR 34,0049,2026-04-05,125,00:00 to 00:00,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,63,SOUTH SECTOR 34,0052,2026-04-15,125,16:00 to 16:00,near Market sector 34,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,64,SOUTH SECTOR 34,0073,2026-05-24,106;281,20:30 to 22:30,near light point Sector 33/34 dividing road CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,65,SOUTH SECTOR 34,0078,2026-06-02,125,,,,Chandigarh Accident Report 2026,partial_year,False
+2026,66,SOUTH SECTOR 34,0104,2026-08-03,281,10:30 to 10:30,sector 45/44 Road near AKSIPS School CHANDIGARH,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,67,SOUTH SECTOR 34,0123,2026-08-13,125,07:55 to 07:55,Near Nirman Theatre Sector 32 B/C Dividing road,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,68,SOUTH SECTOR 34,0141,2026-09-12,125,11:15 to 11:15,near Landmark hospital sector 33 CHANDIGARH,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,69,SOUTH SECTOR 34,0143,2026-09-14,125,00:30 to 00:30,Sector 33/34 Light point,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,70,SOUTH SECTOR 34,0146,2026-09-19,125,04:00 to 04:30,,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,71,SOUTH SECTOR 34,0152,2026-09-27,125,12:00 to 12:15,Sector 33/34 Dividing Road,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,72,SOUTH SECTOR 34,0158,2026-10-04,125,19:00 to 19:00,Near sector 33 market,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,73,SOUTH SECTOR 34,0168,2026-10-20,106,01:45 to 01:50,NEAR VERKA BOOTH C/D TURN SECTOR 34/C,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,74,SECTOR-31,0004,2026-01-14,281,22:00 to 22:00,Tribune Chowk CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,75,SECTOR-31,0015,2026-01-28,106,12:00 to 00:15,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,76,SECTOR-31,0020,2026-02-02,125,14:20 to 22:30,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,77,SECTOR-31,0026,2026-02-09,106,02:55 to 06:52,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,78,SECTOR-31,0065,2026-04-16,125,06:50 to 10:45,,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,79,SECTOR-31,0066,2026-04-17,125;281,00:00 to 00:00,Near Kalibari light Point,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,80,SECTOR-31,0070,2026-04-30,106,23:14 to 04:30,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,81,SECTOR-31,0072,2026-04-30,125,20:20 to 16:20,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,82,SECTOR-31,0074,2026-05-02,125,08:15 to 08:15,Hallo Majra Light point towards poultry farm Chowk,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,83,SECTOR-31,0076,2026-05-08,125,12:00 to 22:06,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,84,SECTOR-31,0085,2026-05-27,125,13:20 to 21:50,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,85,SECTOR-31,0102,2026-06-30,105;281,22:30 to 22:30,Hallo Majra Light Point,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,86,SECTOR-31,0108,2026-07-09,106;125(a);281,16:00 to 17:00,Near Bus Shelter,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,87,SECTOR-31,0110,2026-07-17,125,06:30 to 22:42,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,88,SECTOR-31,0113,2026-07-20,106,06:40 to 17:44,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,89,SECTOR-31,0130,2026-08-16,125,19:30 to 21:45,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,90,SECTOR-31,0131,2026-08-17,125,06:51 to 07:10,Sector 31/32 Light Point,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,91,SECTOR-31,0149,2026-09-08,125,08:15 to 00:05,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,92,SECTOR-31,0152,2026-09-09,125,21:00 to 02:50,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,93,SECTOR-31,0183,2026-10-06,125,15:28 to 00:45,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,94,SECTOR-31,0189,2026-10-11,125,22:30 to 22:30,"Main Road infront of शाय ाना Hotel, Raipur Khurd",1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,95,SECTOR-31,0205,2026-11-01,106,21:20 to 21:20,Ambala Road Near Tribune Chowk CHANDIGARH,3.0,Chandigarh Accident Report 2026,partial_year,False
+2026,96,WEST SECTOR 11,0006,2026-01-10,115,22:00 to 22:00,GMSH Sector 16 Chowk,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,97,WEST SECTOR 11,0026,2026-01-28,125,22:00 to 23:00,Linking Road B/W KAS To kansal CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,98,WEST SECTOR 11,0030,2026-02-09,125,21:40 to 21:48,Near Punjab University Gate No 01 CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,99,WEST SECTOR 11,0036,2026-02-17,106,21:30 to 21:40,Near PEC Light Point,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,100,WEST SECTOR 11,0043,2026-03-05,125,20:05 to 20:05,Near 15/16 Dividing Road,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,101,WEST SECTOR 11,0046,2026-03-14,125,11:00 to 12:11,near H 297 CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,102,WEST SECTOR 11,0053,2026-04-08,106,13:00 to 13:05,SMALL CHOWK NEAR DHANAS LAKE BRIDGE,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,103,WEST SECTOR 11,0064,2026-05-16,106,21:50 to 22:00,15/24 DIVIDING ROAD SEC 24 CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,104,WEST SECTOR 11,0074,2026-06-04,125,22:30 to 21:00,"Sector 14, Ward 2",2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,105,WEST SECTOR 11,0118,2026-09-19,185;125(a);281,01:30 to 03:00,Near 14/15/24/25 Chowk,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,106,WEST SECTOR 11,0125,2026-09-24,125,12:30 to 12:45,ROAD NEAR KAURNA SADAN SECTOR 11 CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,107,WEST SECTOR 11,0128,2026-09-25,125,05:50 to 05:50,Near Gurudwara Nayagaon road,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,108,SECTOR-36,0005,2026-01-07,125,19:10 to 19:10,"Sector 42, Ward 10",1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,109,SECTOR-36,0006,2026-01-13,106;125(a);281,02:20 to 02:50,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,110,SECTOR-36,0037,2026-03-08,125,21:30 to 21:30,Sector-43/44 Light point,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,111,SECTOR-36,0053,2026-04-02,125,06:25 to 06:25,"Chandigarh ISBT, Sector 43",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,112,SECTOR-36,0058,2026-04-19,125,08:05 to 08:05,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,113,SECTOR-36,0083,2026-05-23,125,15:05 to 15:05,"Udyan Path, Sector 42",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,114,SECTOR-36,0098,2026-06-23,125,23:00 to 23:00,Roundabout CHANDIGARH,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,115,SECTOR-36,0131,2026-08-08,125,19:00 to 19:00,Sector-41/42 Dividing Road,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,116,SECTOR-36,0135,2026-08-12,125,18:36 to 18:36,"Sector 43, Ward 12",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,117,SECTOR-36,0151,2026-09-10,125,23:00 to 23:00,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,118,SECTOR-36,0152,2026-09-12,,12:30 to 12:30,"Near Petrol Pump Sector 52,",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,119,SECTOR-36,0198,2026-10-31,106,02:06 to 13:55,"Shanti Path, Sector 36",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,120,SECTOR-36,0200,2026-11-01,281,12:30 to 12:30,Near House No 2738,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,121,SECTOR-39,0003,2026-01-10,106,19:30 to 19:30,Near Light Point Sec 40/41,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,122,SECTOR-39,0004,2026-01-15,125,21:15 to 21:15,Sector 38/40 light point,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,123,SECTOR-39,0011,2026-01-22,106,23:00 to 23:00,Sector 40/41 Light Point,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,124,SECTOR-39,0020,2026-02-05,125,12:30 to 12:30,"Sector 37A, Sector 37",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,125,SECTOR-39,0025,2026-02-17,125,08:31 to 08:31,Near petrol pump,3.0,Chandigarh Accident Report 2026,partial_year,False
+2026,126,SECTOR-39,0026,2026-02-22,125,16:30 to 16:36,Near police station sec 39A/D,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,127,SECTOR-39,0058,2026-04-22,125,00:00 to 00:00,Near Taxi Stand Sector 37C,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,128,SECTOR-39,0060,2026-04-25,125,21:15 to 22:35,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,129,SECTOR-39,0064,2026-05-01,106,10:00 to 10:00,Near Sec 39/40/55/56 Chowk,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,130,SECTOR-39,0130,2026-08-16,125,17:30 to 17:30,Near Buterla turn Sector 41,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,131,SECTOR-39,0134,2026-08-21,125,20:20 to 20:20,Near Bus stop Sector 40B market CHANDIGARH,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,132,SECTOR-39,0136,2026-08-23,125,15:00 to 15:16,Near Parjapati Bhawan,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,133,SECTOR-39,0150,2026-09-09,125,09:30 to 09:30,Infront of Fish market Near Krishna market CHANDIGARH,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,134,SARANGPUR,0003,2026-01-10,106,12:09 to 12:09,Near NMIMS University,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,135,SARANGPUR,0031,2026-02-19,106,09:15 to 09:25,Near Tubewell CHANDIGARH,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,136,SARANGPUR,0057,2026-05-22,125,09:19 to 09:19,"DLF Mullanpur, Sarangpur",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,137,SARANGPUR,0066,2026-07-13,125,16:00 to 16:00,Near Turn Community Center,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,138,SARANGPUR,0083,2026-09-29,125,22:00 to 22:05,,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,139,SARANGPUR,0085,2026-10-05,125,08:45 to 08:45,"Khuda Lahora, Chandigarh",1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,140,MAULI,0011,2026-01-13,106,14:00 to 14:15,Sunder Nagar Light Point Mauli Jagran CHANDIGARH,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,141,MAULI,0045,2026-02-23,125,21:15 to 21:30,"Near H no 1868 Vikas Nagar, Mauli Jagran CHANDIGARH",0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,142,MAULI,0098,2026-07-16,106,20:30 to 21:00,Road on Light Point,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,143,MAULI,0100,2026-07-21,125,00:00 to 00:30,Road near Idgah Dargah,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,144,MAULI,0125,2026-08-31,125,08:00 to 08:00,near Sant niraknkari Bhawan,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,145,MAULI,0133,2026-09-11,106,21:15 to 21:45,near water tanker slip Road Raipur Khurd CHANDIGARH,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,146,I T PARK,0054,2026-06-10,125,06:15 to 06:30,NEAR DLF IT PARK,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,147,I T PARK,0062,2026-07-22,125;281,15:00 to 15:00,SHASTRI NAGAR LIGHT POINT CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,148,I T PARK,0084,2026-09-09,125;126;281,10:50 to 10:55,infront of net smart compant,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,149,I T PARK,0107,2026-10-23,106,03:45 to 03:55,railways light point towards,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,150,MALOYA,0037,2026-02-27,125;281,21:30 to 23:59,Near Shahpur Light Point Going Towarde25/38 Light Point,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,151,MALOYA,0045,2026-03-13,106;125(a);281,00:40 to 00:40,"25/38 light point to sahpur Sahpur Ligur Point , Sector 38",2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,152,MALOYA,0049,2026-03-24,106,00:00 to 15:30,NEAR CHANDNI CHOWK,1.0,Chandigarh Accident Report 2026,partial_year,False
+2026,153,MALOYA,0079,2026-06-06,125,19:45 to 20:05,Near Rdha Swami Satsang Bhawan Maloya CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,154,MALOYA,0082,2026-06-12,106,19:57 to 19:57,"Ward 6, Chandigarh",2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,155,SECTOR 49,0009,2026-02-10,106,20:30 to 21:00,Sector 45/50 D/road Near Goashala Chowk CHANDIGARH,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,156,SECTOR 49,0018,2026-03-06,125,20:30 to 20:30,,2.0,Chandigarh Accident Report 2026,partial_year,False
+2026,157,SECTOR 49,0032,2026-04-18,125,14:30 to 14:30,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,158,SECTOR 49,0042,2026-07-27,125,19:25 to 19:30,,0.0,Chandigarh Accident Report 2026,partial_year,False
+2026,159,SECTOR 49,0058,2026-10-09,125,18:30 to 19:00,Sector 45/46/50/49 Chowk,1.0,Chandigarh Accident Report 2026,partial_year,False

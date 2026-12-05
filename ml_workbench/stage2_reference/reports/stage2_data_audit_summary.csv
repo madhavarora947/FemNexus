@@ -1,0 +1,12 @@
+metric,value
+accident_rows,1309
+accident_exact_duplicate_rows,0
+accident_duplicate_fir_key_rows,0
+accident_missing_location_rows,239
+accident_invalid_date_rows,0
+accident_valid_date_rows,1309
+crime_rows,72
+crime_dash_or_missing_numeric_rows,5
+news_rows,1516
+news_verified_route_eligible_rows,0
+news_missing_resolved_coordinates_rows,1516

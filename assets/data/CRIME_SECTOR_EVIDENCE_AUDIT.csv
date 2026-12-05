@@ -1,0 +1,5 @@
+source_record_id,sector,reported_area,crime_type,severity,severity_points,event_date,event_key,location_precision,evidence_note
+11,37,Sector 37-C,theft,property,2,2026-08-23,CHD-2026-08-23-Sector37C-theft,sector area only,Reviewed police brief; only the Sector 37-C theft scene is included. Other listed sectors are complainant addresses or nonspatial cases.
+28,11,Sector 11 market,murder,fatal,5,2026-06-13,CHD-2026-06-13-Sector11-market-murder,sector + named market,Two articles refer to the same event; counted once using the shared duplicate group.
+34,42,Sector 42,firing,other,4,2026-08-01,CHD-2026-08-Sector42-firing,sector only,Reviewed source identifies Sector 42; no exact street coordinate.
+95,8,Sector 8-A,burglary,property,2,2026-09-09,CHD-2026-09-Sector8A-burglary,sector only,Reviewed source identifies Sector 8-A; no exact house coordinate.

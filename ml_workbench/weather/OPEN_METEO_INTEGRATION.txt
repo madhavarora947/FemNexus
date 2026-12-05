@@ -1,0 +1,8 @@
+Open-Meteo Forecast API
+Endpoint: https://api.open-meteo.com/v1/forecast
+Used parameters: latitude, longitude, current temperature_2m, relative_humidity_2m,
+apparent_temperature, precipitation, rain, showers, weather_code, wind_speed_10m;
+hourly precipitation_probability, precipitation, wind_speed_10m; forecast_days=1; timezone=auto.
+No API key is required for non-commercial use subject to provider terms.
+The app makes browser requests after a route is selected. Weather is sampled at route start,
+midpoint and end; it is not a continuous weather raster along every road segment.

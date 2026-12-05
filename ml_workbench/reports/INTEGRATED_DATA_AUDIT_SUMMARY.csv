@@ -1,0 +1,6 @@
+dataset,records,audit_result
+Accident FIR records,1309,No exact duplicates; event-only; location review required
+News incident master,1516,No exact duplicates; 0 verified resolved coordinate pairs; excluded from route-level mapping
+Crime category aggregates,72,Chandigarh city/UT annual aggregate; descriptive only
+Official blackspots,96,92 source-marked eligible rows with valid coordinates after bounds check
+Chandigarh area reference,63,Boundary/reference records; not risk labels

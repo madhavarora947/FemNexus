@@ -1,0 +1,21 @@
+SAFEROUTE ROUTE SAFETY EVIDENCE — BLACK SPOTS & EMERGENCY COVERAGE
+
+BLACK-SPOT SOURCE DATA
+- 92 SAS Nagar district black-spot locations and coordinates transcribed from SAS Nagar Police official Traffic Police page:
+  https://sasnagar.punjabpolice.gov.in/acc_pron_area.php
+- 4 Chandigarh black-spot locations for 2023–2025 transcribed from The Tribune report (22 Feb 2026), which reports official crash data:
+  https://www.tribuneindia.com/news/chandigarh/one-life-lost-on-chandigarh-roads-every-4-days/amp
+- Chandigarh source does not publish coordinates for those four locations in the cited report. They are retained in the CSV but excluded from proximity calculations until coordinates are verified.
+- SAS Nagar Police page is a published list; its update/assessment period is not stated on the page. Treat it as official published list, not necessarily a freshly revalidated 2026 list.
+
+ROUTE DISPLAY
+- A listed black spot is counted as near when the route polyline's sampled points come within 500 metres of its published coordinate.
+- Emergency-service corridor coverage samples 10 points along the route. A sample is covered if at least one currently loaded OSM hospital, police station or fire station is within 5 km.
+- OSM facilities are community-mapped and may be incomplete/outdated. Coverage is an indicative mapped-availability percentage, not guaranteed response time or real-world access.
+- Score shown in cards is an evidence score, not a trained ML prediction or probability. It uses black-spot proximity and (when available) emergency coverage only; weights are renormalised over available components.
+- Crime risk and event-level accident density are explicitly shown as unavailable because available crime data are city/UT annual aggregates and accident FIR location text is not yet geocoded/verified at road-segment level. Missing data are not interpreted as zero risk.
+- Do not use this score as a guarantee that a route is safe. The fastest route is not necessarily the safest.
+
+DATA FILES
+- assets/data/SafeRoute_Official_Blackspots_Chandigarh_Mohali.csv: combined source dataset (92 coordinate-bearing SAS Nagar records + 4 Chandigarh name-only records).
+- assets/data/blackspots_route.json: spatial subset with published coordinates used by the route comparison.

@@ -1,0 +1,7 @@
+financial_year,published_total_cases,sum_of_category_values_excluding_dashes,reconciles,source_table
+2018-19,2939,2939,True,"stat21-polcrm.pdf, Table 24.3"
+2019-20,2197,2197,True,"stat21-polcrm.pdf, Table 24.3"
+2020-21,1932,1932,True,"stat21-polcrm.pdf / stat22-polcrm.pdf, overlapping Table 24.3 / 23.3"
+2021-22,2445,2445,True,"stat22-polcrm.pdf / stat23-polcrm.pdf / stat24-polcrm(2).pdf, overlapping crime tables"
+2022-23,3039,3039,True,"stat23-polcrm.pdf / stat24-polcrm(2).pdf, overlapping crime tables"
+2023-24,3335,3335,True,"stat24-polcrm(2).pdf, Table 23.3"

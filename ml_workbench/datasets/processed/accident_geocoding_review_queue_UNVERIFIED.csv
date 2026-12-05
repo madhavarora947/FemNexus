@@ -1,0 +1,1071 @@
+record_serial_no,year,fir_number,police_station_as_reported,accident_date,accident_location_as_reported,source_report,geocoding_query,latitude_verified,longitude_verified,verification_status
+1,2020,6,CENTRAL SECTOR 17,2020-01-06,KIRAN CINEMA LIGHT POINT SECTOR 22 CHANDIGARH,Chandigarh Accident Report 2020,"KIRAN CINEMA LIGHT POINT SECTOR 22 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+2,2020,22,CENTRAL SECTOR 17,2020-02-02,SECTOR 23 C CHANDIGARH,Chandigarh Accident Report 2020,"SECTOR 23 C CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+3,2020,43,CENTRAL SECTOR 17,2020-03-12,22/23 Light point Chandiharh,Chandigarh Accident Report 2020,"22/23 Light point Chandiharh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+4,2020,123,CENTRAL SECTOR 17,2020-07-05,22/23 Light Point,Chandigarh Accident Report 2020,"22/23 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+5,2020,164,CENTRAL SECTOR 17,2020-09-18,In Front of Fire Brigade,Chandigarh Accident Report 2020,"In Front of Fire Brigade, Chandigarh, India",,,PENDING_NOT_GEOCODED
+6,2020,165,CENTRAL SECTOR 17,2020-09-24,Near Arom L/Point Sec-22,Chandigarh Accident Report 2020,"Near Arom L/Point Sec-22, Chandigarh, India",,,PENDING_NOT_GEOCODED
+7,2020,172,CENTRAL SECTOR 17,2020-10-07,In Front of Kothi No 6/8 Sec-16-D,Chandigarh Accident Report 2020,"In Front of Kothi No 6/8 Sec-16-D, Chandigarh, India",,,PENDING_NOT_GEOCODED
+8,2020,6,EAST SECTOR 26,2020-01-03,Near Pal Dhaba Sector 27/28 Dividing Road CHANDIGARH,Chandigarh Accident Report 2020,"Near Pal Dhaba Sector 27/28 Dividing Road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+9,2020,45,EAST SECTOR 26,2020-03-05,NEAR SITLA MATA MANDIR BDC SECTOR 26,Chandigarh Accident Report 2020,"NEAR SITLA MATA MANDIR BDC SECTOR 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+10,2020,51,EAST SECTOR 26,2020-03-16,SUKHNA BRIDGE NEAR RAILWAY LIGHT POINT,Chandigarh Accident Report 2020,"SUKHNA BRIDGE NEAR RAILWAY LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+11,2020,108,EAST SECTOR 26,2020-05-28,TPT LIGHT POINT BDC SECTOR 26 CHANDIGARH,Chandigarh Accident Report 2020,"TPT LIGHT POINT BDC SECTOR 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+12,2020,138,EAST SECTOR 26,2020-08-09,HARI MANDIR SETOR 26,Chandigarh Accident Report 2020,"HARI MANDIR SETOR 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+13,2020,154,EAST SECTOR 26,2020-09-10,TPT LIGHT POINT,Chandigarh Accident Report 2020,"TPT LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+14,2020,164,EAST SECTOR 26,2020-10-09,NEAR House No 201 NEAR KBDV L/P SECTOR 7,Chandigarh Accident Report 2020,"NEAR House No 201 NEAR KBDV L/P SECTOR 7, Chandigarh, India",,,PENDING_NOT_GEOCODED
+15,2020,185,EAST SECTOR 26,2020-12-14,Sector 27-28 Light Point,Chandigarh Accident Report 2020,"Sector 27-28 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+16,2020,198,EAST SECTOR 26,2020-12-27,KHALSHA LIGHT POINT SECTOR 07/26 CHANDIGARH,Chandigarh Accident Report 2020,"KHALSHA LIGHT POINT SECTOR 07/26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+17,2020,9,PS INDUSTRIAL AREA,2020-01-09,near Beat Box Colony No 4,Chandigarh Accident Report 2020,"near Beat Box Colony No 4, Chandigarh, India",,,PENDING_NOT_GEOCODED
+19,2020,21,PS INDUSTRIAL AREA,2020-01-19,near Garcha Turn Dividing road,Chandigarh Accident Report 2020,"near Garcha Turn Dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+23,2020,202,PS INDUSTRIAL AREA,2020-11-05,Garcha Light Point,Chandigarh Accident Report 2020,"Garcha Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+24,2020,203,PS INDUSTRIAL AREA,2020-11-06,"28/29, ITI Light Point Ph-1",Chandigarh Accident Report 2020,"28/29, ITI Light Point Ph-1, Chandigarh, India",,,PENDING_NOT_GEOCODED
+25,2020,220,PS INDUSTRIAL AREA,2020-12-12,near CTU light point Phase 1 Industrial CHANDIGARH,Chandigarh Accident Report 2020,"near CTU light point Phase 1 Industrial CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+26,2020,2,MANI MAJRA,2020-01-03,NEAR KALAGRAM LIGTH POINT MANI MAJRA,Chandigarh Accident Report 2020,"NEAR KALAGRAM LIGTH POINT MANI MAJRA, Chandigarh, India",,,PENDING_NOT_GEOCODED
+27,2020,6,MANI MAJRA,2020-01-09,HNO 105 DHARSHANI BHAG,Chandigarh Accident Report 2020,"HNO 105 DHARSHANI BHAG, Chandigarh, India",,,PENDING_NOT_GEOCODED
+28,2020,30,MANI MAJRA,2020-02-23,NEAR SHIVALIK GARDEN TOWN CHANDIGARH,Chandigarh Accident Report 2020,"NEAR SHIVALIK GARDEN TOWN CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+29,2020,68,MANI MAJRA,2020-04-18,"Small Chowk NAC, Mani Majra",Chandigarh Accident Report 2020,"Small Chowk NAC, Mani Majra, Chandigarh, India",,,PENDING_NOT_GEOCODED
+30,2020,79,MANI MAJRA,2020-05-08,SEALED NAKA BARRIER MANSA DEVI ROAD,Chandigarh Accident Report 2020,"SEALED NAKA BARRIER MANSA DEVI ROAD, Chandigarh, India",,,PENDING_NOT_GEOCODED
+31,2020,99,MANI MAJRA,2020-07-06,NEAR SBI ATM MOTOR MARKET CHANDIGARH,Chandigarh Accident Report 2020,"NEAR SBI ATM MOTOR MARKET CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+33,2020,130,MANI MAJRA,2020-08-19,NEAR SHOP NO 365 MOTOR MARKET CHANDIGARH,Chandigarh Accident Report 2020,"NEAR SHOP NO 365 MOTOR MARKET CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+34,2020,166,MANI MAJRA,2020-11-08,Near Under Bridge Chowk Mani Majra CHANDIGARH,Chandigarh Accident Report 2020,"Near Under Bridge Chowk Mani Majra CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+35,2020,173,MANI MAJRA,2020-11-18,Near Tubewell Banbhori Mata Mandir CHANDIGARH,Chandigarh Accident Report 2020,"Near Tubewell Banbhori Mata Mandir CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+36,2020,178,MANI MAJRA,2020-11-25,NEAR POST OFFICE MOTOR MARKET CHANDIGARH,Chandigarh Accident Report 2020,"NEAR POST OFFICE MOTOR MARKET CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+39,2020,12,P.S.NORTH,2020-02-01,2/3 10/11 CHOWK,Chandigarh Accident Report 2020,"2/3 10/11 CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+40,2020,13,P.S.NORTH,2020-02-03,SECTOR 9/10 DIVIDING ROAD,Chandigarh Accident Report 2020,"SECTOR 9/10 DIVIDING ROAD, Chandigarh, India",,,PENDING_NOT_GEOCODED
+41,2020,23,P.S.NORTH,2020-02-23,MATKA CHOWK CHANDIGARH,Chandigarh Accident Report 2020,"MATKA CHOWK CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+42,2020,26,P.S.NORTH,2020-02-26,MATKA CHOWK,Chandigarh Accident Report 2020,"MATKA CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+43,2020,68,P.S.NORTH,2020-07-13,near Petrol Pump Sector 10,Chandigarh Accident Report 2020,"near Petrol Pump Sector 10, Chandigarh, India",,,PENDING_NOT_GEOCODED
+44,2020,69,P.S.NORTH,2020-07-28,3/4 9/10 chowk sector 10,Chandigarh Accident Report 2020,"3/4 9/10 chowk sector 10, Chandigarh, India",,,PENDING_NOT_GEOCODED
+46,2020,84,P.S.NORTH,2020-09-23,Golf Club Sector 6,Chandigarh Accident Report 2020,"Golf Club Sector 6, Chandigarh, India",,,PENDING_NOT_GEOCODED
+47,2020,88,P.S.NORTH,2020-10-07,Sector 9/10 Dividing Road,Chandigarh Accident Report 2020,"Sector 9/10 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+48,2020,92,P.S.NORTH,2020-10-17,NEAR PETROL PUMP SECTOR 10 CHANDIGARH,Chandigarh Accident Report 2020,"NEAR PETROL PUMP SECTOR 10 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+49,2020,65,PS,2020-08-01,Sector 18/19/20/21 Chowk,Chandigarh Accident Report 2020,"Sector 18/19/20/21 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+50,2020,78,PS,2020-10-07,Near Sector 20/30 light point,Chandigarh Accident Report 2020,"Near Sector 20/30 light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+51,2020,8,SOUTH SECTOR 34,2020-01-12,NEAR DISPENSARY SECTOR 34 CHANDIGARH,Chandigarh Accident Report 2020,"NEAR DISPENSARY SECTOR 34 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+53,2020,97,SOUTH SECTOR 34,2020-05-25,OPENGROUND IN FRONT OF REHRI MARKET,Chandigarh Accident Report 2020,"OPENGROUND IN FRONT OF REHRI MARKET, Chandigarh, India",,,PENDING_NOT_GEOCODED
+55,2020,127,SOUTH SECTOR 34,2020-07-10,32/33/45/46 CHOWK,Chandigarh Accident Report 2020,"32/33/45/46 CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+57,2020,183,SOUTH SECTOR 34,2020-09-10,NEAR RAMDASS BHAWAN AMBALA ROAD SECTOR 20,Chandigarh Accident Report 2020,"NEAR RAMDASS BHAWAN AMBALA ROAD SECTOR 20, Chandigarh, India",,,PENDING_NOT_GEOCODED
+58,2020,196,SOUTH SECTOR 34,2020-10-12,SECTOR 33/34 LIGHT POINT,Chandigarh Accident Report 2020,"SECTOR 33/34 LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+59,2020,211,SOUTH SECTOR 34,2020-10-27,NEAR 32/33 DIVIDING ROAD,Chandigarh Accident Report 2020,"NEAR 32/33 DIVIDING ROAD, Chandigarh, India",,,PENDING_NOT_GEOCODED
+61,2020,247,SOUTH SECTOR 34,2020-12-31,sector 33/34 dividing road towards sector 33,Chandigarh Accident Report 2020,"sector 33/34 dividing road towards sector 33, Chandigarh, India",,,PENDING_NOT_GEOCODED
+62,2020,5,SECTOR-31,2020-01-04,NEAR N AREA ROAD BEHLANA CHANDIGARH,Chandigarh Accident Report 2020,"NEAR N AREA ROAD BEHLANA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+63,2020,32,SECTOR-31,2020-02-24,NEAR TRIBUNE CHOWK,Chandigarh Accident Report 2020,"NEAR TRIBUNE CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+64,2020,125,SECTOR-31,2020-06-12,Near Poultary Farm Chowk,Chandigarh Accident Report 2020,"Near Poultary Farm Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+65,2020,132,SECTOR-31,2020-06-25,Sec 31/Ind Area 2 Light Point,Chandigarh Accident Report 2020,"Sec 31/Ind Area 2 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+66,2020,175,SECTOR-31,2020-08-24,NEAR KALI BARI LIGHT POINT,Chandigarh Accident Report 2020,"NEAR KALI BARI LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+67,2020,190,SECTOR-31,2020-10-05,NEAR CRPF CAMP HALLO MAJRA CHANDIGARH,Chandigarh Accident Report 2020,"NEAR CRPF CAMP HALLO MAJRA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+68,2020,219,SECTOR-31,2020-11-28,"Near Makhan Majra Turn,",Chandigarh Accident Report 2020,"Near Makhan Majra Turn,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+69,2020,221,SECTOR-31,2020-11-28,"In front of ICICI ATM near sector 46-47, CHANDIGARH",Chandigarh Accident Report 2020,"In front of ICICI ATM near sector 46-47, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+70,2020,39,WEST SECTOR 11,2020-03-07,PGI Chowk CHANDIGARH,Chandigarh Accident Report 2020,"PGI Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+71,2020,43,WEST SECTOR 11,2020-03-11,PATEL MKT SEC 15,Chandigarh Accident Report 2020,"PATEL MKT SEC 15, Chandigarh, India",,,PENDING_NOT_GEOCODED
+72,2020,86,WEST SECTOR 11,2020-05-16,Near Gurdwara Type 3 PGI Sec 12 CHANDIGARH,Chandigarh Accident Report 2020,"Near Gurdwara Type 3 PGI Sec 12 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+73,2020,91,WEST SECTOR 11,2020-06-22,Naya Gaon Khuda Ali Sher Road,Chandigarh Accident Report 2020,"Naya Gaon Khuda Ali Sher Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+75,2020,126,WEST SECTOR 11,2020-10-16,ROAD NEAR SAMSAN GHAT SECTOR 25 CHANDIGARH,Chandigarh Accident Report 2020,"ROAD NEAR SAMSAN GHAT SECTOR 25 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+76,2020,132,WEST SECTOR 11,2020-11-06,NEAR KALI MATA MANDIR DHANAS ROAD CHANDIGARH,Chandigarh Accident Report 2020,"NEAR KALI MATA MANDIR DHANAS ROAD CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+77,2020,134,WEST SECTOR 11,2020-11-09,Main Road PU Gate No 3,Chandigarh Accident Report 2020,"Main Road PU Gate No 3, Chandigarh, India",,,PENDING_NOT_GEOCODED
+78,2020,135,WEST SECTOR 11,2020-11-10,NEAR SHAMSHAN GHAT SEC 25 CHANDIGARH,Chandigarh Accident Report 2020,"NEAR SHAMSHAN GHAT SEC 25 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+79,2020,139,WEST SECTOR 11,2020-12-01,Near 66 KV Light Point,Chandigarh Accident Report 2020,"Near 66 KV Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+80,2020,144,WEST SECTOR 11,2020-12-12,14/25 Dividing Road gate No 3,Chandigarh Accident Report 2020,"14/25 Dividing Road gate No 3, Chandigarh, India",,,PENDING_NOT_GEOCODED
+81,2020,145,WEST SECTOR 11,2020-12-18,Near Gujrat Bhawan Sec 24,Chandigarh Accident Report 2020,"Near Gujrat Bhawan Sec 24, Chandigarh, India",,,PENDING_NOT_GEOCODED
+82,2020,8,SECTOR-36,2020-01-19,Sector 35 D CHANDIGARH,Chandigarh Accident Report 2020,"Sector 35 D CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+84,2020,33,SECTOR-36,2020-02-16,Kajheri Chowk CHANDIGARH,Chandigarh Accident Report 2020,"Kajheri Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+85,2020,40,SECTOR-36,2020-02-22,"Chowk 42/43, Back Side District Court CHANDIGARH",Chandigarh Accident Report 2020,"Chowk 42/43, Back Side District Court CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+86,2020,59,SECTOR-36,2020-03-22,Dividing Road Sector 43/44,Chandigarh Accident Report 2020,"Dividing Road Sector 43/44, Chandigarh, India",,,PENDING_NOT_GEOCODED
+87,2020,79,SECTOR-36,2020-04-11,Near Lake Sector 42 turn,Chandigarh Accident Report 2020,"Near Lake Sector 42 turn, Chandigarh, India",,,PENDING_NOT_GEOCODED
+89,2020,131,SECTOR-36,2020-07-05,South end chowk,Chandigarh Accident Report 2020,"South end chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+90,2020,138,SECTOR-36,2020-07-15,"Near Hno 2251, sector 35C,",Chandigarh Accident Report 2020,"Near Hno 2251, sector 35C,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+91,2020,140,SECTOR-36,2020-07-16,Sector 35 Market,Chandigarh Accident Report 2020,"Sector 35 Market, Chandigarh, India",,,PENDING_NOT_GEOCODED
+93,2020,166,SECTOR-36,2020-08-24,51/52 Light Point CHANDIGARH,Chandigarh Accident Report 2020,"51/52 Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+95,2020,217,SECTOR-36,2020-11-22,"36/37,41/42 Chowk",Chandigarh Accident Report 2020,"36/37,41/42 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+96,2020,222,SECTOR-36,2020-12-04,36/37 Light Point,Chandigarh Accident Report 2020,"36/37 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+97,2020,229,SECTOR-36,2020-12-12,Petrol Pump Sector 52,Chandigarh Accident Report 2020,"Petrol Pump Sector 52, Chandigarh, India",,,PENDING_NOT_GEOCODED
+99,2020,3,SECTOR-39,2020-01-02,37/41 Light Point,Chandigarh Accident Report 2020,"37/41 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+101,2020,31,SECTOR-39,2020-01-30,Sec 38/38West Sec 39/40 Chowk,Chandigarh Accident Report 2020,"Sec 38/38West Sec 39/40 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+103,2020,77,SECTOR-39,2020-02-28,Sec 39/40 Light Point,Chandigarh Accident Report 2020,"Sec 39/40 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+107,2020,205,SECTOR-39,2020-06-23,near Pole Street Light no 15,Chandigarh Accident Report 2020,"near Pole Street Light no 15, Chandigarh, India",,,PENDING_NOT_GEOCODED
+108,2020,220,SECTOR-39,2020-07-12,Near Citco Petrol Pump,Chandigarh Accident Report 2020,"Near Citco Petrol Pump, Chandigarh, India",,,PENDING_NOT_GEOCODED
+109,2020,222,SECTOR-39,2020-07-14,Near Gurudwara Sec 38,Chandigarh Accident Report 2020,"Near Gurudwara Sec 38, Chandigarh, India",,,PENDING_NOT_GEOCODED
+114,2020,267,SECTOR-39,2020-08-30,"Slip Road Sector 39/40, 55/56",Chandigarh Accident Report 2020,"Slip Road Sector 39/40, 55/56, Chandigarh, India",,,PENDING_NOT_GEOCODED
+115,2020,273,SECTOR-39,2020-09-04,Near Gurudwara Sec 38 West Dividing Road Sec 38D Side,Chandigarh Accident Report 2020,"Near Gurudwara Sec 38 West Dividing Road Sec 38D Side, Chandigarh, India",,,PENDING_NOT_GEOCODED
+116,2020,309,SECTOR-39,2020-10-09,Near Sampark Center Sector 40 CHANDIGARH,Chandigarh Accident Report 2020,"Near Sampark Center Sector 40 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+118,2020,346,SECTOR-39,2020-11-05,near 1061 sector 37B,Chandigarh Accident Report 2020,"near 1061 sector 37B, Chandigarh, India",,,PENDING_NOT_GEOCODED
+119,2020,350,SECTOR-39,2020-11-07,र Sector 41D,Chandigarh Accident Report 2020,"र Sector 41D, Chandigarh, India",,,PENDING_NOT_GEOCODED
+120,2020,398,SECTOR-39,2020-12-24,Bhaskar Chowk CHANDIGARH,Chandigarh Accident Report 2020,"Bhaskar Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+121,2020,399,SECTOR-39,2020-12-24,ब ी चौक CHANDIGARH,Chandigarh Accident Report 2020,"ब ी चौक CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+122,2020,16,SARANGPUR,2020-02-08,SHIV MANDIR CHANDIGARH,Chandigarh Accident Report 2020,"SHIV MANDIR CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+123,2020,40,SARANGPUR,2020-04-09,MULLANPUR BARRIER,Chandigarh Accident Report 2020,"MULLANPUR BARRIER, Chandigarh, India",,,PENDING_NOT_GEOCODED
+124,2020,108,SARANGPUR,2020-08-06,OPPOSIT CHAWALA SEND बजर ल यर CHANDIGARH,Chandigarh Accident Report 2020,"OPPOSIT CHAWALA SEND बजर ल यर CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+125,2020,115,SARANGPUR,2020-09-10,DHANAS BRIDGE,Chandigarh Accident Report 2020,"DHANAS BRIDGE, Chandigarh, India",,,PENDING_NOT_GEOCODED
+126,2020,123,SARANGPUR,2020-09-28,क PARKING TURN EWS COLONY CHANDIGARH,Chandigarh Accident Report 2020,"क PARKING TURN EWS COLONY CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+127,2020,125,SARANGPUR,2020-10-04,NEAR WINE SHOP MILK COLONY CHANDIGARH,Chandigarh Accident Report 2020,"NEAR WINE SHOP MILK COLONY CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+128,2020,130,SARANGPUR,2020-10-23,Tonga Light Point,Chandigarh Accident Report 2020,"Tonga Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+129,2020,141,SARANGPUR,2020-12-30,NEAR GARG MARBLE MARKET DHANAS,Chandigarh Accident Report 2020,"NEAR GARG MARBLE MARKET DHANAS, Chandigarh, India",,,PENDING_NOT_GEOCODED
+130,2020,5,MAULI,2020-01-10,NEAR VIKAS NAGAR LIGHT POINT VIKAS NAGAR,Chandigarh Accident Report 2020,"NEAR VIKAS NAGAR LIGHT POINT VIKAS NAGAR, Chandigarh, India",,,PENDING_NOT_GEOCODED
+131,2020,19,MAULI,2020-02-07,NEAR NIRANKARI BHAWAN SMALL CHOWK PS MAULI JAGRAN CHANDIGARH,Chandigarh Accident Report 2020,"NEAR NIRANKARI BHAWAN SMALL CHOWK PS MAULI JAGRAN CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+132,2020,34,MAULI,2020-03-11,Near Prachin Shiv Mander Railway Road Mauli Complex,Chandigarh Accident Report 2020,"Near Prachin Shiv Mander Railway Road Mauli Complex, Chandigarh, India",,,PENDING_NOT_GEOCODED
+133,2020,119,MAULI,2020-05-26,NEAR AASHTA NURSARY NEAR EWS LIGHT POINT,Chandigarh Accident Report 2020,"NEAR AASHTA NURSARY NEAR EWS LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+134,2020,146,MAULI,2020-07-11,T POINT NEAR NAKA JOSHI HONDA CHANDIGARH,Chandigarh Accident Report 2020,"T POINT NEAR NAKA JOSHI HONDA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+135,2020,213,MAULI,2020-12-21,NEAR ATTA CHAKKI MAULI JAGRAN CHANDIGARH,Chandigarh Accident Report 2020,"NEAR ATTA CHAKKI MAULI JAGRAN CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+137,2020,94,I T PARK,2020-04-23,RAILWAY LIGHT POINT,Chandigarh Accident Report 2020,"RAILWAY LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+138,2020,166,I T PARK,2020-07-17,RAILWAY LIGHT POINT,Chandigarh Accident Report 2020,"RAILWAY LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+140,2020,18,MALOYA,2020-02-07,Sec-39 Maloya Colony,Chandigarh Accident Report 2020,"Sec-39 Maloya Colony, Chandigarh, India",,,PENDING_NOT_GEOCODED
+141,2020,26,MALOYA,2020-02-21,"NEAR DUMPING GROUND DMC UT, CHANDIGARH",Chandigarh Accident Report 2020,"NEAR DUMPING GROUND DMC UT, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+142,2020,29,MALOYA,2020-02-24,"NEAR DUMPING GROUND DMC UT, CHANDIGARH",Chandigarh Accident Report 2020,"NEAR DUMPING GROUND DMC UT, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+143,2020,39,MALOYA,2020-03-11,near Snehalaya Maloya,Chandigarh Accident Report 2020,"near Snehalaya Maloya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+144,2020,43,MALOYA,2020-03-21,"NEAR GOVT SCHOOL DMC UT, CHANDIGARH",Chandigarh Accident Report 2020,"NEAR GOVT SCHOOL DMC UT, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+147,2020,115,MALOYA,2020-08-03,"near H NO 3155, Maloya",Chandigarh Accident Report 2020,"near H NO 3155, Maloya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+148,2020,121,MALOYA,2020-08-13,Near CITCO Petrol Pump Sector-38 West CHANDIGARH,Chandigarh Accident Report 2020,"Near CITCO Petrol Pump Sector-38 West CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+150,2020,131,MALOYA,2020-09-06,"NEAR SATSANG BHAWAN MALOYA UT, CHANDIGARH",Chandigarh Accident Report 2020,"NEAR SATSANG BHAWAN MALOYA UT, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+151,2020,135,MALOYA,2020-09-11,Near Karan Taxi Stand Dadumajra Colony,Chandigarh Accident Report 2020,"Near Karan Taxi Stand Dadumajra Colony, Chandigarh, India",,,PENDING_NOT_GEOCODED
+152,2020,141,MALOYA,2020-09-19,GH Se-16 CHANDIGARH,Chandigarh Accident Report 2020,"GH Se-16 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+153,2020,145,MALOYA,2020-10-04,Man Road EWS Maloya Colony near 600 Block CHANDIGARH,Chandigarh Accident Report 2020,"Man Road EWS Maloya Colony near 600 Block CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+154,2020,176,MALOYA,2020-12-22,Near Chowk EWS Colony Maloya CHANDIGARH,Chandigarh Accident Report 2020,"Near Chowk EWS Colony Maloya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+155,2020,20,SECTOR 49,2020-03-07,"Light Point, Sector 46/47/48/49",Chandigarh Accident Report 2020,"Light Point, Sector 46/47/48/49, Chandigarh, India",,,PENDING_NOT_GEOCODED
+156,2020,21,SECTOR 49,2020-03-07,Sector 46/47/48/49 Light Point,Chandigarh Accident Report 2020,"Sector 46/47/48/49 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+157,2020,47,SECTOR 49,2020-06-06,Sector-49 Near Patrol Pump,Chandigarh Accident Report 2020,"Sector-49 Near Patrol Pump, Chandigarh, India",,,PENDING_NOT_GEOCODED
+158,2020,49,SECTOR 49,2020-06-23,Naka Sector 48 near motor market CHANDIGARH,Chandigarh Accident Report 2020,"Naka Sector 48 near motor market CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+1,2021,61,CENTRAL SECTOR 17,2021-04-23,Near Bank of India Sector 17,Chandigarh Accident Report 2021,"Near Bank of India Sector 17, Chandigarh, India",,,PENDING_NOT_GEOCODED
+2,2021,85,CENTRAL SECTOR 17,2021-06-05,Parking Infront of H No-2821/1 Sector-22C CHANDIGARH,Chandigarh Accident Report 2021,"Parking Infront of H No-2821/1 Sector-22C CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+3,2021,98,CENTRAL SECTOR 17,2021-06-29,17/18 light Point Main Road,Chandigarh Accident Report 2021,"17/18 light Point Main Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+4,2021,161,CENTRAL SECTOR 17,2021-10-15,Near Park Sector-22A,Chandigarh Accident Report 2021,"Near Park Sector-22A, Chandigarh, India",,,PENDING_NOT_GEOCODED
+5,2021,3,EAST SECTOR 26,2021-01-05,BETWEEN TPT AND RAILWAY L/P ON SUKHNA BRIDGE BDC SECTOR 26 CHANDIGARH,Chandigarh Accident Report 2021,"BETWEEN TPT AND RAILWAY L/P ON SUKHNA BRIDGE BDC SECTOR 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+6,2021,4,EAST SECTOR 26,2021-01-08,NEAR BEAT BOX SECTOR 27,Chandigarh Accident Report 2021,"NEAR BEAT BOX SECTOR 27, Chandigarh, India",,,PENDING_NOT_GEOCODED
+7,2021,11,EAST SECTOR 26,2021-01-11,KALSHA LIGHT POINT SECTOR 26 CHANDIGARH,Chandigarh Accident Report 2021,"KALSHA LIGHT POINT SECTOR 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+8,2021,12,EAST SECTOR 26,2021-01-15,In Front of Booth No 102,Chandigarh Accident Report 2021,"In Front of Booth No 102, Chandigarh, India",,,PENDING_NOT_GEOCODED
+9,2021,28,EAST SECTOR 26,2021-02-01,Near Khalsa College Sector 26,Chandigarh Accident Report 2021,"Near Khalsa College Sector 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+10,2021,32,EAST SECTOR 26,2021-02-03,NEAR TPT LIGHT POINT BDC,Chandigarh Accident Report 2021,"NEAR TPT LIGHT POINT BDC, Chandigarh, India",,,PENDING_NOT_GEOCODED
+11,2021,35,EAST SECTOR 26,2021-02-06,SIDE OF PUNJAB RAJBHAWAN GOLF TRUN,Chandigarh Accident Report 2021,"SIDE OF PUNJAB RAJBHAWAN GOLF TRUN, Chandigarh, India",,,PENDING_NOT_GEOCODED
+12,2021,38,EAST SECTOR 26,2021-02-14,Near Car Life Sec 28,Chandigarh Accident Report 2021,"Near Car Life Sec 28, Chandigarh, India",,,PENDING_NOT_GEOCODED
+13,2021,43,EAST SECTOR 26,2021-03-05,Near Sukhna Bridge PP BDC Sec 26 CHANDIGARH,Chandigarh Accident Report 2021,"Near Sukhna Bridge PP BDC Sec 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+14,2021,47,EAST SECTOR 26,2021-03-11,Sector 27/28 Light Point,Chandigarh Accident Report 2021,"Sector 27/28 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+15,2021,62,EAST SECTOR 26,2021-04-17,NEAR KB DAV SCHOOL LIGHT POINT SECTOR 07,Chandigarh Accident Report 2021,"NEAR KB DAV SCHOOL LIGHT POINT SECTOR 07, Chandigarh, India",,,PENDING_NOT_GEOCODED
+16,2021,69,EAST SECTOR 26,2021-04-24,SECTOR 26 CHANDIGARH,Chandigarh Accident Report 2021,"SECTOR 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+17,2021,70,EAST SECTOR 26,2021-04-26,Railway L/Point to TPT L/Point,Chandigarh Accident Report 2021,"Railway L/Point to TPT L/Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+18,2021,112,EAST SECTOR 26,2021-05-18,BACK SIDE POLICE LINE SECTOR 26 CHANDIGARH,Chandigarh Accident Report 2021,"BACK SIDE POLICE LINE SECTOR 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+19,2021,121,EAST SECTOR 26,2021-05-24,ROUND ABOUT 19/27/7/26 CHOWK CHANDIGARH,Chandigarh Accident Report 2021,"ROUND ABOUT 19/27/7/26 CHOWK CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+20,2021,126,EAST SECTOR 26,2021-05-27,27/28 LIGHT POINT,Chandigarh Accident Report 2021,"27/28 LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+21,2021,138,EAST SECTOR 26,2021-06-15,NEAR TUBEWELL SUKHNA BRIDE MADYA MARG,Chandigarh Accident Report 2021,"NEAR TUBEWELL SUKHNA BRIDE MADYA MARG, Chandigarh, India",,,PENDING_NOT_GEOCODED
+22,2021,143,EAST SECTOR 26,2021-07-01,TPT L/POINT SECTOR 26,Chandigarh Accident Report 2021,"TPT L/POINT SECTOR 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+23,2021,151,EAST SECTOR 26,2021-07-20,27/30 Dividing Road Side Sector 27 CHANDIGARH,Chandigarh Accident Report 2021,"27/30 Dividing Road Side Sector 27 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+24,2021,152,EAST SECTOR 26,2021-07-22,Sector- 27/28-29/30,Chandigarh Accident Report 2021,"Sector- 27/28-29/30, Chandigarh, India",,,PENDING_NOT_GEOCODED
+25,2021,153,EAST SECTOR 26,2021-07-28,BDC Light Point CHANDIGARH,Chandigarh Accident Report 2021,"BDC Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+26,2021,156,EAST SECTOR 26,2021-08-08,SLIP ROAD NEAR ASOD CLUB SECTOR 26 CHANDIGARH,Chandigarh Accident Report 2021,"SLIP ROAD NEAR ASOD CLUB SECTOR 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+27,2021,164,EAST SECTOR 26,2021-08-28,Near Gurudwara CHANDIGARH,Chandigarh Accident Report 2021,"Near Gurudwara CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+28,2021,169,EAST SECTOR 26,2021-09-04,Sant Kabir Light Point,Chandigarh Accident Report 2021,"Sant Kabir Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+29,2021,171,EAST SECTOR 26,2021-09-05,Near KBDAV Light Point Sector 7 CHANDIGARH,Chandigarh Accident Report 2021,"Near KBDAV Light Point Sector 7 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+30,2021,173,EAST SECTOR 26,2021-09-06,IN FRONT OF HIMACHAL BHAWAN CHANDIGARH,Chandigarh Accident Report 2021,"IN FRONT OF HIMACHAL BHAWAN CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+31,2021,176,EAST SECTOR 26,2021-09-15,TPT LIGHT POINT SECOR 26,Chandigarh Accident Report 2021,"TPT LIGHT POINT SECOR 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+32,2021,190,EAST SECTOR 26,2021-10-10,Light point Sec 07/26,Chandigarh Accident Report 2021,"Light point Sec 07/26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+33,2021,220,EAST SECTOR 26,2021-11-28,27/28 Light Point CHANDIGARH,Chandigarh Accident Report 2021,"27/28 Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+34,2021,247,EAST SECTOR 26,2021-12-17,NEAR NANAKSAR GURUDWARA SECTOR 28 A,Chandigarh Accident Report 2021,"NEAR NANAKSAR GURUDWARA SECTOR 28 A, Chandigarh, India",,,PENDING_NOT_GEOCODED
+35,2021,5,PS INDUSTRIAL AREA,2021-01-06,Near Guru Nank Dharm Kata Village Dariya CHANDIGARH,Chandigarh Accident Report 2021,"Near Guru Nank Dharm Kata Village Dariya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+36,2021,11,PS INDUSTRIAL AREA,2021-01-20,Near Centra Mall Ph-1 Ind Area,Chandigarh Accident Report 2021,"Near Centra Mall Ph-1 Ind Area, Chandigarh, India",,,PENDING_NOT_GEOCODED
+38,2021,18,PS INDUSTRIAL AREA,2021-02-02,Near Entry gate Railway station towards dariya CHANDIGARH,Chandigarh Accident Report 2021,"Near Entry gate Railway station towards dariya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+39,2021,39,PS INDUSTRIAL AREA,2021-03-07,NEAR LUBHANA BHAWAN,Chandigarh Accident Report 2021,"NEAR LUBHANA BHAWAN, Chandigarh, India",,,PENDING_NOT_GEOCODED
+40,2021,50,PS INDUSTRIAL AREA,2021-03-23,Tata Steel Jarad CHANDIGARH,Chandigarh Accident Report 2021,"Tata Steel Jarad CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+41,2021,59,PS INDUSTRIAL AREA,2021-04-14,Tribune chowk Slip road Ambala Road CHANDIGARH,Chandigarh Accident Report 2021,"Tribune chowk Slip road Ambala Road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+42,2021,61,PS INDUSTRIAL AREA,2021-04-17,NEAR GARCHA LIGHT POINT,Chandigarh Accident Report 2021,"NEAR GARCHA LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+43,2021,66,PS INDUSTRIAL AREA,2021-04-18,Community Centre,Chandigarh Accident Report 2021,"Community Centre, Chandigarh, India",,,PENDING_NOT_GEOCODED
+44,2021,90,PS INDUSTRIAL AREA,2021-05-23,near SDM office light point phase 1 industrial Area,Chandigarh Accident Report 2021,"near SDM office light point phase 1 industrial Area, Chandigarh, India",,,PENDING_NOT_GEOCODED
+45,2021,102,PS INDUSTRIAL AREA,2021-07-01,IN BETWEEN POULTRY FARM CHOWK CHANDIGARH,Chandigarh Accident Report 2021,"IN BETWEEN POULTRY FARM CHOWK CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+46,2021,111,PS INDUSTRIAL AREA,2021-07-17,Near GS Service Station,Chandigarh Accident Report 2021,"Near GS Service Station, Chandigarh, India",,,PENDING_NOT_GEOCODED
+47,2021,124,PS INDUSTRIAL AREA,2021-08-11,Near CSIO Slip road Sec-30,Chandigarh Accident Report 2021,"Near CSIO Slip road Sec-30, Chandigarh, India",,,PENDING_NOT_GEOCODED
+48,2021,125,PS INDUSTRIAL AREA,2021-08-13,Near Sukhna light point,Chandigarh Accident Report 2021,"Near Sukhna light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+49,2021,136,PS INDUSTRIAL AREA,2021-09-02,गचा Turn CHANDIGARH,Chandigarh Accident Report 2021,"गचा Turn CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+50,2021,148,PS INDUSTRIAL AREA,2021-09-26,Mandella light point,Chandigarh Accident Report 2021,"Mandella light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+51,2021,167,PS INDUSTRIAL AREA,2021-10-19,Near Chandigarh Sweets Phase 1 Ind area CHANDIGARH,Chandigarh Accident Report 2021,"Near Chandigarh Sweets Phase 1 Ind area CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+52,2021,184,PS INDUSTRIAL AREA,2021-11-11,Dividing road Sec 29/30,Chandigarh Accident Report 2021,"Dividing road Sec 29/30, Chandigarh, India",,,PENDING_NOT_GEOCODED
+53,2021,193,PS INDUSTRIAL AREA,2021-11-21,Sector 29/30 light point,Chandigarh Accident Report 2021,"Sector 29/30 light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+54,2021,198,PS INDUSTRIAL AREA,2021-11-23,"MW area, Ind area Phase 1",Chandigarh Accident Report 2021,"MW area, Ind area Phase 1, Chandigarh, India",,,PENDING_NOT_GEOCODED
+55,2021,201,PS INDUSTRIAL AREA,2021-11-29,Near Gaushala Phase 1 Ind Area CHANDIGARH,Chandigarh Accident Report 2021,"Near Gaushala Phase 1 Ind Area CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+56,2021,209,PS INDUSTRIAL AREA,2021-12-10,Near Haryana roadways workshop crossing,Chandigarh Accident Report 2021,"Near Haryana roadways workshop crossing, Chandigarh, India",,,PENDING_NOT_GEOCODED
+57,2021,8,MANI MAJRA,2021-01-16,Stadium sport complex,Chandigarh Accident Report 2021,"Stadium sport complex, Chandigarh, India",,,PENDING_NOT_GEOCODED
+58,2021,39,MANI MAJRA,2021-03-07,NEAR KALAGRAM LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2021,"NEAR KALAGRAM LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+59,2021,41,MANI MAJRA,2021-03-16,NEAR POLICE STATION MANIMAJRA CHANDIGARH,Chandigarh Accident Report 2021,"NEAR POLICE STATION MANIMAJRA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+60,2021,82,MANI MAJRA,2021-05-08,AT HOUSING BOARD LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2021,"AT HOUSING BOARD LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+62,2021,129,MANI MAJRA,2021-07-25,IN FRONT OF SAMPRAK CENTER CHANDIGARH,Chandigarh Accident Report 2021,"IN FRONT OF SAMPRAK CENTER CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+63,2021,160,MANI MAJRA,2021-09-22,KALAGRAM LIGHT POINT,Chandigarh Accident Report 2021,"KALAGRAM LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+64,2021,170,MANI MAJRA,2021-10-08,CAR PARKING NEAR VISHAL DAIRY CHANDIGARH,Chandigarh Accident Report 2021,"CAR PARKING NEAR VISHAL DAIRY CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+65,2021,178,MANI MAJRA,2021-10-19,HOUSING BOARD LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2021,"HOUSING BOARD LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+66,2021,188,MANI MAJRA,2021-11-02,BITTA PATROL PUMP NEAR KALAGRAM LIGHT POINT,Chandigarh Accident Report 2021,"BITTA PATROL PUMP NEAR KALAGRAM LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+67,2021,203,MANI MAJRA,2021-12-03,"FUN REPUBLIC LIGHT POINT NEAR VISHAL DAIRY, MAIN ROAD CHANDIGARH",Chandigarh Accident Report 2021,"FUN REPUBLIC LIGHT POINT NEAR VISHAL DAIRY, MAIN ROAD CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+68,2021,209,MANI MAJRA,2021-12-09,NEAR GOVT SCHOOL POCKET NO 08 CHANDIGARH,Chandigarh Accident Report 2021,"NEAR GOVT SCHOOL POCKET NO 08 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+69,2021,211,MANI MAJRA,2021-12-17,HOUSING BOARD LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2021,"HOUSING BOARD LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+70,2021,218,MANI MAJRA,2021-12-28,NEAR FR LIGHT POINT,Chandigarh Accident Report 2021,"NEAR FR LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+71,2021,5,P.S.NORTH,2021-01-18,Press Light Chandigarh,Chandigarh Accident Report 2021,"Press Light Chandigarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+72,2021,9,P.S.NORTH,2021-01-29,Press Light Point CHANDIGARH,Chandigarh Accident Report 2021,"Press Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+73,2021,19,P.S.NORTH,2021-03-02,Sector 5/8 Dividing Road,Chandigarh Accident Report 2021,"Sector 5/8 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+74,2021,23,P.S.NORTH,2021-03-09,"Press Light Point 8/9,17/18",Chandigarh Accident Report 2021,"Press Light Point 8/9,17/18, Chandigarh, India",,,PENDING_NOT_GEOCODED
+75,2021,24,P.S.NORTH,2021-03-12,Sector 8/18 Dividing Road Sec18 Bus Stop Madhya Marg,Chandigarh Accident Report 2021,"Sector 8/18 Dividing Road Sec18 Bus Stop Madhya Marg, Chandigarh, India",,,PENDING_NOT_GEOCODED
+76,2021,36,P.S.NORTH,2021-04-23,Press Light Point Sector 08/09 17/18 Light CHANDIGARH,Chandigarh Accident Report 2021,"Press Light Point Sector 08/09 17/18 Light CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+77,2021,46,P.S.NORTH,2021-06-18,Hira Singh Chowk near PRB,Chandigarh Accident Report 2021,"Hira Singh Chowk near PRB, Chandigarh, India",,,PENDING_NOT_GEOCODED
+78,2021,48,P.S.NORTH,2021-06-21,Press light point,Chandigarh Accident Report 2021,"Press light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+79,2021,50,P.S.NORTH,2021-06-25,Near 4/5 Dividing Road Turn,Chandigarh Accident Report 2021,"Near 4/5 Dividing Road Turn, Chandigarh, India",,,PENDING_NOT_GEOCODED
+80,2021,56,P.S.NORTH,2021-07-27,Sector 3/4/9/10 Small Chowk,Chandigarh Accident Report 2021,"Sector 3/4/9/10 Small Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+81,2021,62,P.S.NORTH,2021-08-26,Near KFC 8/18 Dividing Road Madhya Marg CHANDIGARH,Chandigarh Accident Report 2021,"Near KFC 8/18 Dividing Road Madhya Marg CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+82,2021,72,P.S.NORTH,2021-09-28,Near Matka Chowk,Chandigarh Accident Report 2021,"Near Matka Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+83,2021,86,P.S.NORTH,2021-11-03,Punjab Police Headquartor Back side 9/10 Dividng Road,Chandigarh Accident Report 2021,"Punjab Police Headquartor Back side 9/10 Dividng Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+85,2021,1,PS,2021-01-02,Near Gate No 6 Sec-19/27 D/Road sadar bazar,Chandigarh Accident Report 2021,"Near Gate No 6 Sec-19/27 D/Road sadar bazar, Chandigarh, India",,,PENDING_NOT_GEOCODED
+87,2021,23,PS,2021-04-26,Sector 19/27 Light Point,Chandigarh Accident Report 2021,"Sector 19/27 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+89,2021,44,PS,2021-07-26,Near Krishna Chat Bhandar Sector 18C CHANDIGARH,Chandigarh Accident Report 2021,"Near Krishna Chat Bhandar Sector 18C CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+90,2021,45,PS,2021-07-27,Near 18-19/20-21 Chowk,Chandigarh Accident Report 2021,"Near 18-19/20-21 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+92,2021,54,PS,2021-09-24,18/19 Dividing Road From 7/8/18/19 Chowk -18/19 LP,Chandigarh Accident Report 2021,"18/19 Dividing Road From 7/8/18/19 Chowk -18/19 LP, Chandigarh, India",,,PENDING_NOT_GEOCODED
+93,2021,61,PS,2021-11-09,Towards Labour chowk 20/21 Dividing Raod CHANDIGARH,Chandigarh Accident Report 2021,"Towards Labour chowk 20/21 Dividing Raod CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+94,2021,64,PS,2021-11-26,Near Bus Stand Chowk Sector 17 CHANDIGARH,Chandigarh Accident Report 2021,"Near Bus Stand Chowk Sector 17 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+95,2021,66,PS,2021-11-30,20/21 light point,Chandigarh Accident Report 2021,"20/21 light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+96,2021,72,PS,2021-12-15,Turn Sector 21D,Chandigarh Accident Report 2021,"Turn Sector 21D, Chandigarh, India",,,PENDING_NOT_GEOCODED
+97,2021,20,SOUTH SECTOR 34,2021-02-02,NEAR GOVT MODEL SCHOOL,Chandigarh Accident Report 2021,"NEAR GOVT MODEL SCHOOL, Chandigarh, India",,,PENDING_NOT_GEOCODED
+98,2021,33,SOUTH SECTOR 34,2021-02-17,IN FRONT OF ORBIT HOTEL PARKING ROAD SEC 34,Chandigarh Accident Report 2021,"IN FRONT OF ORBIT HOTEL PARKING ROAD SEC 34, Chandigarh, India",,,PENDING_NOT_GEOCODED
+99,2021,96,SOUTH SECTOR 34,2021-06-05,45/46/49/50 LIGHT POINT SLIP ROAD SECTOR 46-D SIDE,Chandigarh Accident Report 2021,"45/46/49/50 LIGHT POINT SLIP ROAD SECTOR 46-D SIDE, Chandigarh, India",,,PENDING_NOT_GEOCODED
+100,2021,97,SOUTH SECTOR 34,2021-06-06,45/46 dividing road NEAR DEV SMAJ COLLEGE SEC 45,Chandigarh Accident Report 2021,"45/46 dividing road NEAR DEV SMAJ COLLEGE SEC 45, Chandigarh, India",,,PENDING_NOT_GEOCODED
+102,2021,131,SOUTH SECTOR 34,2021-08-23,21/22-34/35 chowk Sec 34 side,Chandigarh Accident Report 2021,"21/22-34/35 chowk Sec 34 side, Chandigarh, India",,,PENDING_NOT_GEOCODED
+103,2021,132,SOUTH SECTOR 34,2021-08-24,SECTOR 30/32 29/31 CHOWK,Chandigarh Accident Report 2021,"SECTOR 30/32 29/31 CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+104,2021,140,SOUTH SECTOR 34,2021-09-03,NEAR GURUDWARA CHOWK SECTOR 20 CHANDIGARH,Chandigarh Accident Report 2021,"NEAR GURUDWARA CHOWK SECTOR 20 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+106,2021,4,SECTOR-31,2021-01-03,"Indusland Bank ATM, Hallo Majra, CHANDIGARH",Chandigarh Accident Report 2021,"Indusland Bank ATM, Hallo Majra, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+108,2021,18,SECTOR-31,2021-02-02,NEAR TRIBUNE CHOWK,Chandigarh Accident Report 2021,"NEAR TRIBUNE CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+109,2021,25,SECTOR-31,2021-02-22,"Beat Box, Village Faidan,",Chandigarh Accident Report 2021,"Beat Box, Village Faidan,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+110,2021,28,SECTOR-31,2021-03-02,"Near 3BRD Road,",Chandigarh Accident Report 2021,"Near 3BRD Road,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+111,2021,30,SECTOR-31,2021-03-05,HALLO MAJRA LIGHT POINT,Chandigarh Accident Report 2021,"HALLO MAJRA LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+112,2021,66,SECTOR-31,2021-05-14,"Light point Sector 47C, Near Gurudwara, CHANDIGARH",Chandigarh Accident Report 2021,"Light point Sector 47C, Near Gurudwara, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+113,2021,68,SECTOR-31,2021-05-20,"Railway, Near Kali Badi Mandir, Industrial Area, Phase-2,",Chandigarh Accident Report 2021,"Railway, Near Kali Badi Mandir, Industrial Area, Phase-2,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+114,2021,70,SECTOR-31,2021-05-21,Iron Chowk CHANDIGARH,Chandigarh Accident Report 2021,"Iron Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+115,2021,92,SECTOR-31,2021-07-12,Sector 31/32 Light point,Chandigarh Accident Report 2021,"Sector 31/32 Light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+116,2021,95,SECTOR-31,2021-07-14,NEAR GURUDWARA PHASE 1 RAMDARBAR CHANDIGARH,Chandigarh Accident Report 2021,"NEAR GURUDWARA PHASE 1 RAMDARBAR CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+117,2021,104,SECTOR-31,2021-08-01,"Iron Chowk, Near Iron market Road",Chandigarh Accident Report 2021,"Iron Chowk, Near Iron market Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+118,2021,110,SECTOR-31,2021-08-15,AIRPORT LIGHT POINT,Chandigarh Accident Report 2021,"AIRPORT LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+119,2021,113,SECTOR-31,2021-08-22,NEAR RAMAN GAS AGENCY IND AREA PH 2 CHANDIGARH,Chandigarh Accident Report 2021,"NEAR RAMAN GAS AGENCY IND AREA PH 2 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+120,2021,130,SECTOR-31,2021-09-14,"in front of Gurudwara Sahib Phase-2, Industrial Area",Chandigarh Accident Report 2021,"in front of Gurudwara Sahib Phase-2, Industrial Area, Chandigarh, India",,,PENDING_NOT_GEOCODED
+121,2021,141,SECTOR-31,2021-10-02,TRIBUNE CHOWK,Chandigarh Accident Report 2021,"TRIBUNE CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+122,2021,156,SECTOR-31,2021-11-02,GOVT TOILET PHASE 1 RAMDARBAR CHANDIGARH,Chandigarh Accident Report 2021,"GOVT TOILET PHASE 1 RAMDARBAR CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+123,2021,169,SECTOR-31,2021-11-23,NEAR POULTRY FARM CHOWK HALLO MAJRA,Chandigarh Accident Report 2021,"NEAR POULTRY FARM CHOWK HALLO MAJRA, Chandigarh, India",,,PENDING_NOT_GEOCODED
+124,2021,186,SECTOR-31,2021-12-12,"Near Railway Bridge, Ambala Road, CHANDIGARH",Chandigarh Accident Report 2021,"Near Railway Bridge, Ambala Road, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+125,2021,189,SECTOR-31,2021-12-18,NEAR ITBP CAMPUS GATE VILL BEHLANA CHANDIGARH,Chandigarh Accident Report 2021,"NEAR ITBP CAMPUS GATE VILL BEHLANA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+126,2021,190,SECTOR-31,2021-12-19,"Near Hallo Majra Light Point, Near Bus Stop, CHANDIGARH",Chandigarh Accident Report 2021,"Near Hallo Majra Light Point, Near Bus Stop, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+128,2021,194,SECTOR-31,2021-12-28,NEAR POLTRY FARM CHOWK HALLOMAJRA CHANDIGARH,Chandigarh Accident Report 2021,"NEAR POLTRY FARM CHOWK HALLOMAJRA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+129,2021,39,WEST SECTOR 11,2021-03-23,PGI Chowk CHANDIGARH,Chandigarh Accident Report 2021,"PGI Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+130,2021,89,WEST SECTOR 11,2021-07-06,Dhanas Lake Chowk,Chandigarh Accident Report 2021,"Dhanas Lake Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+131,2021,97,WEST SECTOR 11,2021-07-18,Near SD Sr Sec School Sec 24,Chandigarh Accident Report 2021,"Near SD Sr Sec School Sec 24, Chandigarh, India",,,PENDING_NOT_GEOCODED
+132,2021,107,WEST SECTOR 11,2021-08-09,Khuda Lohra Bridge to dhans Lake road CHANDIGARH,Chandigarh Accident Report 2021,"Khuda Lohra Bridge to dhans Lake road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+133,2021,126,WEST SECTOR 11,2021-09-20,Near Balmiki Mandir Sector 23/24 dividing road,Chandigarh Accident Report 2021,"Near Balmiki Mandir Sector 23/24 dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+135,2021,137,WEST SECTOR 11,2021-10-11,Center New OPD and PGI Chowk Sec 12 CHANDIGARH,Chandigarh Accident Report 2021,"Center New OPD and PGI Chowk Sec 12 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+136,2021,158,WEST SECTOR 11,2021-11-15,Girls Hostel No 09 P U Campus Sec 25 CHANDIGARH,Chandigarh Accident Report 2021,"Girls Hostel No 09 P U Campus Sec 25 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+137,2021,162,WEST SECTOR 11,2021-11-21,"Near Crimination ground Gas Ageny Turn, Sector 25",Chandigarh Accident Report 2021,"Near Crimination ground Gas Ageny Turn, Sector 25, Chandigarh, India",,,PENDING_NOT_GEOCODED
+138,2021,165,WEST SECTOR 11,2021-11-27,Near Beat Box Sec 24C,Chandigarh Accident Report 2021,"Near Beat Box Sec 24C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+139,2021,166,WEST SECTOR 11,2021-11-29,PEC Light Point,Chandigarh Accident Report 2021,"PEC Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+140,2021,11,SECTOR-36,2021-01-20,Lake Turn Sector 42,Chandigarh Accident Report 2021,"Lake Turn Sector 42, Chandigarh, India",,,PENDING_NOT_GEOCODED
+143,2021,39,SECTOR-36,2021-03-06,Flower Mkt Sector 35C,Chandigarh Accident Report 2021,"Flower Mkt Sector 35C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+144,2021,41,SECTOR-36,2021-03-07,Dividing Road Sector 52/43,Chandigarh Accident Report 2021,"Dividing Road Sector 52/43, Chandigarh, India",,,PENDING_NOT_GEOCODED
+146,2021,56,SECTOR-36,2021-03-26,SECTOR 35/36 Small Chowk,Chandigarh Accident Report 2021,"SECTOR 35/36 Small Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+147,2021,59,SECTOR-36,2021-03-29,Near 2278 Pakki Colony Main Gali,Chandigarh Accident Report 2021,"Near 2278 Pakki Colony Main Gali, Chandigarh, India",,,PENDING_NOT_GEOCODED
+148,2021,66,SECTOR-36,2021-04-04,Sector 43/52 D/Road Secrtor 52 Side CHANDIGARH,Chandigarh Accident Report 2021,"Sector 43/52 D/Road Secrtor 52 Side CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+149,2021,75,SECTOR-36,2021-04-20,Sector 35/43 Dividing road Near South end Chowk,Chandigarh Accident Report 2021,"Sector 35/43 Dividing road Near South end Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+150,2021,87,SECTOR-36,2021-05-12,34/35 Light Point,Chandigarh Accident Report 2021,"34/35 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+152,2021,140,SECTOR-36,2021-08-09,Sector 35/36 Small Chowk,Chandigarh Accident Report 2021,"Sector 35/36 Small Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+153,2021,146,SECTOR-36,2021-08-12,sector 36/37/41/42 Chowk,Chandigarh Accident Report 2021,"sector 36/37/41/42 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+160,2021,208,SECTOR-36,2021-10-30,Market Near Govt School,Chandigarh Accident Report 2021,"Market Near Govt School, Chandigarh, India",,,PENDING_NOT_GEOCODED
+161,2021,224,SECTOR-36,2021-12-01,Slip Road Near Nursery Sector 53,Chandigarh Accident Report 2021,"Slip Road Near Nursery Sector 53, Chandigarh, India",,,PENDING_NOT_GEOCODED
+162,2021,225,SECTOR-36,2021-12-01,Sector 36/37 Light Point,Chandigarh Accident Report 2021,"Sector 36/37 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+163,2021,232,SECTOR-36,2021-12-08,52/53 Dividing Roadnear,Chandigarh Accident Report 2021,"52/53 Dividing Roadnear, Chandigarh, India",,,PENDING_NOT_GEOCODED
+164,2021,240,SECTOR-36,2021-12-15,in front of ISBT Sector 43 43/52 Dividing Road CHANDIGARH,Chandigarh Accident Report 2021,"in front of ISBT Sector 43 43/52 Dividing Road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+166,2021,13,SECTOR-39,2021-01-15,near PNB Bank,Chandigarh Accident Report 2021,"near PNB Bank, Chandigarh, India",,,PENDING_NOT_GEOCODED
+167,2021,16,SECTOR-39,2021-01-19,Residential road CHANDIGARH,Chandigarh Accident Report 2021,"Residential road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+168,2021,34,SECTOR-39,2021-01-31,water works gate sec 39 West,Chandigarh Accident Report 2021,"water works gate sec 39 West, Chandigarh, India",,,PENDING_NOT_GEOCODED
+169,2021,37,SECTOR-39,2021-02-02,37/38 Dividing Road,Chandigarh Accident Report 2021,"37/38 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+170,2021,39,SECTOR-39,2021-02-03,"37,38,40,41 Chowk",Chandigarh Accident Report 2021,"37,38,40,41 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+171,2021,65,SECTOR-39,2021-03-08,Near Light Point Sector 39/40,Chandigarh Accident Report 2021,"Near Light Point Sector 39/40, Chandigarh, India",,,PENDING_NOT_GEOCODED
+174,2021,95,SECTOR-39,2021-04-05,Chowk Sector 55/56/39/40,Chandigarh Accident Report 2021,"Chowk Sector 55/56/39/40, Chandigarh, India",,,PENDING_NOT_GEOCODED
+175,2021,103,SECTOR-39,2021-04-23,Near Citco Petrol Pump sec 38w,Chandigarh Accident Report 2021,"Near Citco Petrol Pump sec 38w, Chandigarh, India",,,PENDING_NOT_GEOCODED
+176,2021,155,SECTOR-39,2021-06-17,Dividing Road Sec 55/40,Chandigarh Accident Report 2021,"Dividing Road Sec 55/40, Chandigarh, India",,,PENDING_NOT_GEOCODED
+177,2021,168,SECTOR-39,2021-06-27,sec 39/40 L/Point CHANDIGARH,Chandigarh Accident Report 2021,"sec 39/40 L/Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+179,2021,208,SECTOR-39,2021-08-13,sector 40/41 L/point,Chandigarh Accident Report 2021,"sector 40/41 L/point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+180,2021,243,SECTOR-39,2021-09-20,sec 25/38 L/point CHANDIGARH,Chandigarh Accident Report 2021,"sec 25/38 L/point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+183,2021,298,SECTOR-39,2021-12-03,Mini Market CHANDIGARH,Chandigarh Accident Report 2021,"Mini Market CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+184,2021,300,SECTOR-39,2021-12-04,Ambadkar Bhawan,Chandigarh Accident Report 2021,"Ambadkar Bhawan, Chandigarh, India",,,PENDING_NOT_GEOCODED
+186,2021,12,SARANGPUR,2021-02-05,Toga Barrier Light Point Dhanas,Chandigarh Accident Report 2021,"Toga Barrier Light Point Dhanas, Chandigarh, India",,,PENDING_NOT_GEOCODED
+187,2021,27,SARANGPUR,2021-03-14,Fish Market Dhanas,Chandigarh Accident Report 2021,"Fish Market Dhanas, Chandigarh, India",,,PENDING_NOT_GEOCODED
+188,2021,7,MAULI,2021-01-16,NEAR INDIAN OIL PETROL PUMP CHANDIGARH,Chandigarh Accident Report 2021,"NEAR INDIAN OIL PETROL PUMP CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+189,2021,49,MAULI,2021-05-07,OUTSIDE H NO 20 VILL RAIPUR KHURD CHANDIGARH,Chandigarh Accident Report 2021,"OUTSIDE H NO 20 VILL RAIPUR KHURD CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+190,2021,63,MAULI,2021-05-31,Slip Road Near Zirakpur Barrie Village Raipur Khurd,Chandigarh Accident Report 2021,"Slip Road Near Zirakpur Barrie Village Raipur Khurd, Chandigarh, India",,,PENDING_NOT_GEOCODED
+192,2021,16,I T PARK,2021-02-21,Near Shastri Nagar Light Point,Chandigarh Accident Report 2021,"Near Shastri Nagar Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+194,2021,70,I T PARK,2021-09-16,Near Dog Hostel Shastri nagar,Chandigarh Accident Report 2021,"Near Dog Hostel Shastri nagar, Chandigarh, India",,,PENDING_NOT_GEOCODED
+195,2021,77,I T PARK,2021-10-15,Railway L/Point Shastri Nagar Mani Majra CHANDIGARH,Chandigarh Accident Report 2021,"Railway L/Point Shastri Nagar Mani Majra CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+197,2021,14,MALOYA,2021-02-06,near Bus stop Maloya,Chandigarh Accident Report 2021,"near Bus stop Maloya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+199,2021,70,MALOYA,2021-06-03,Small Chowk Near Karan Taxi Stand CHANDIGARH,Chandigarh Accident Report 2021,"Small Chowk Near Karan Taxi Stand CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+200,2021,126,MALOYA,2021-09-20,Dumping Ground Daddu Majra,Chandigarh Accident Report 2021,"Dumping Ground Daddu Majra, Chandigarh, India",,,PENDING_NOT_GEOCODED
+201,2021,166,MALOYA,2021-12-08,Gas Agency Near Radha Swami Satsang Bhawan CHANDIGARH,Chandigarh Accident Report 2021,"Gas Agency Near Radha Swami Satsang Bhawan CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+202,2021,5,SECTOR 49,2021-01-28,Sector 44/45/50/51 Light Point,Chandigarh Accident Report 2021,"Sector 44/45/50/51 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+203,2021,8,SECTOR 49,2021-02-20,"Light Point Sec-44/45,50/51",Chandigarh Accident Report 2021,"Light Point Sec-44/45,50/51, Chandigarh, India",,,PENDING_NOT_GEOCODED
+204,2021,20,SECTOR 49,2021-04-07,Sector 47/48 Dividing road,Chandigarh Accident Report 2021,"Sector 47/48 Dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+205,2021,46,SECTOR 49,2021-06-21,near Small Chowk,Chandigarh Accident Report 2021,"near Small Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+206,2021,48,SECTOR 49,2021-06-24,near Govt School Sector-50,Chandigarh Accident Report 2021,"near Govt School Sector-50, Chandigarh, India",,,PENDING_NOT_GEOCODED
+207,2021,57,SECTOR 49,2021-07-24,"46/47,48/49 Light Point",Chandigarh Accident Report 2021,"46/47,48/49 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+208,2021,68,SECTOR 49,2021-08-26,Dividing Road Sector-50/63,Chandigarh Accident Report 2021,"Dividing Road Sector-50/63, Chandigarh, India",,,PENDING_NOT_GEOCODED
+209,2021,109,SECTOR 49,2021-12-31,Light Point Sec-44/45 Light near Gaushala CHANDIGARH,Chandigarh Accident Report 2021,"Light Point Sec-44/45 Light near Gaushala CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+1,2022,14,CENTRAL SECTOR 17,2022-01-23,Cricket Stadium Chowk Sec-17,Chandigarh Accident Report 2022,"Cricket Stadium Chowk Sec-17, Chandigarh, India",,,PENDING_NOT_GEOCODED
+3,2022,48,CENTRAL SECTOR 17,2022-03-04,ISBT Chowk CHANDIGARH,Chandigarh Accident Report 2022,"ISBT Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+4,2022,58,CENTRAL SECTOR 17,2022-03-12,"Near SD mandir Sec-23,C",Chandigarh Accident Report 2022,"Near SD mandir Sec-23,C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+5,2022,82,CENTRAL SECTOR 17,2022-04-30,Back Side Hotel Sunbeam Sector 22 B CHANDIGARH,Chandigarh Accident Report 2022,"Back Side Hotel Sunbeam Sector 22 B CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+6,2022,90,CENTRAL SECTOR 17,2022-05-15,ISBT Road Near Shivalik Hotel Turan CHANDIGARH,Chandigarh Accident Report 2022,"ISBT Road Near Shivalik Hotel Turan CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+7,2022,95,CENTRAL SECTOR 17,2022-05-26,Sector 17 18 light point,Chandigarh Accident Report 2022,"Sector 17 18 light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+8,2022,118,CENTRAL SECTOR 17,2022-07-18,Near Matka Chowk Side of Sector-17 CHANDIGARH,Chandigarh Accident Report 2022,"Near Matka Chowk Side of Sector-17 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+9,2022,120,CENTRAL SECTOR 17,2022-07-24,near HNo 3347 CHANDIGARH,Chandigarh Accident Report 2022,"near HNo 3347 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+10,2022,141,CENTRAL SECTOR 17,2022-08-21,"Infront of Counter No-13 ISBT, Sector-17 CHANDIGARH",Chandigarh Accident Report 2022,"Infront of Counter No-13 ISBT, Sector-17 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+11,2022,142,CENTRAL SECTOR 17,2022-08-22,Near Rattan Motors Sector-23,Chandigarh Accident Report 2022,"Near Rattan Motors Sector-23, Chandigarh, India",,,PENDING_NOT_GEOCODED
+13,2022,176,CENTRAL SECTOR 17,2022-12-04,Near H No-3052 Sector-22D,Chandigarh Accident Report 2022,"Near H No-3052 Sector-22D, Chandigarh, India",,,PENDING_NOT_GEOCODED
+14,2022,177,CENTRAL SECTOR 17,2022-12-08,17/18 Dividing Road,Chandigarh Accident Report 2022,"17/18 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+15,2022,3,EAST SECTOR 26,2022-01-07,SGGS LIGH POINT 7/26,Chandigarh Accident Report 2022,"SGGS LIGH POINT 7/26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+16,2022,7,EAST SECTOR 26,2022-01-14,Near Govt School Sec 07 C,Chandigarh Accident Report 2022,"Near Govt School Sec 07 C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+17,2022,18,EAST SECTOR 26,2022-02-03,In between Khalsa L/Point to 07/26 L/Point CHANDIGARH,Chandigarh Accident Report 2022,"In between Khalsa L/Point to 07/26 L/Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+18,2022,27,EAST SECTOR 26,2022-02-17,INFRONT OF SCO NO 6 SK MOTOR SECTOR 28 C,Chandigarh Accident Report 2022,"INFRONT OF SCO NO 6 SK MOTOR SECTOR 28 C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+19,2022,49,EAST SECTOR 26,2022-04-10,Bridge Between Railway L/Point,Chandigarh Accident Report 2022,"Bridge Between Railway L/Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+20,2022,51,EAST SECTOR 26,2022-04-13,LIGHT POINT NEAR SGGS COLLAGE SECTOR 26,Chandigarh Accident Report 2022,"LIGHT POINT NEAR SGGS COLLAGE SECTOR 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+21,2022,55,EAST SECTOR 26,2022-04-15,KHALSA LIGHT POINT,Chandigarh Accident Report 2022,"KHALSA LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+22,2022,68,EAST SECTOR 26,2022-05-27,GRAIN MARKET CHOWK,Chandigarh Accident Report 2022,"GRAIN MARKET CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+23,2022,69,EAST SECTOR 26,2022-05-31,Near Gate No 01,Chandigarh Accident Report 2022,"Near Gate No 01, Chandigarh, India",,,PENDING_NOT_GEOCODED
+24,2022,71,EAST SECTOR 26,2022-06-02,Kumar Mega Mall,Chandigarh Accident Report 2022,"Kumar Mega Mall, Chandigarh, India",,,PENDING_NOT_GEOCODED
+25,2022,72,EAST SECTOR 26,2022-06-15,GRAIN MARKET CHOWK,Chandigarh Accident Report 2022,"GRAIN MARKET CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+26,2022,74,EAST SECTOR 26,2022-06-18,OUT SIDE BOOTH NO 21 OLD MARKET SECTOR 07 C,Chandigarh Accident Report 2022,"OUT SIDE BOOTH NO 21 OLD MARKET SECTOR 07 C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+27,2022,89,EAST SECTOR 26,2022-07-12,NEAR TRANSPORT LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2022,"NEAR TRANSPORT LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+28,2022,121,EAST SECTOR 26,2022-09-13,Sector 26/28 Dividing Road,Chandigarh Accident Report 2022,"Sector 26/28 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+29,2022,122,EAST SECTOR 26,2022-09-15,NEAR MAIN GATE POLITECNIC COLLAGE SECTOR 26 CHANDIGARH,Chandigarh Accident Report 2022,"NEAR MAIN GATE POLITECNIC COLLAGE SECTOR 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+30,2022,123,EAST SECTOR 26,2022-09-16,NEAR 7/26 LIGHT POINT,Chandigarh Accident Report 2022,"NEAR 7/26 LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+31,2022,125,EAST SECTOR 26,2022-09-21,NEAR BARSATI DHABA TURN POLICE LINE SECTOR 26,Chandigarh Accident Report 2022,"NEAR BARSATI DHABA TURN POLICE LINE SECTOR 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+32,2022,131,EAST SECTOR 26,2022-10-06,Sector 27/30 Dividing Raod,Chandigarh Accident Report 2022,"Sector 27/30 Dividing Raod, Chandigarh, India",,,PENDING_NOT_GEOCODED
+33,2022,134,EAST SECTOR 26,2022-10-17,27/28 Light Point,Chandigarh Accident Report 2022,"27/28 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+34,2022,144,EAST SECTOR 26,2022-11-12,PLOT NO 6 MADHYA MARG NEAR TPT LIGHT POINT SEC 26 CHANDIGARH,Chandigarh Accident Report 2022,"PLOT NO 6 MADHYA MARG NEAR TPT LIGHT POINT SEC 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+35,2022,151,EAST SECTOR 26,2022-11-24,Between Railway Light Point and Transport Light Point,Chandigarh Accident Report 2022,"Between Railway Light Point and Transport Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+36,2022,160,EAST SECTOR 26,2022-12-07,Sector 27/28 Light Point,Chandigarh Accident Report 2022,"Sector 27/28 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+37,2022,24,PS INDUSTRIAL AREA,2022-01-30,Near Poltry farm turn,Chandigarh Accident Report 2022,"Near Poltry farm turn, Chandigarh, India",,,PENDING_NOT_GEOCODED
+38,2022,31,PS INDUSTRIAL AREA,2022-02-10,Near Sai Baba Temple T- point Sector 29 CHANDIGARH,Chandigarh Accident Report 2022,"Near Sai Baba Temple T- point Sector 29 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+40,2022,39,PS INDUSTRIAL AREA,2022-02-19,Centra Mall Ligh Point,Chandigarh Accident Report 2022,"Centra Mall Ligh Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+42,2022,55,PS INDUSTRIAL AREA,2022-03-19,Near Colony NO 4 L/Point,Chandigarh Accident Report 2022,"Near Colony NO 4 L/Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+43,2022,61,PS INDUSTRIAL AREA,2022-04-04,Near City Emporium PH 1 Ind Area CHANDIGARH,Chandigarh Accident Report 2022,"Near City Emporium PH 1 Ind Area CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+44,2022,64,PS INDUSTRIAL AREA,2022-04-11,In front of Baba Balak Nath Mandir Sector 29 CHANDIGARH,Chandigarh Accident Report 2022,"In front of Baba Balak Nath Mandir Sector 29 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+45,2022,69,PS INDUSTRIAL AREA,2022-04-17,Slip Road Near Poltry Farm Chowk Phase 1 CHANDIGARH,Chandigarh Accident Report 2022,"Slip Road Near Poltry Farm Chowk Phase 1 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+46,2022,86,PS INDUSTRIAL AREA,2022-05-14,Near Sai Baba Mandir Sector 29,Chandigarh Accident Report 2022,"Near Sai Baba Mandir Sector 29, Chandigarh, India",,,PENDING_NOT_GEOCODED
+47,2022,95,PS INDUSTRIAL AREA,2022-06-04,Near Burada Ground Village Dariya CHANDIGARH,Chandigarh Accident Report 2022,"Near Burada Ground Village Dariya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+48,2022,97,PS INDUSTRIAL AREA,2022-06-08,Near OCF turn to elante mall Ph 1 Ind area CHANDIGARH,Chandigarh Accident Report 2022,"Near OCF turn to elante mall Ph 1 Ind area CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+49,2022,100,PS INDUSTRIAL AREA,2022-06-12,INFRONT OF VTC YARD VILLAGE DARIYA,Chandigarh Accident Report 2022,"INFRONT OF VTC YARD VILLAGE DARIYA, Chandigarh, India",,,PENDING_NOT_GEOCODED
+50,2022,105,PS INDUSTRIAL AREA,2022-06-21,Truck parking Enterance Near Colony No-4 Light Point,Chandigarh Accident Report 2022,"Truck parking Enterance Near Colony No-4 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+51,2022,110,PS INDUSTRIAL AREA,2022-06-27,"Near Railway Light Point Ind Area Phase-1, CHANDIGARH",Chandigarh Accident Report 2022,"Near Railway Light Point Ind Area Phase-1, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+52,2022,125,PS INDUSTRIAL AREA,2022-07-18,Front of Tata Steel Yard Dariya,Chandigarh Accident Report 2022,"Front of Tata Steel Yard Dariya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+53,2022,135,PS INDUSTRIAL AREA,2022-08-02,Near Plot No 36 MW Market Phase 1 Ind Area,Chandigarh Accident Report 2022,"Near Plot No 36 MW Market Phase 1 Ind Area, Chandigarh, India",,,PENDING_NOT_GEOCODED
+54,2022,140,PS INDUSTRIAL AREA,2022-08-06,VTC Yard Village Dariya,Chandigarh Accident Report 2022,"VTC Yard Village Dariya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+55,2022,144,PS INDUSTRIAL AREA,2022-08-11,Near Sewa Bharti Sector 29,Chandigarh Accident Report 2022,"Near Sewa Bharti Sector 29, Chandigarh, India",,,PENDING_NOT_GEOCODED
+56,2022,147,PS INDUSTRIAL AREA,2022-08-14,Centra mall light point,Chandigarh Accident Report 2022,"Centra mall light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+57,2022,148,PS INDUSTRIAL AREA,2022-08-17,"Near Sukhna Light Point Phase-1, Ind Area",Chandigarh Accident Report 2022,"Near Sukhna Light Point Phase-1, Ind Area, Chandigarh, India",,,PENDING_NOT_GEOCODED
+58,2022,166,PS INDUSTRIAL AREA,2022-09-12,Gali No 01 CHANDIGARH,Chandigarh Accident Report 2022,"Gali No 01 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+59,2022,167,PS INDUSTRIAL AREA,2022-09-13,Near Slip Road Near Poultry farm Chowk I CHANDIGARH,Chandigarh Accident Report 2022,"Near Slip Road Near Poultry farm Chowk I CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+60,2022,183,PS INDUSTRIAL AREA,2022-10-31,Near HNo-1052 Sector-29 B,Chandigarh Accident Report 2022,"Near HNo-1052 Sector-29 B, Chandigarh, India",,,PENDING_NOT_GEOCODED
+61,2022,194,PS INDUSTRIAL AREA,2022-11-20,Near ITI Light Point Phase 1 Ind Area CHANDIGARH,Chandigarh Accident Report 2022,"Near ITI Light Point Phase 1 Ind Area CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+62,2022,15,MANI MAJRA,2022-02-07,KALAGRAM LIGHT POINT,Chandigarh Accident Report 2022,"KALAGRAM LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+63,2022,16,MANI MAJRA,2022-02-07,Near Kalagram Light Point Bus Stand CHANDIGARH,Chandigarh Accident Report 2022,"Near Kalagram Light Point Bus Stand CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+64,2022,18,MANI MAJRA,2022-02-08,UNDER BRIDGE MHC,Chandigarh Accident Report 2022,"UNDER BRIDGE MHC, Chandigarh, India",,,PENDING_NOT_GEOCODED
+65,2022,21,MANI MAJRA,2022-02-11,BETWEEN HOUSING BOARD LIGHT POINT AND KALAGRAM,Chandigarh Accident Report 2022,"BETWEEN HOUSING BOARD LIGHT POINT AND KALAGRAM, Chandigarh, India",,,PENDING_NOT_GEOCODED
+66,2022,22,MANI MAJRA,2022-02-12,NEAR KALAGRAM LGITH POINT CHANDIGARH,Chandigarh Accident Report 2022,"NEAR KALAGRAM LGITH POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+67,2022,30,MANI MAJRA,2022-02-22,NEAR MANAV DAIRY SAMADHI GATE,Chandigarh Accident Report 2022,"NEAR MANAV DAIRY SAMADHI GATE, Chandigarh, India",,,PENDING_NOT_GEOCODED
+68,2022,33,MANI MAJRA,2022-02-22,SMALL CHOWK NEAR UNDER BRIDGE,Chandigarh Accident Report 2022,"SMALL CHOWK NEAR UNDER BRIDGE, Chandigarh, India",,,PENDING_NOT_GEOCODED
+69,2022,35,MANI MAJRA,2022-02-28,NEAR VAISHNO DHABA,Chandigarh Accident Report 2022,"NEAR VAISHNO DHABA, Chandigarh, India",,,PENDING_NOT_GEOCODED
+70,2022,41,MANI MAJRA,2022-03-15,BUS STAND CHANDIGARH,Chandigarh Accident Report 2022,"BUS STAND CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+71,2022,51,MANI MAJRA,2022-03-27,HOUSING BOARD LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2022,"HOUSING BOARD LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+72,2022,61,MANI MAJRA,2022-04-22,KALAGRAM LIGHT POINT,Chandigarh Accident Report 2022,"KALAGRAM LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+73,2022,62,MANI MAJRA,2022-04-24,"NEAR RAILWAY BRIDGE NEAR RAILWAY LIGHT POINT,",Chandigarh Accident Report 2022,"NEAR RAILWAY BRIDGE NEAR RAILWAY LIGHT POINT,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+74,2022,72,MANI MAJRA,2022-05-08,Near Wine Shop L/point Mansa Devi Road Motor Mkt,Chandigarh Accident Report 2022,"Near Wine Shop L/point Mansa Devi Road Motor Mkt, Chandigarh, India",,,PENDING_NOT_GEOCODED
+75,2022,75,MANI MAJRA,2022-05-15,NEAR POLE NO 13 MAIN RAOD CHANDIGARH,Chandigarh Accident Report 2022,"NEAR POLE NO 13 MAIN RAOD CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+76,2022,83,MANI MAJRA,2022-06-11,in front of RIMIT School,Chandigarh Accident Report 2022,"in front of RIMIT School, Chandigarh, India",,,PENDING_NOT_GEOCODED
+77,2022,86,MANI MAJRA,2022-06-21,Kalagaram Light Point,Chandigarh Accident Report 2022,"Kalagaram Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+78,2022,90,MANI MAJRA,2022-06-25,Near Railways Bridge,Chandigarh Accident Report 2022,"Near Railways Bridge, Chandigarh, India",,,PENDING_NOT_GEOCODED
+79,2022,98,MANI MAJRA,2022-07-19,NEAR SPORT COMPLEX MOTOR MARKET,Chandigarh Accident Report 2022,"NEAR SPORT COMPLEX MOTOR MARKET, Chandigarh, India",,,PENDING_NOT_GEOCODED
+80,2022,106,MANI MAJRA,2022-08-24,NEAR SCO NO 123 NEAR BUS STAND CHANDIGARH,Chandigarh Accident Report 2022,"NEAR SCO NO 123 NEAR BUS STAND CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+81,2022,114,MANI MAJRA,2022-09-07,Near Govt School Old Ropar Raod CHANDIGARH,Chandigarh Accident Report 2022,"Near Govt School Old Ropar Raod CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+82,2022,129,MANI MAJRA,2022-11-22,NEAR GANDA NALA HOUSING BOARD,Chandigarh Accident Report 2022,"NEAR GANDA NALA HOUSING BOARD, Chandigarh, India",,,PENDING_NOT_GEOCODED
+83,2022,133,MANI MAJRA,2022-12-02,NEAR MASJID MANSA DEVI ROAD CHANDIGARH,Chandigarh Accident Report 2022,"NEAR MASJID MANSA DEVI ROAD CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+87,2022,32,P.S.NORTH,2022-03-15,NEAR CITCO PETROL PUMP MADHYA MARG SECTOR 9,Chandigarh Accident Report 2022,"NEAR CITCO PETROL PUMP MADHYA MARG SECTOR 9, Chandigarh, India",,,PENDING_NOT_GEOCODED
+88,2022,38,P.S.NORTH,2022-03-24,Petrol Pump Sec-4,Chandigarh Accident Report 2022,"Petrol Pump Sec-4, Chandigarh, India",,,PENDING_NOT_GEOCODED
+89,2022,43,P.S.NORTH,2022-03-31,In Front of House No 661 Sector 8B CHANDIGARH,Chandigarh Accident Report 2022,"In Front of House No 661 Sector 8B CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+90,2022,53,P.S.NORTH,2022-04-28,General Hospital Sector-16,Chandigarh Accident Report 2022,"General Hospital Sector-16, Chandigarh, India",,,PENDING_NOT_GEOCODED
+91,2022,54,P.S.NORTH,2022-05-08,Sector 10/3 Dividing Road,Chandigarh Accident Report 2022,"Sector 10/3 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+93,2022,88,P.S.NORTH,2022-09-05,Sec 4/5/8/9 Chowk,Chandigarh Accident Report 2022,"Sec 4/5/8/9 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+95,2022,100,P.S.NORTH,2022-09-22,Near Bird Park Turn,Chandigarh Accident Report 2022,"Near Bird Park Turn, Chandigarh, India",,,PENDING_NOT_GEOCODED
+101,2022,8,PS,2022-01-23,in front of H NO 1200 Sector 18/C,Chandigarh Accident Report 2022,"in front of H NO 1200 Sector 18/C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+102,2022,29,PS,2022-03-23,Sector 18/19 Light point,Chandigarh Accident Report 2022,"Sector 18/19 Light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+103,2022,31,PS,2022-03-28,Near Verka booth Sector 21/D,Chandigarh Accident Report 2022,"Near Verka booth Sector 21/D, Chandigarh, India",,,PENDING_NOT_GEOCODED
+104,2022,32,PS,2022-04-02,20/30 Light point,Chandigarh Accident Report 2022,"20/30 Light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+106,2022,53,PS,2022-07-16,Sector 18/19 Light point,Chandigarh Accident Report 2022,"Sector 18/19 Light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+107,2022,63,PS,2022-10-12,NEAR SECTOR-20/30 L/POINT,Chandigarh Accident Report 2022,"NEAR SECTOR-20/30 L/POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+108,2022,66,PS,2022-11-02,SECTOR-20/21 LIGHT POINT,Chandigarh Accident Report 2022,"SECTOR-20/21 LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+109,2022,80,PS,2022-12-23,SECTOR-20/30 L/POINT,Chandigarh Accident Report 2022,"SECTOR-20/30 L/POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+110,2022,4,SOUTH SECTOR 34,2022-01-06,B AND 34 C DIVIDING ROAD NEAR WINE SHOP,Chandigarh Accident Report 2022,"B AND 34 C DIVIDING ROAD NEAR WINE SHOP, Chandigarh, India",,,PENDING_NOT_GEOCODED
+111,2022,24,SOUTH SECTOR 34,2022-02-04,IN FRONT OF POLICE STATION SECTOR 34 CHANDIGARH,Chandigarh Accident Report 2022,"IN FRONT OF POLICE STATION SECTOR 34 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+112,2022,29,SOUTH SECTOR 34,2022-02-12,32/33-45/46 CHANDIGARH,Chandigarh Accident Report 2022,"32/33-45/46 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+113,2022,43,SOUTH SECTOR 34,2022-03-12,sector 20 30 32 33 chowk Gurudwara Chowk,Chandigarh Accident Report 2022,"sector 20 30 32 33 chowk Gurudwara Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+114,2022,45,SOUTH SECTOR 34,2022-03-18,NEAR BRAHMA KUMARI BHAWAN TURN,Chandigarh Accident Report 2022,"NEAR BRAHMA KUMARI BHAWAN TURN, Chandigarh, India",,,PENDING_NOT_GEOCODED
+117,2022,109,SOUTH SECTOR 34,2022-07-10,IN FRONT OF H NO 3284 SECTOR 46 C CHANDIGARH,Chandigarh Accident Report 2022,"IN FRONT OF H NO 3284 SECTOR 46 C CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+118,2022,110,SOUTH SECTOR 34,2022-07-11,NEAR GMCH 32,Chandigarh Accident Report 2022,"NEAR GMCH 32, Chandigarh, India",,,PENDING_NOT_GEOCODED
+119,2022,131,SOUTH SECTOR 34,2022-08-10,NEAR CD TURN SEC 46,Chandigarh Accident Report 2022,"NEAR CD TURN SEC 46, Chandigarh, India",,,PENDING_NOT_GEOCODED
+120,2022,135,SOUTH SECTOR 34,2022-08-30,NEAR SEC 44/45 LIGHT POINT,Chandigarh Accident Report 2022,"NEAR SEC 44/45 LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+121,2022,137,SOUTH SECTOR 34,2022-09-03,Sec 33/45 dividing road Near Masjid Sec 45 Burail,Chandigarh Accident Report 2022,"Sec 33/45 dividing road Near Masjid Sec 45 Burail, Chandigarh, India",,,PENDING_NOT_GEOCODED
+122,2022,142,SOUTH SECTOR 34,2022-09-14,NEAR INDIAN OIL PETROL PUMP SECTOR 33,Chandigarh Accident Report 2022,"NEAR INDIAN OIL PETROL PUMP SECTOR 33, Chandigarh, India",,,PENDING_NOT_GEOCODED
+123,2022,143,SOUTH SECTOR 34,2022-09-14,near 30/32 D/road Sec 30 SIDE NEAR CSIO MAIN GATE,Chandigarh Accident Report 2022,"near 30/32 D/road Sec 30 SIDE NEAR CSIO MAIN GATE, Chandigarh, India",,,PENDING_NOT_GEOCODED
+124,2022,147,SOUTH SECTOR 34,2022-10-02,infront of Mela Ground Sector 34 CHANDIGARH,Chandigarh Accident Report 2022,"infront of Mela Ground Sector 34 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+125,2022,21,SECTOR-31,2022-02-20,Near Tribune Chowk,Chandigarh Accident Report 2022,"Near Tribune Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+127,2022,27,SECTOR-31,2022-03-11,"Near Petrol Pump, Sector 31,",Chandigarh Accident Report 2022,"Near Petrol Pump, Sector 31,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+130,2022,43,SECTOR-31,2022-04-05,Sec 31/Industrial Area Light Point,Chandigarh Accident Report 2022,"Sec 31/Industrial Area Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+131,2022,50,SECTOR-31,2022-04-16,N AREA GATE BEHALANA,Chandigarh Accident Report 2022,"N AREA GATE BEHALANA, Chandigarh, India",,,PENDING_NOT_GEOCODED
+132,2022,84,SECTOR-31,2022-05-30,NEAR SHIV MANDIR HALLOMAJRA LIGHT POINT,Chandigarh Accident Report 2022,"NEAR SHIV MANDIR HALLOMAJRA LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+133,2022,85,SECTOR-31,2022-06-01,NEAR SEC 47 LIGHT POINT SECTOR 47 CHANDIGARH,Chandigarh Accident Report 2022,"NEAR SEC 47 LIGHT POINT SECTOR 47 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+134,2022,86,SECTOR-31,2022-06-05,NEAR TRIBUNE CHOWK SECTOR 31 SIDE,Chandigarh Accident Report 2022,"NEAR TRIBUNE CHOWK SECTOR 31 SIDE, Chandigarh, India",,,PENDING_NOT_GEOCODED
+135,2022,88,SECTOR-31,2022-06-06,"Near Rehri Market, Ramdarbar,",Chandigarh Accident Report 2022,"Near Rehri Market, Ramdarbar,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+136,2022,95,SECTOR-31,2022-06-21,HALLO MAJRA TO,Chandigarh Accident Report 2022,"HALLO MAJRA TO, Chandigarh, India",,,PENDING_NOT_GEOCODED
+138,2022,107,SECTOR-31,2022-07-16,"Airport Light Point,",Chandigarh Accident Report 2022,"Airport Light Point,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+139,2022,111,SECTOR-31,2022-07-21,"Near Tribune Chowk, Zirakpur TO Chandigarh Road,",Chandigarh Accident Report 2022,"Near Tribune Chowk, Zirakpur TO Chandigarh Road,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+140,2022,119,SECTOR-31,2022-07-31,"Sector 31/32 Dividing Road, Near Jagan Nath Mandir,",Chandigarh Accident Report 2022,"Sector 31/32 Dividing Road, Near Jagan Nath Mandir,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+141,2022,131,SECTOR-31,2022-08-19,Airport light pioint,Chandigarh Accident Report 2022,"Airport light pioint, Chandigarh, India",,,PENDING_NOT_GEOCODED
+142,2022,134,SECTOR-31,2022-08-25,Kali Bari Light Point CHANDIGARH,Chandigarh Accident Report 2022,"Kali Bari Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+144,2022,162,SECTOR-31,2022-10-10,Airport Light Point,Chandigarh Accident Report 2022,"Airport Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+145,2022,164,SECTOR-31,2022-10-13,NEAR COMMUNITY CENTRE PHASE 2 RAMDARBAR,Chandigarh Accident Report 2022,"NEAR COMMUNITY CENTRE PHASE 2 RAMDARBAR, Chandigarh, India",,,PENDING_NOT_GEOCODED
+146,2022,169,SECTOR-31,2022-10-21,Sector 31/32 light point,Chandigarh Accident Report 2022,"Sector 31/32 light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+147,2022,176,SECTOR-31,2022-10-28,GURUDWARA LIGHT POINT SECTOR 47 CHANDIGARH,Chandigarh Accident Report 2022,"GURUDWARA LIGHT POINT SECTOR 47 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+148,2022,184,SECTOR-31,2022-11-04,PLOT NO 757 INDL AREA PHASE 2 CHD CHANDIGARH,Chandigarh Accident Report 2022,"PLOT NO 757 INDL AREA PHASE 2 CHD CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+149,2022,185,SECTOR-31,2022-11-06,NEAR PLOT NO 119 INDL AREA PHASE 2 CHANDIGARH,Chandigarh Accident Report 2022,"NEAR PLOT NO 119 INDL AREA PHASE 2 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+151,2022,196,SECTOR-31,2022-11-25,Airport light point,Chandigarh Accident Report 2022,"Airport light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+152,2022,203,SECTOR-31,2022-12-08,NEAR BEAT BOX SECTOR 31,Chandigarh Accident Report 2022,"NEAR BEAT BOX SECTOR 31, Chandigarh, India",,,PENDING_NOT_GEOCODED
+153,2022,204,SECTOR-31,2022-12-11,Zirakpur Barrier CHANDIGARH,Chandigarh Accident Report 2022,"Zirakpur Barrier CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+154,2022,13,WEST SECTOR 11,2022-02-08,Sec 14/15 Dividing Road Near International Hostel,Chandigarh Accident Report 2022,"Sec 14/15 Dividing Road Near International Hostel, Chandigarh, India",,,PENDING_NOT_GEOCODED
+155,2022,14,WEST SECTOR 11,2022-02-12,PEC Light Point Sector11/12,Chandigarh Accident Report 2022,"PEC Light Point Sector11/12, Chandigarh, India",,,PENDING_NOT_GEOCODED
+156,2022,24,WEST SECTOR 11,2022-03-04,PEC Light Point Sector 11,Chandigarh Accident Report 2022,"PEC Light Point Sector 11, Chandigarh, India",,,PENDING_NOT_GEOCODED
+157,2022,34,WEST SECTOR 11,2022-04-04,14/15/24/25 Chwok,Chandigarh Accident Report 2022,"14/15/24/25 Chwok, Chandigarh, India",,,PENDING_NOT_GEOCODED
+158,2022,49,WEST SECTOR 11,2022-05-12,Gate No 02 PU CHANDIGARH,Chandigarh Accident Report 2022,"Gate No 02 PU CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+159,2022,61,WEST SECTOR 11,2022-06-16,Shivalik Turn Khuda Ali Sher,Chandigarh Accident Report 2022,"Shivalik Turn Khuda Ali Sher, Chandigarh, India",,,PENDING_NOT_GEOCODED
+160,2022,70,WEST SECTOR 11,2022-06-26,Near PEC Light Point Sector 11,Chandigarh Accident Report 2022,"Near PEC Light Point Sector 11, Chandigarh, India",,,PENDING_NOT_GEOCODED
+162,2022,80,WEST SECTOR 11,2022-07-09,Near Chitkara School Sec 25,Chandigarh Accident Report 2022,"Near Chitkara School Sec 25, Chandigarh, India",,,PENDING_NOT_GEOCODED
+163,2022,82,WEST SECTOR 11,2022-07-13,15/16/23/24 Chowk,Chandigarh Accident Report 2022,"15/16/23/24 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+164,2022,90,WEST SECTOR 11,2022-07-31,Near Chitkara School Road,Chandigarh Accident Report 2022,"Near Chitkara School Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+165,2022,112,WEST SECTOR 11,2022-08-26,In Front of PEC Gate Road Sector 12 CHANDIGARH,Chandigarh Accident Report 2022,"In Front of PEC Gate Road Sector 12 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+166,2022,117,WEST SECTOR 11,2022-09-01,Near Small Chowk Sector 11,Chandigarh Accident Report 2022,"Near Small Chowk Sector 11, Chandigarh, India",,,PENDING_NOT_GEOCODED
+167,2022,119,WEST SECTOR 11,2022-09-06,Near Mahaluxmi Kiryana Store Sector 25 CHANDIGARH,Chandigarh Accident Report 2022,"Near Mahaluxmi Kiryana Store Sector 25 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+168,2022,128,WEST SECTOR 11,2022-09-18,Near Relly Ground,Chandigarh Accident Report 2022,"Near Relly Ground, Chandigarh, India",,,PENDING_NOT_GEOCODED
+169,2022,153,WEST SECTOR 11,2022-11-17,Khudda Lohra to Naya Gaon Raod CHANDIGARH,Chandigarh Accident Report 2022,"Khudda Lohra to Naya Gaon Raod CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+170,2022,154,WEST SECTOR 11,2022-11-17,Near Guru Gobind Singh Bhawan CHANDIGARH,Chandigarh Accident Report 2022,"Near Guru Gobind Singh Bhawan CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+171,2022,168,WEST SECTOR 11,2022-12-03,Near Post Office CHANDIGARH,Chandigarh Accident Report 2022,"Near Post Office CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+172,2022,174,WEST SECTOR 11,2022-12-09,Khuda Lahora Brdige to towards Dhanas road,Chandigarh Accident Report 2022,"Khuda Lahora Brdige to towards Dhanas road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+173,2022,176,WEST SECTOR 11,2022-12-12,11/12 T/Point Near New OPD Gate PGI Sec 11 CHANDIGARH,Chandigarh Accident Report 2022,"11/12 T/Point Near New OPD Gate PGI Sec 11 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+174,2022,16,SECTOR-36,2022-01-19,Near 41/42 small Chowk,Chandigarh Accident Report 2022,"Near 41/42 small Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+177,2022,45,SECTOR-36,2022-03-06,Sector 52/61 Light Point,Chandigarh Accident Report 2022,"Sector 52/61 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+178,2022,49,SECTOR-36,2022-03-10,35/34-43/44 Round About South End Chowk,Chandigarh Accident Report 2022,"35/34-43/44 Round About South End Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+179,2022,66,SECTOR-36,2022-04-07,In front of Water works Dividing road Sector 52/53,Chandigarh Accident Report 2022,"In front of Water works Dividing road Sector 52/53, Chandigarh, India",,,PENDING_NOT_GEOCODED
+180,2022,68,SECTOR-36,2022-04-10,In front of ISBT Sector 43 Dividing Road 43/52 CHANDIGARH,Chandigarh Accident Report 2022,"In front of ISBT Sector 43 Dividing Road 43/52 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+182,2022,100,SECTOR-36,2022-05-16,Road near House No-1849,Chandigarh Accident Report 2022,"Road near House No-1849, Chandigarh, India",,,PENDING_NOT_GEOCODED
+183,2022,116,SECTOR-36,2022-06-05,Light Point Sector 36/37,Chandigarh Accident Report 2022,"Light Point Sector 36/37, Chandigarh, India",,,PENDING_NOT_GEOCODED
+184,2022,119,SECTOR-36,2022-06-18,42/43 Dividing Road,Chandigarh Accident Report 2022,"42/43 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+187,2022,174,SECTOR-36,2022-09-06,Sector 34/35 Road,Chandigarh Accident Report 2022,"Sector 34/35 Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+189,2022,260,SECTOR-36,2022-09-29,"Sector 52/53, Dividing road नजदीक कािी कबाडी दुकान",Chandigarh Accident Report 2022,"Sector 52/53, Dividing road नजदीक कािी कबाडी दुकान, Chandigarh, India",,,PENDING_NOT_GEOCODED
+190,2022,282,SECTOR-36,2022-10-06,Near Community center Sec 52/53 Dividing road,Chandigarh Accident Report 2022,"Near Community center Sec 52/53 Dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+191,2022,283,SECTOR-36,2022-10-10,IN FRONT OF INSCOL TEMPLE,Chandigarh Accident Report 2022,"IN FRONT OF INSCOL TEMPLE, Chandigarh, India",,,PENDING_NOT_GEOCODED
+192,2022,288,SECTOR-36,2022-10-17,Sector 23/36 Dividing road Near Iskcon temple Sector 36,Chandigarh Accident Report 2022,"Sector 23/36 Dividing road Near Iskcon temple Sector 36, Chandigarh, India",,,PENDING_NOT_GEOCODED
+194,2022,17,SECTOR-39,2022-02-04,Sector 39/56 dividing road,Chandigarh Accident Report 2022,"Sector 39/56 dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+195,2022,18,SECTOR-39,2022-02-08,Sr Sec School sec 56,Chandigarh Accident Report 2022,"Sr Sec School sec 56, Chandigarh, India",,,PENDING_NOT_GEOCODED
+196,2022,27,SECTOR-39,2022-02-23,Sector 41-54 Dividing Road Infront Petrol Pump,Chandigarh Accident Report 2022,"Sector 41-54 Dividing Road Infront Petrol Pump, Chandigarh, India",,,PENDING_NOT_GEOCODED
+197,2022,39,SECTOR-39,2022-03-14,sec 40/55 Dividing Road,Chandigarh Accident Report 2022,"sec 40/55 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+198,2022,59,SECTOR-39,2022-04-23,near Petrol pump main road,Chandigarh Accident Report 2022,"near Petrol pump main road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+199,2022,77,SECTOR-39,2022-05-22,Palsora Road sec 55,Chandigarh Accident Report 2022,"Palsora Road sec 55, Chandigarh, India",,,PENDING_NOT_GEOCODED
+200,2022,90,SECTOR-39,2022-06-08,Dispensary sec 56,Chandigarh Accident Report 2022,"Dispensary sec 56, Chandigarh, India",,,PENDING_NOT_GEOCODED
+201,2022,138,SECTOR-39,2022-09-05,Near Guga madi Bus Stop,Chandigarh Accident Report 2022,"Near Guga madi Bus Stop, Chandigarh, India",,,PENDING_NOT_GEOCODED
+202,2022,140,SECTOR-39,2022-09-07,Sec 38/40 dividing road,Chandigarh Accident Report 2022,"Sec 38/40 dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+205,2022,27,SARANGPUR,2022-04-14,Near Chowki Wala Peer Ews Colony CHANDIGARH,Chandigarh Accident Report 2022,"Near Chowki Wala Peer Ews Colony CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+206,2022,38,SARANGPUR,2022-06-29,Botanical Garden Gate No 1,Chandigarh Accident Report 2022,"Botanical Garden Gate No 1, Chandigarh, India",,,PENDING_NOT_GEOCODED
+207,2022,45,SARANGPUR,2022-08-06,Near Mullanpur Barrier IRB Complex Trun CHANDIGARH,Chandigarh Accident Report 2022,"Near Mullanpur Barrier IRB Complex Trun CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+208,2022,61,SARANGPUR,2022-09-23,Near Laxmi Marble in front of Petrol Pump CHANDIGARH,Chandigarh Accident Report 2022,"Near Laxmi Marble in front of Petrol Pump CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+209,2022,75,SARANGPUR,2022-11-22,Near Shree Ram Marble Dhanas,Chandigarh Accident Report 2022,"Near Shree Ram Marble Dhanas, Chandigarh, India",,,PENDING_NOT_GEOCODED
+210,2022,2,MAULI,2022-01-07,HALLO MAJRA LIGHT POINT TO CHANDIGARH,Chandigarh Accident Report 2022,"HALLO MAJRA LIGHT POINT TO CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+211,2022,4,MAULI,2022-01-08,Back Side Tribune Colony Mall Godam CHANDIGARH,Chandigarh Accident Report 2022,"Back Side Tribune Colony Mall Godam CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+212,2022,41,MAULI,2022-03-22,near Govt Sr Sec School Raipur Kalan CHANDIGARH,Chandigarh Accident Report 2022,"near Govt Sr Sec School Raipur Kalan CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+214,2022,101,MAULI,2022-08-14,NEAR 2171 MAULI JAGRAN COMPLEX CHANDIGARH,Chandigarh Accident Report 2022,"NEAR 2171 MAULI JAGRAN COMPLEX CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+216,2022,117,MAULI,2022-09-10,NEAR KOYLA DEPOT,Chandigarh Accident Report 2022,"NEAR KOYLA DEPOT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+217,2022,122,MAULI,2022-09-16,RD MOTOR MAIN ROAD,Chandigarh Accident Report 2022,"RD MOTOR MAIN ROAD, Chandigarh, India",,,PENDING_NOT_GEOCODED
+218,2022,123,MAULI,2022-09-17,NEAR HOLY HEART SCHOOL MJ NEAR GURUDWARA VILL MAULI CHANDIGARH,Chandigarh Accident Report 2022,"NEAR HOLY HEART SCHOOL MJ NEAR GURUDWARA VILL MAULI CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+219,2022,147,MAULI,2022-11-25,MAULI COMPLEX,Chandigarh Accident Report 2022,"MAULI COMPLEX, Chandigarh, India",,,PENDING_NOT_GEOCODED
+220,2022,86,I T PARK,2022-12-06,"Near Beat Box, Shastri Nagar Mani Majra CHANDIGARH",Chandigarh Accident Report 2022,"Near Beat Box, Shastri Nagar Mani Majra CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+221,2022,98,I T PARK,2022-12-23,Railway Light Point,Chandigarh Accident Report 2022,"Railway Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+222,2022,10,MALOYA,2022-02-12,Near Jhampur Barrier,Chandigarh Accident Report 2022,"Near Jhampur Barrier, Chandigarh, India",,,PENDING_NOT_GEOCODED
+223,2022,19,MALOYA,2022-02-20,Near Ziri Mandi Maloya Turn Maloya CHANDIGARH,Chandigarh Accident Report 2022,"Near Ziri Mandi Maloya Turn Maloya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+224,2022,29,MALOYA,2022-03-20,Near Dumping Ground,Chandigarh Accident Report 2022,"Near Dumping Ground, Chandigarh, India",,,PENDING_NOT_GEOCODED
+225,2022,33,MALOYA,2022-04-02,NEAR SHANI MANDIR MALOYA CHANDIGARH,Chandigarh Accident Report 2022,"NEAR SHANI MANDIR MALOYA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+227,2022,94,MALOYA,2022-08-02,Near Sec 38/38 W Light Point,Chandigarh Accident Report 2022,"Near Sec 38/38 W Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+228,2022,118,MALOYA,2022-09-08,Sec 39C to Maloya CHANDIGARH,Chandigarh Accident Report 2022,"Sec 39C to Maloya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+229,2022,120,MALOYA,2022-09-10,Near Snehalya Maloya Road,Chandigarh Accident Report 2022,"Near Snehalya Maloya Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+230,2022,130,MALOYA,2022-10-10,Near Gate Dumping Ground Near Dharas Bridge,Chandigarh Accident Report 2022,"Near Gate Dumping Ground Near Dharas Bridge, Chandigarh, India",,,PENDING_NOT_GEOCODED
+231,2022,135,MALOYA,2022-10-27,Near Snehalaya Maloya,Chandigarh Accident Report 2022,"Near Snehalaya Maloya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+232,2022,153,MALOYA,2022-12-15,Near H No 491 Vill Maloya,Chandigarh Accident Report 2022,"Near H No 491 Vill Maloya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+233,2022,154,MALOYA,2022-12-15,Near Govt School EWS Colony Maloya Colony CHANDIGARH,Chandigarh Accident Report 2022,"Near Govt School EWS Colony Maloya Colony CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+234,2022,4,SECTOR 49,2022-01-19,"Sec-45/46,49/50 Light Point",Chandigarh Accident Report 2022,"Sec-45/46,49/50 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+235,2022,7,SECTOR 49,2022-01-26,Sector 44/45/50/51 L/Point,Chandigarh Accident Report 2022,"Sector 44/45/50/51 L/Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+236,2022,15,SECTOR 49,2022-03-03,"Sector 44/45,50/51 Light Point",Chandigarh Accident Report 2022,"Sector 44/45,50/51 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+237,2022,31,SECTOR 49,2022-04-22,Sector-45/50 dividing road,Chandigarh Accident Report 2022,"Sector-45/50 dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+238,2022,41,SECTOR 49,2022-06-06,Faida Barrier CHANDIGARH,Chandigarh Accident Report 2022,"Faida Barrier CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+239,2022,50,SECTOR 49,2022-08-10,45/46/49/50 L/POINT,Chandigarh Accident Report 2022,"45/46/49/50 L/POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+240,2022,71,SECTOR 49,2022-11-26,NEAR BSNL SOCIETY SECTOR 50 CHANDIGARH,Chandigarh Accident Report 2022,"NEAR BSNL SOCIETY SECTOR 50 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+2,2023,14,CENTRAL SECTOR 17,2023-01-28,Press Light Point Sec 18 Side Dividing Road CHANDIGARH,Chandigarh Accident Report 2023,"Press Light Point Sec 18 Side Dividing Road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+3,2023,30,CENTRAL SECTOR 17,2023-03-08,In front of H NO 1480,Chandigarh Accident Report 2023,"In front of H NO 1480, Chandigarh, India",,,PENDING_NOT_GEOCODED
+5,2023,81,CENTRAL SECTOR 17,2023-05-21,17/18 Dividing Road towards Sec 17 CHANDIGARH,Chandigarh Accident Report 2023,"17/18 Dividing Road towards Sec 17 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+6,2023,82,CENTRAL SECTOR 17,2023-05-22,"Near Bal Bhawan Sector 23, Ward 4 CHANDIGARH",Chandigarh Accident Report 2023,"Near Bal Bhawan Sector 23, Ward 4 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+7,2023,127,CENTRAL SECTOR 17,2023-07-22,"ISBT Sec 17 Chowk Junction 27, Sector 17 CHANDIGARH",Chandigarh Accident Report 2023,"ISBT Sec 17 Chowk Junction 27, Sector 17 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+8,2023,129,CENTRAL SECTOR 17,2023-07-26,Lenskart Shop SCO No 39 Sec 22 CHANDIGARH,Chandigarh Accident Report 2023,"Lenskart Shop SCO No 39 Sec 22 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+9,2023,130,CENTRAL SECTOR 17,2023-07-28,"Chandigarh ISBT, Sector 17",Chandigarh Accident Report 2023,"Chandigarh ISBT, Sector 17, Chandigarh, India",,,PENDING_NOT_GEOCODED
+10,2023,135,CENTRAL SECTOR 17,2023-08-02,"Sector 17, Ward 3",Chandigarh Accident Report 2023,"Sector 17, Ward 3, Chandigarh, India",,,PENDING_NOT_GEOCODED
+11,2023,150,CENTRAL SECTOR 17,2023-08-28,Slip Road ISBT Sector-17,Chandigarh Accident Report 2023,"Slip Road ISBT Sector-17, Chandigarh, India",,,PENDING_NOT_GEOCODED
+12,2023,154,CENTRAL SECTOR 17,2023-09-04,Press Light Point Slip Road,Chandigarh Accident Report 2023,"Press Light Point Slip Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+13,2023,156,CENTRAL SECTOR 17,2023-09-11,Sector 16/17 Light Point,Chandigarh Accident Report 2023,"Sector 16/17 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+14,2023,157,CENTRAL SECTOR 17,2023-09-16,H NO 71 Sector 16 A,Chandigarh Accident Report 2023,"H NO 71 Sector 16 A, Chandigarh, India",,,PENDING_NOT_GEOCODED
+15,2023,160,CENTRAL SECTOR 17,2023-09-21,Sector 16 CHANDIGARH,Chandigarh Accident Report 2023,"Sector 16 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+16,2023,28,EAST SECTOR 26,2023-03-06,NEAR DC TURN SECTOR 07/08 DIVIDING ROAD,Chandigarh Accident Report 2023,"NEAR DC TURN SECTOR 07/08 DIVIDING ROAD, Chandigarh, India",,,PENDING_NOT_GEOCODED
+17,2023,51,EAST SECTOR 26,2023-04-27,Sec 27/08 Dividing Road,Chandigarh Accident Report 2023,"Sec 27/08 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+18,2023,59,EAST SECTOR 26,2023-05-16,in front of CCET College,Chandigarh Accident Report 2023,"in front of CCET College, Chandigarh, India",,,PENDING_NOT_GEOCODED
+19,2023,62,EAST SECTOR 26,2023-05-26,"Sukhna Path, Sector 26",Chandigarh Accident Report 2023,"Sukhna Path, Sector 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+20,2023,65,EAST SECTOR 26,2023-05-29,Near Gobind sweets Sector 7,Chandigarh Accident Report 2023,"Near Gobind sweets Sector 7, Chandigarh, India",,,PENDING_NOT_GEOCODED
+21,2023,94,EAST SECTOR 26,2023-07-09,"Sukhna Path, Sector 26",Chandigarh Accident Report 2023,"Sukhna Path, Sector 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+22,2023,95,EAST SECTOR 26,2023-07-11,"Sector 26E, Ward 19",Chandigarh Accident Report 2023,"Sector 26E, Ward 19, Chandigarh, India",,,PENDING_NOT_GEOCODED
+23,2023,100,EAST SECTOR 26,2023-07-24,"Sacred Heart Senior Secondary School, Chandi Path",Chandigarh Accident Report 2023,"Sacred Heart Senior Secondary School, Chandi Path, Chandigarh, India",,,PENDING_NOT_GEOCODED
+24,2023,104,EAST SECTOR 26,2023-08-04,Near Park No 23,Chandigarh Accident Report 2023,"Near Park No 23, Chandigarh, India",,,PENDING_NOT_GEOCODED
+25,2023,107,EAST SECTOR 26,2023-08-11,"28/29 dividing road Udyog Path, Sector 29 CHANDIGARH",Chandigarh Accident Report 2023,"28/29 dividing road Udyog Path, Sector 29 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+26,2023,110,EAST SECTOR 26,2023-08-19,07/26 Light Point CHANDIGARH,Chandigarh Accident Report 2023,"07/26 Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+27,2023,114,EAST SECTOR 26,2023-09-06,Dividing Road 28/27 Sector,Chandigarh Accident Report 2023,"Dividing Road 28/27 Sector, Chandigarh, India",,,PENDING_NOT_GEOCODED
+28,2023,120,EAST SECTOR 26,2023-09-26,"Sector 7, Ward 1 CHANDIGARH",Chandigarh Accident Report 2023,"Sector 7, Ward 1 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+29,2023,134,EAST SECTOR 26,2023-11-17,"near bargain booze choraha ,Sector 26 CHANDIGARH",Chandigarh Accident Report 2023,"near bargain booze choraha ,Sector 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+30,2023,135,EAST SECTOR 26,2023-11-29,"Sector 29, Ward 20",Chandigarh Accident Report 2023,"Sector 29, Ward 20, Chandigarh, India",,,PENDING_NOT_GEOCODED
+31,2023,5,PS INDUSTRIAL AREA,2023-01-17,"Anda Turn, CHANDIGARH",Chandigarh Accident Report 2023,"Anda Turn, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+32,2023,12,PS INDUSTRIAL AREA,2023-02-01,Near Railway Bridge Near Colony No 4 light point,Chandigarh Accident Report 2023,"Near Railway Bridge Near Colony No 4 light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+33,2023,13,PS INDUSTRIAL AREA,2023-02-06,NEAR SAI BABA MANDIR SECTOR 29 CHANDIGARH,Chandigarh Accident Report 2023,"NEAR SAI BABA MANDIR SECTOR 29 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+34,2023,26,PS INDUSTRIAL AREA,2023-03-16,Near Chandigarh Sweets Phase 1 Ind Area CHANDIGARH,Chandigarh Accident Report 2023,"Near Chandigarh Sweets Phase 1 Ind Area CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+35,2023,30,PS INDUSTRIAL AREA,2023-04-03,Near Garcha Light Point Village Dariya CHANDIGARH,Chandigarh Accident Report 2023,"Near Garcha Light Point Village Dariya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+36,2023,43,PS INDUSTRIAL AREA,2023-04-29,"Purv Marg, Ward 20",Chandigarh Accident Report 2023,"Purv Marg, Ward 20, Chandigarh, India",,,PENDING_NOT_GEOCODED
+37,2023,52,PS INDUSTRIAL AREA,2023-05-10,Near TPT light point,Chandigarh Accident Report 2023,"Near TPT light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+38,2023,58,PS INDUSTRIAL AREA,2023-05-20,"Sector 29, Ward 20",Chandigarh Accident Report 2023,"Sector 29, Ward 20, Chandigarh, India",,,PENDING_NOT_GEOCODED
+39,2023,62,PS INDUSTRIAL AREA,2023-05-30,Village Dariya CHANDIGARH,Chandigarh Accident Report 2023,"Village Dariya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+40,2023,75,PS INDUSTRIAL AREA,2023-06-28,Near Plot No 70 Phase I Ind Area CHANDIGARH,Chandigarh Accident Report 2023,"Near Plot No 70 Phase I Ind Area CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+41,2023,94,PS INDUSTRIAL AREA,2023-08-13,TPT light point to Sukhna light point side CHANDIGARH,Chandigarh Accident Report 2023,"TPT light point to Sukhna light point side CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+42,2023,99,PS INDUSTRIAL AREA,2023-08-29,Near Tribune Chowk Ind Area Ph I CHANDIGARH,Chandigarh Accident Report 2023,"Near Tribune Chowk Ind Area Ph I CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+43,2023,117,PS INDUSTRIAL AREA,2023-09-27,NEAR TRIBUNE CHOWK,Chandigarh Accident Report 2023,"NEAR TRIBUNE CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+44,2023,122,PS INDUSTRIAL AREA,2023-10-22,Near ACC Cement Godam Village Dariya CHANDIGARH,Chandigarh Accident Report 2023,"Near ACC Cement Godam Village Dariya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+45,2023,130,PS INDUSTRIAL AREA,2023-11-14,"Near Centra Mall, Purv Marg Ind Area chd CHANDIGARH",Chandigarh Accident Report 2023,"Near Centra Mall, Purv Marg Ind Area chd CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+46,2023,5,MANI MAJRA,2023-02-01,KALAGRAM LIGHT POINT,Chandigarh Accident Report 2023,"KALAGRAM LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+47,2023,10,MANI MAJRA,2023-03-13,MAIN GATE SHIVALIK GARDEN CHANDIGARH,Chandigarh Accident Report 2023,"MAIN GATE SHIVALIK GARDEN CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+48,2023,14,MANI MAJRA,2023-03-30,HOUSING BOARD TO KALGRAM L/P CHANDIGARH,Chandigarh Accident Report 2023,"HOUSING BOARD TO KALGRAM L/P CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+49,2023,15,MANI MAJRA,2023-03-30,HOUSING BOARD LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2023,"HOUSING BOARD LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+50,2023,19,MANI MAJRA,2023-04-16,RMIT SCHOOL CHANDIGARH,Chandigarh Accident Report 2023,"RMIT SCHOOL CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+51,2023,48,MANI MAJRA,2023-06-03,HOUSING BOARD LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2023,"HOUSING BOARD LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+52,2023,51,MANI MAJRA,2023-06-07,"BETWEEN H/B, LIGHT POINT AND FR CINEMA LIGHT POINT",Chandigarh Accident Report 2023,"BETWEEN H/B, LIGHT POINT AND FR CINEMA LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+53,2023,105,MANI MAJRA,2023-09-14,NEAR HP PETROL PUMP,Chandigarh Accident Report 2023,"NEAR HP PETROL PUMP, Chandigarh, India",,,PENDING_NOT_GEOCODED
+54,2023,128,MANI MAJRA,2023-11-07,"Ward 25, Chandigarh",Chandigarh Accident Report 2023,"Ward 25, Chandigarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+55,2023,1,P.S.NORTH,2023-01-02,Near Santri Post Lake,Chandigarh Accident Report 2023,"Near Santri Post Lake, Chandigarh, India",,,PENDING_NOT_GEOCODED
+56,2023,3,P.S.NORTH,2023-01-13,In front of Bougain Villa Garden Chandigarh CHANDIGARH,Chandigarh Accident Report 2023,"In front of Bougain Villa Garden Chandigarh CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+58,2023,14,P.S.NORTH,2023-02-25,Sector 10-16 Dividing road Near Matka Chowk CHANDIGARH,Chandigarh Accident Report 2023,"Sector 10-16 Dividing road Near Matka Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+59,2023,49,P.S.NORTH,2023-06-14,Near MLA Hostel Sector 3/10 Dividing Road CHANDIGARH,Chandigarh Accident Report 2023,"Near MLA Hostel Sector 3/10 Dividing Road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+60,2023,50,P.S.NORTH,2023-06-17,Secritriat Turn Sector 9,Chandigarh Accident Report 2023,"Secritriat Turn Sector 9, Chandigarh, India",,,PENDING_NOT_GEOCODED
+61,2023,64,P.S.NORTH,2023-07-25,Near Gurudwara Sector 8,Chandigarh Accident Report 2023,"Near Gurudwara Sector 8, Chandigarh, India",,,PENDING_NOT_GEOCODED
+62,2023,67,P.S.NORTH,2023-08-03,10/16 Dividing Road,Chandigarh Accident Report 2023,"10/16 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+63,2023,77,P.S.NORTH,2023-10-02,Sector 2/3 Small Chowk,Chandigarh Accident Report 2023,"Sector 2/3 Small Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+64,2023,84,P.S.NORTH,2023-10-15,Press Light point CHANDIGARH,Chandigarh Accident Report 2023,"Press Light point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+65,2023,93,P.S.NORTH,2023-12-04,Near Verka Booth Sector 02/11 Dividing road CHANDIGARH,Chandigarh Accident Report 2023,"Near Verka Booth Sector 02/11 Dividing road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+66,2023,96,P.S.NORTH,2023-12-13,"Kansal Turn, Near Wine shop Kaimbwala CHANDIGARH",Chandigarh Accident Report 2023,"Kansal Turn, Near Wine shop Kaimbwala CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+67,2023,2,PS,2023-01-12,Near HNo 2684 Sector 20C,Chandigarh Accident Report 2023,"Near HNo 2684 Sector 20C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+68,2023,3,PS,2023-01-14,SECTOR-21/A CHANDIGARH,Chandigarh Accident Report 2023,"SECTOR-21/A CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+69,2023,57,PS,2023-07-16,21 DIVIDING ROAD,Chandigarh Accident Report 2023,"21 DIVIDING ROAD, Chandigarh, India",,,PENDING_NOT_GEOCODED
+71,2023,95,PS,2023-11-02,18/19 Dividing Road,Chandigarh Accident Report 2023,"18/19 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+72,2023,96,PS,2023-11-03,Electronic Market,Chandigarh Accident Report 2023,"Electronic Market, Chandigarh, India",,,PENDING_NOT_GEOCODED
+73,2023,99,PS,2023-11-22,19 DIVIDING ROAD,Chandigarh Accident Report 2023,"19 DIVIDING ROAD, Chandigarh, India",,,PENDING_NOT_GEOCODED
+74,2023,1,SOUTH SECTOR 34,2023-01-01,Light Point Sector 33/45,Chandigarh Accident Report 2023,"Light Point Sector 33/45, Chandigarh, India",,,PENDING_NOT_GEOCODED
+75,2023,30,SOUTH SECTOR 34,2023-03-27,SECTOR 33/45 DIVIDING ROAD CHANDIGARH,Chandigarh Accident Report 2023,"SECTOR 33/45 DIVIDING ROAD CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+76,2023,47,SOUTH SECTOR 34,2023-04-23,sector 33B/33C DIV ROAD,Chandigarh Accident Report 2023,"sector 33B/33C DIV ROAD, Chandigarh, India",,,PENDING_NOT_GEOCODED
+79,2023,114,SOUTH SECTOR 34,2023-07-25,NEAR HNO 624 SECTOR 46A,Chandigarh Accident Report 2023,"NEAR HNO 624 SECTOR 46A, Chandigarh, India",,,PENDING_NOT_GEOCODED
+80,2023,118,SOUTH SECTOR 34,2023-07-29,Outside H No 1042 Sector 46,Chandigarh Accident Report 2023,"Outside H No 1042 Sector 46, Chandigarh, India",,,PENDING_NOT_GEOCODED
+81,2023,126,SOUTH SECTOR 34,2023-08-10,Near H No 1163 Near Radha Madhav Mandir CHANDIGARH,Chandigarh Accident Report 2023,"Near H No 1163 Near Radha Madhav Mandir CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+82,2023,169,SOUTH SECTOR 34,2023-10-23,33/34 Dividing Road Near 33/34 44/45 chwok CHANDIGARH,Chandigarh Accident Report 2023,"33/34 Dividing Road Near 33/34 44/45 chwok CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+83,2023,179,SOUTH SECTOR 34,2023-11-16,DIV/ROAD SECTOR 30/32 TOWARDS SEC 32 PEDESTERIAN CROSSING,Chandigarh Accident Report 2023,"DIV/ROAD SECTOR 30/32 TOWARDS SEC 32 PEDESTERIAN CROSSING, Chandigarh, India",,,PENDING_NOT_GEOCODED
+84,2023,196,SOUTH SECTOR 34,2023-12-06,NEAR HOUSE No 3601 SECTOR 32 D CHANDIGARH,Chandigarh Accident Report 2023,"NEAR HOUSE No 3601 SECTOR 32 D CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+85,2023,2,SECTOR-31,2023-01-01,Airport light point,Chandigarh Accident Report 2023,"Airport light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+86,2023,8,SECTOR-31,2023-01-09,VILLAGE BEHLANA,Chandigarh Accident Report 2023,"VILLAGE BEHLANA, Chandigarh, India",,,PENDING_NOT_GEOCODED
+87,2023,22,SECTOR-31,2023-02-18,BSNL Office turn Industrial Area Ph-2 CHANDIGARH,Chandigarh Accident Report 2023,"BSNL Office turn Industrial Area Ph-2 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+88,2023,48,SECTOR-31,2023-04-14,Airport Light Point,Chandigarh Accident Report 2023,"Airport Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+90,2023,70,SECTOR-31,2023-05-15,31/IND AREA PHASE 2 LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2023,"31/IND AREA PHASE 2 LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+91,2023,118,SECTOR-31,2023-07-17,NEAR WINE SHOP INDL AREA PHASE 2 CHANDIGARH,Chandigarh Accident Report 2023,"NEAR WINE SHOP INDL AREA PHASE 2 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+100,2023,14,WEST SECTOR 11,2023-01-18,T Point near OPD Gate PGI,Chandigarh Accident Report 2023,"T Point near OPD Gate PGI, Chandigarh, India",,,PENDING_NOT_GEOCODED
+102,2023,34,WEST SECTOR 11,2023-02-21,Near PGI Small Chowk,Chandigarh Accident Report 2023,"Near PGI Small Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+103,2023,35,WEST SECTOR 11,2023-02-23,Khudda Lohra Bridge towards Naya Gaon Road,Chandigarh Accident Report 2023,"Khudda Lohra Bridge towards Naya Gaon Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+104,2023,60,WEST SECTOR 11,2023-04-13,म री गट sector -25,Chandigarh Accident Report 2023,"म री गट sector -25, Chandigarh, India",,,PENDING_NOT_GEOCODED
+105,2023,78,WEST SECTOR 11,2023-05-07,Near HNo 34 Sector 11A,Chandigarh Accident Report 2023,"Near HNo 34 Sector 11A, Chandigarh, India",,,PENDING_NOT_GEOCODED
+106,2023,81,WEST SECTOR 11,2023-05-13,15/16 Light Point,Chandigarh Accident Report 2023,"15/16 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+107,2023,130,WEST SECTOR 11,2023-07-27,Near Saini Bhawan,Chandigarh Accident Report 2023,"Near Saini Bhawan, Chandigarh, India",,,PENDING_NOT_GEOCODED
+108,2023,135,WEST SECTOR 11,2023-08-06,"Sector 24, Ward 4",Chandigarh Accident Report 2023,"Sector 24, Ward 4, Chandigarh, India",,,PENDING_NOT_GEOCODED
+109,2023,147,WEST SECTOR 11,2023-08-27,PGI Chowk Sector-12,Chandigarh Accident Report 2023,"PGI Chowk Sector-12, Chandigarh, India",,,PENDING_NOT_GEOCODED
+110,2023,150,WEST SECTOR 11,2023-09-05,JNV School sector 25,Chandigarh Accident Report 2023,"JNV School sector 25, Chandigarh, India",,,PENDING_NOT_GEOCODED
+111,2023,163,WEST SECTOR 11,2023-09-26,"PEC Light Point Vidya Marg, Sector 11 CHANDIGARH",Chandigarh Accident Report 2023,"PEC Light Point Vidya Marg, Sector 11 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+112,2023,189,WEST SECTOR 11,2023-11-01,PGI sports complex,Chandigarh Accident Report 2023,"PGI sports complex, Chandigarh, India",,,PENDING_NOT_GEOCODED
+114,2023,26,SECTOR-36,2023-01-16,Road near Furniture Market,Chandigarh Accident Report 2023,"Road near Furniture Market, Chandigarh, India",,,PENDING_NOT_GEOCODED
+119,2023,102,SECTOR-36,2023-04-24,"NH5, Sector 53 CHANDIGARH",Chandigarh Accident Report 2023,"NH5, Sector 53 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+121,2023,265,SECTOR-36,2023-08-20,Road near Furniture Market,Chandigarh Accident Report 2023,"Road near Furniture Market, Chandigarh, India",,,PENDING_NOT_GEOCODED
+124,2023,327,SECTOR-36,2023-09-25,Attawa Chowk Between,Chandigarh Accident Report 2023,"Attawa Chowk Between, Chandigarh, India",,,PENDING_NOT_GEOCODED
+132,2023,3,SECTOR-39,2023-01-06,Near PNB Bank CHANDIGARH,Chandigarh Accident Report 2023,"Near PNB Bank CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+135,2023,66,SECTOR-39,2023-04-23,Near Ram leela Ground Sector 40 CHANDIGARH,Chandigarh Accident Report 2023,"Near Ram leela Ground Sector 40 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+137,2023,109,SECTOR-39,2023-06-16,"NH5, Sector 55 CHANDIGARH",Chandigarh Accident Report 2023,"NH5, Sector 55 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+138,2023,115,SECTOR-39,2023-07-13,Near Kashyap Rajput Dharmshala CHANDIGARH,Chandigarh Accident Report 2023,"Near Kashyap Rajput Dharmshala CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+139,2023,137,SECTOR-39,2023-08-04,Near Community Centre,Chandigarh Accident Report 2023,"Near Community Centre, Chandigarh, India",,,PENDING_NOT_GEOCODED
+140,2023,143,SECTOR-39,2023-08-20,Near Community Centre,Chandigarh Accident Report 2023,"Near Community Centre, Chandigarh, India",,,PENDING_NOT_GEOCODED
+142,2023,154,SECTOR-39,2023-09-07,Near 38/38W Light Point,Chandigarh Accident Report 2023,"Near 38/38W Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+143,2023,165,SECTOR-39,2023-09-26,"Sector 38, Ward 8",Chandigarh Accident Report 2023,"Sector 38, Ward 8, Chandigarh, India",,,PENDING_NOT_GEOCODED
+144,2023,166,SECTOR-39,2023-09-26,"infront of SCO No 76,",Chandigarh Accident Report 2023,"infront of SCO No 76,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+145,2023,181,SECTOR-39,2023-10-26,"Police Station, Sector 39",Chandigarh Accident Report 2023,"Police Station, Sector 39, Chandigarh, India",,,PENDING_NOT_GEOCODED
+147,2023,15,SARANGPUR,2023-02-23,"Near HNo 1041 EWS Colony, Dhanas CHANDIGARH",Chandigarh Accident Report 2023,"Near HNo 1041 EWS Colony, Dhanas CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+148,2023,33,SARANGPUR,2023-05-17,"Near Community Center EWS Colony, Dhanas CHANDIGARH",Chandigarh Accident Report 2023,"Near Community Center EWS Colony, Dhanas CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+149,2023,35,SARANGPUR,2023-05-26,"On road infront of HNo 1072, HBC Dhanas CHANDIGARH",Chandigarh Accident Report 2023,"On road infront of HNo 1072, HBC Dhanas CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+150,2023,69,SARANGPUR,2023-08-02,near dushera ground dhanas,Chandigarh Accident Report 2023,"near dushera ground dhanas, Chandigarh, India",,,PENDING_NOT_GEOCODED
+152,2023,115,SARANGPUR,2023-11-28,Zebra Crossing Near Shri Nath Marble CHANDIGARH,Chandigarh Accident Report 2023,"Zebra Crossing Near Shri Nath Marble CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+153,2023,118,SARANGPUR,2023-12-14,Rohi marble vill sarangpur,Chandigarh Accident Report 2023,"Rohi marble vill sarangpur, Chandigarh, India",,,PENDING_NOT_GEOCODED
+154,2023,124,SARANGPUR,2023-12-26,khuda jassu near bridge,Chandigarh Accident Report 2023,"khuda jassu near bridge, Chandigarh, India",,,PENDING_NOT_GEOCODED
+155,2023,40,MAULI,2023-04-02,EWS LIGHT POINT,Chandigarh Accident Report 2023,"EWS LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+156,2023,97,MAULI,2023-08-14,near Govt School Raipur Kalan,Chandigarh Accident Report 2023,"near Govt School Raipur Kalan, Chandigarh, India",,,PENDING_NOT_GEOCODED
+157,2023,107,MAULI,2023-09-07,Near PS MJ Chowk Mauli Jagran CHANDIGARH,Chandigarh Accident Report 2023,"Near PS MJ Chowk Mauli Jagran CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+158,2023,147,MAULI,2023-12-11,citco petrol pump,Chandigarh Accident Report 2023,"citco petrol pump, Chandigarh, India",,,PENDING_NOT_GEOCODED
+159,2023,4,I T PARK,2023-02-02,On Road Shastri Nagar,Chandigarh Accident Report 2023,"On Road Shastri Nagar, Chandigarh, India",,,PENDING_NOT_GEOCODED
+161,2023,55,I T PARK,2023-07-25,SHASTRI NAGAR L/ POINT,Chandigarh Accident Report 2023,"SHASTRI NAGAR L/ POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+162,2023,57,I T PARK,2023-07-30,NEAR DLF MALL,Chandigarh Accident Report 2023,"NEAR DLF MALL, Chandigarh, India",,,PENDING_NOT_GEOCODED
+163,2023,67,I T PARK,2023-08-26,SHASTRI NAGAR LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2023,"SHASTRI NAGAR LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+164,2023,94,I T PARK,2023-12-15,"near KBS Farm House Shastri nagar, Kishangarh",Chandigarh Accident Report 2023,"near KBS Farm House Shastri nagar, Kishangarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+165,2023,31,MALOYA,2023-03-21,Near Snehalya Maloya,Chandigarh Accident Report 2023,"Near Snehalya Maloya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+166,2023,40,MALOYA,2023-04-20,Near Bus Stand Maloya,Chandigarh Accident Report 2023,"Near Bus Stand Maloya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+167,2023,55,MALOYA,2023-05-08,"Near Shuni Mandir Ward 6, Chandigarh CHANDIGARH",Chandigarh Accident Report 2023,"Near Shuni Mandir Ward 6, Chandigarh CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+168,2023,60,MALOYA,2023-05-14,"Maloya, Ward 7 CHANDIGARH",Chandigarh Accident Report 2023,"Maloya, Ward 7 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+169,2023,63,MALOYA,2023-05-25,Near Sunny Mandir Maloya Colony CHANDIGARH,Chandigarh Accident Report 2023,"Near Sunny Mandir Maloya Colony CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+170,2023,67,MALOYA,2023-06-09,Near Beat Box EWS Colony Maloy CHANDIGARH,Chandigarh Accident Report 2023,"Near Beat Box EWS Colony Maloy CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+171,2023,68,MALOYA,2023-06-15,"Maloya, Ward 7 Gwala Colony",Chandigarh Accident Report 2023,"Maloya, Ward 7 Gwala Colony, Chandigarh, India",,,PENDING_NOT_GEOCODED
+172,2023,73,MALOYA,2023-06-25,Near H No 857 DMC Sector 38 West CHANDIGARH,Chandigarh Accident Report 2023,"Near H No 857 DMC Sector 38 West CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+173,2023,115,MALOYA,2023-09-23,Dadu Majra Light Point,Chandigarh Accident Report 2023,"Dadu Majra Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+174,2023,124,MALOYA,2023-10-09,"Maloya, Ward 7 CHANDIGARH",Chandigarh Accident Report 2023,"Maloya, Ward 7 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+175,2023,3,SECTOR 49,2023-01-07,49/50/45/46 L/POint,Chandigarh Accident Report 2023,"49/50/45/46 L/POint, Chandigarh, India",,,PENDING_NOT_GEOCODED
+176,2023,19,SECTOR 49,2023-03-18,turn near community centre Sector 50 CHANDIGARH,Chandigarh Accident Report 2023,"turn near community centre Sector 50 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+177,2023,36,SECTOR 49,2023-05-11,"near CRPF Post Sector 51, Main road Chd CHANDIGARH",Chandigarh Accident Report 2023,"near CRPF Post Sector 51, Main road Chd CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+178,2023,45,SECTOR 49,2023-07-05,Light Point CHANDIGARH,Chandigarh Accident Report 2023,"Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+179,2023,48,SECTOR 49,2023-07-21,Sector 50/51 Dividing road back side Model Jail CHANDIGARH,Chandigarh Accident Report 2023,"Sector 50/51 Dividing road back side Model Jail CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+180,2023,52,SECTOR 49,2023-08-05,Tribune Society Sector 50,Chandigarh Accident Report 2023,"Tribune Society Sector 50, Chandigarh, India",,,PENDING_NOT_GEOCODED
+181,2023,61,SECTOR 49,2023-09-19,Sec-51/44 Diving road Sec-44 side CHANDIGARH,Chandigarh Accident Report 2023,"Sec-51/44 Diving road Sec-44 side CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+182,2023,85,SECTOR 49,2023-12-25,Booth no 160 Motor Market,Chandigarh Accident Report 2023,"Booth no 160 Motor Market, Chandigarh, India",,,PENDING_NOT_GEOCODED
+2,2024,70,CENTRAL SECTOR 17,2024-04-18,Light Point near Kiran Cinema Sector 22 CHANDIGARH,Chandigarh Accident Report 2024,"Light Point near Kiran Cinema Sector 22 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+3,2024,94,CENTRAL SECTOR 17,2024-05-20,Cricket Stadium Chowk,Chandigarh Accident Report 2024,"Cricket Stadium Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+5,2024,165,CENTRAL SECTOR 17,2024-09-18,Aroma Light Point Sec 22,Chandigarh Accident Report 2024,"Aroma Light Point Sec 22, Chandigarh, India",,,PENDING_NOT_GEOCODED
+6,2024,168,CENTRAL SECTOR 17,2024-09-22,Sector 17/18 Light Point,Chandigarh Accident Report 2024,"Sector 17/18 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+8,2024,1,EAST SECTOR 26,2024-01-03,NEAR KHALSA COLLAGE SECTOR 26 CHANDIGARH,Chandigarh Accident Report 2024,"NEAR KHALSA COLLAGE SECTOR 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+9,2024,20,EAST SECTOR 26,2024-03-10,Near EWS Flat Light Point,Chandigarh Accident Report 2024,"Near EWS Flat Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+10,2024,21,EAST SECTOR 26,2024-03-20,"Oriental Lounge, Madhya Marg",Chandigarh Accident Report 2024,"Oriental Lounge, Madhya Marg, Chandigarh, India",,,PENDING_NOT_GEOCODED
+11,2024,23,EAST SECTOR 26,2024-03-23,"Purv Marg, Sector 26E",Chandigarh Accident Report 2024,"Purv Marg, Sector 26E, Chandigarh, India",,,PENDING_NOT_GEOCODED
+12,2024,41,EAST SECTOR 26,2024-04-26,Near ITI Gate CHANDIGARH,Chandigarh Accident Report 2024,"Near ITI Gate CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+13,2024,43,EAST SECTOR 26,2024-04-30,"Purv Marg, Sector 26E",Chandigarh Accident Report 2024,"Purv Marg, Sector 26E, Chandigarh, India",,,PENDING_NOT_GEOCODED
+14,2024,48,EAST SECTOR 26,2024-05-08,NEAR SCO NO 42,Chandigarh Accident Report 2024,"NEAR SCO NO 42, Chandigarh, India",,,PENDING_NOT_GEOCODED
+15,2024,54,EAST SECTOR 26,2024-05-19,Near CCET Collage Water Works CHANDIGARH,Chandigarh Accident Report 2024,"Near CCET Collage Water Works CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+16,2024,57,EAST SECTOR 26,2024-05-22,"Near Gaet No 02 CCET Collage Sector 26, CHANDIGARH",Chandigarh Accident Report 2024,"Near Gaet No 02 CCET Collage Sector 26, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+17,2024,58,EAST SECTOR 26,2024-05-22,Near BDC Light Point,Chandigarh Accident Report 2024,"Near BDC Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+18,2024,64,EAST SECTOR 26,2024-06-08,Sector 26/27 Dividing Road,Chandigarh Accident Report 2024,"Sector 26/27 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+19,2024,81,EAST SECTOR 26,2024-07-16,near Golfclub kishangarh road,Chandigarh Accident Report 2024,"near Golfclub kishangarh road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+20,2024,83,EAST SECTOR 26,2024-07-20,Near Petrol Pump Motor Market Sector 28 CHANDIGARH,Chandigarh Accident Report 2024,"Near Petrol Pump Motor Market Sector 28 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+21,2024,88,EAST SECTOR 26,2024-07-30,Near CCET College wall Back side Barsati Dhaba,Chandigarh Accident Report 2024,"Near CCET College wall Back side Barsati Dhaba, Chandigarh, India",,,PENDING_NOT_GEOCODED
+22,2024,92,EAST SECTOR 26,2024-08-07,27/28/29/30 Chowk,Chandigarh Accident Report 2024,"27/28/29/30 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+23,2024,97,EAST SECTOR 26,2024-08-28,Sector-26 and Sector 07 Light Point Near Khalsa,Chandigarh Accident Report 2024,"Sector-26 and Sector 07 Light Point Near Khalsa, Chandigarh, India",,,PENDING_NOT_GEOCODED
+24,2024,100,EAST SECTOR 26,2024-09-04,Light Point KBDAV School Sector-7 CHANDIGARH,Chandigarh Accident Report 2024,"Light Point KBDAV School Sector-7 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+25,2024,102,EAST SECTOR 26,2024-09-10,"Sector 26, Ward 19",Chandigarh Accident Report 2024,"Sector 26, Ward 19, Chandigarh, India",,,PENDING_NOT_GEOCODED
+26,2024,112,EAST SECTOR 26,2024-10-12,"Sacred Heart Senior Secondary School, Chandi Path",Chandigarh Accident Report 2024,"Sacred Heart Senior Secondary School, Chandi Path, Chandigarh, India",,,PENDING_NOT_GEOCODED
+27,2024,117,EAST SECTOR 26,2024-10-25,"28/27 dividing road Chandi Path, Sector 28 CHANDIGARH",Chandigarh Accident Report 2024,"28/27 dividing road Chandi Path, Sector 28 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+28,2024,121,EAST SECTOR 26,2024-11-02,DC Turn Sector 07,Chandigarh Accident Report 2024,"DC Turn Sector 07, Chandigarh, India",,,PENDING_NOT_GEOCODED
+29,2024,125,EAST SECTOR 26,2024-11-21,19/7 Dividing road,Chandigarh Accident Report 2024,"19/7 Dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+30,2024,127,EAST SECTOR 26,2024-11-24,"Near Booth No 41 Sector 28, Ward 18 CHANDIGARH",Chandigarh Accident Report 2024,"Near Booth No 41 Sector 28, Ward 18 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+31,2024,132,EAST SECTOR 26,2024-12-04,"27/28/29/30 Chowk Sector 27, Ward 18 CHANDIGARH",Chandigarh Accident Report 2024,"27/28/29/30 Chowk Sector 27, Ward 18 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+32,2024,16,PS INDUSTRIAL AREA,2024-02-26,"Sector 29/30 L/Point Chandi Path, Sector 29 CHANDIGARH",Chandigarh Accident Report 2024,"Sector 29/30 L/Point Chandi Path, Sector 29 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+33,2024,26,PS INDUSTRIAL AREA,2024-03-19,"Slip road, Near Poultry farm chowk,",Chandigarh Accident Report 2024,"Slip road, Near Poultry farm chowk,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+34,2024,40,PS INDUSTRIAL AREA,2024-04-09,Near Ordinance Cable factory turn CHANDIGARH,Chandigarh Accident Report 2024,"Near Ordinance Cable factory turn CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+35,2024,47,PS INDUSTRIAL AREA,2024-05-06,Near Light Point Slip Road Hallo Majra Chowk Ind Area,Chandigarh Accident Report 2024,"Near Light Point Slip Road Hallo Majra Chowk Ind Area, Chandigarh, India",,,PENDING_NOT_GEOCODED
+36,2024,48,PS INDUSTRIAL AREA,2024-05-07,"ITI light point Purv Marg,",Chandigarh Accident Report 2024,"ITI light point Purv Marg,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+37,2024,58,PS INDUSTRIAL AREA,2024-06-01,Near Verka Plant Phase 1 Ind Area CHANDIGARH,Chandigarh Accident Report 2024,"Near Verka Plant Phase 1 Ind Area CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+38,2024,59,PS INDUSTRIAL AREA,2024-06-01,Plot no 127 CHANDIGARH,Chandigarh Accident Report 2024,"Plot no 127 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+39,2024,60,PS INDUSTRIAL AREA,2024-06-01,Near Burada Ground,Chandigarh Accident Report 2024,"Near Burada Ground, Chandigarh, India",,,PENDING_NOT_GEOCODED
+40,2024,75,PS INDUSTRIAL AREA,2024-07-06,Near Plot no 367 Ind Area,Chandigarh Accident Report 2024,"Near Plot no 367 Ind Area, Chandigarh, India",,,PENDING_NOT_GEOCODED
+41,2024,86,PS INDUSTRIAL AREA,2024-09-07,"Sector 29, Ward 20",Chandigarh Accident Report 2024,"Sector 29, Ward 20, Chandigarh, India",,,PENDING_NOT_GEOCODED
+42,2024,87,PS INDUSTRIAL AREA,2024-09-08,near Garcha Light Point,Chandigarh Accident Report 2024,"near Garcha Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+43,2024,100,PS INDUSTRIAL AREA,2024-10-18,Colony no 4 CHANDIGARH,Chandigarh Accident Report 2024,"Colony no 4 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+44,2024,104,PS INDUSTRIAL AREA,2024-11-11,29/30 Dividing Road,Chandigarh Accident Report 2024,"29/30 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+45,2024,5,MANI MAJRA,2024-01-05,MANSA DEVI ROAD MOTOR MARKET CHANDIGARH,Chandigarh Accident Report 2024,"MANSA DEVI ROAD MOTOR MARKET CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+46,2024,7,MANI MAJRA,2024-01-07,NEAR FR BUS STOP,Chandigarh Accident Report 2024,"NEAR FR BUS STOP, Chandigarh, India",,,PENDING_NOT_GEOCODED
+47,2024,9,MANI MAJRA,2024-01-17,NEAR BITTA PETROL PUMP NEAR KALAGRAM LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2024,"NEAR BITTA PETROL PUMP NEAR KALAGRAM LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+48,2024,32,MANI MAJRA,2024-03-13,Near HOUSING BOARD LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2024,"Near HOUSING BOARD LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+49,2024,81,MANI MAJRA,2024-05-18,"Ward 24, NEAR HOUSING BOARD CHANDIGARH",Chandigarh Accident Report 2024,"Ward 24, NEAR HOUSING BOARD CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+51,2024,89,MANI MAJRA,2024-06-13,Housing Board L/P near Red,Chandigarh Accident Report 2024,"Housing Board L/P near Red, Chandigarh, India",,,PENDING_NOT_GEOCODED
+53,2024,107,MANI MAJRA,2024-07-08,OLD ROPAR ROAD MANSA DEVI TURN CHANDIGARH,Chandigarh Accident Report 2024,"OLD ROPAR ROAD MANSA DEVI TURN CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+54,2024,108,MANI MAJRA,2024-07-12,NEAR RAILWAY BRIDGE LITTLE FUTHER FROM KALAGRA M CHANDIGARH,Chandigarh Accident Report 2024,"NEAR RAILWAY BRIDGE LITTLE FUTHER FROM KALAGRA M CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+55,2024,119,MANI MAJRA,2024-09-27,Housing Board light point,Chandigarh Accident Report 2024,"Housing Board light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+56,2024,133,MANI MAJRA,2024-11-30,Main Road NAC Mani Majra,Chandigarh Accident Report 2024,"Main Road NAC Mani Majra, Chandigarh, India",,,PENDING_NOT_GEOCODED
+57,2024,2,P.S.NORTH,2024-01-18,Sector 8 A CHANDIGARH,Chandigarh Accident Report 2024,"Sector 8 A CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+58,2024,10,P.S.NORTH,2024-02-19,Near Petrol Pump Entry Gate,Chandigarh Accident Report 2024,"Near Petrol Pump Entry Gate, Chandigarh, India",,,PENDING_NOT_GEOCODED
+59,2024,35,P.S.NORTH,2024-05-01,Sector 5/8 Dividing road,Chandigarh Accident Report 2024,"Sector 5/8 Dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+60,2024,36,P.S.NORTH,2024-05-07,Sector 9/10 Dividing Road Back,Chandigarh Accident Report 2024,"Sector 9/10 Dividing Road Back, Chandigarh, India",,,PENDING_NOT_GEOCODED
+61,2024,38,P.S.NORTH,2024-05-15,"Back side DAV College Sector 10, Near Skating ring",Chandigarh Accident Report 2024,"Back side DAV College Sector 10, Near Skating ring, Chandigarh, India",,,PENDING_NOT_GEOCODED
+62,2024,62,P.S.NORTH,2024-06-15,"Near Beat Box Sukhna Lake,",Chandigarh Accident Report 2024,"Near Beat Box Sukhna Lake,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+63,2024,74,P.S.NORTH,2024-07-09,2/11 Dividing Road,Chandigarh Accident Report 2024,"2/11 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+64,2024,77,P.S.NORTH,2024-07-16,"Sector 6, Vigyan Path",Chandigarh Accident Report 2024,"Sector 6, Vigyan Path, Chandigarh, India",,,PENDING_NOT_GEOCODED
+65,2024,96,P.S.NORTH,2024-09-01,Sector 2/3-10/11 Chowk,Chandigarh Accident Report 2024,"Sector 2/3-10/11 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+66,2024,107,P.S.NORTH,2024-09-17,near meat Shop near Mehak Nursery CHANDIGARH,Chandigarh Accident Report 2024,"near meat Shop near Mehak Nursery CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+67,2024,121,P.S.NORTH,2024-12-08,near Punjab Governor House,Chandigarh Accident Report 2024,"near Punjab Governor House, Chandigarh, India",,,PENDING_NOT_GEOCODED
+68,2024,1,PS,2024-01-01,Booth No 4-5 CHANDIGARH,Chandigarh Accident Report 2024,"Booth No 4-5 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+69,2024,8,PS,2024-01-28,20/21 Dividing road,Chandigarh Accident Report 2024,"20/21 Dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+70,2024,16,PS,2024-03-17,"20/30 Light point Sukhna Path, Sector 30 CHANDIGARH",Chandigarh Accident Report 2024,"20/30 Light point Sukhna Path, Sector 30 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+71,2024,28,PS,2024-04-26,18/19/20/21 Chowk,Chandigarh Accident Report 2024,"18/19/20/21 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+72,2024,41,PS,2024-05-17,18/19/20/21 Chowk,Chandigarh Accident Report 2024,"18/19/20/21 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+73,2024,42,PS,2024-05-22,Sec-18/19/20/21 Chowk,Chandigarh Accident Report 2024,"Sec-18/19/20/21 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+74,2024,43,PS,2024-05-22,NEAR SEC-20/30 L/POINT,Chandigarh Accident Report 2024,"NEAR SEC-20/30 L/POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+76,2024,75,PS,2024-09-16,Sector 19 CHANDIGARH,Chandigarh Accident Report 2024,"Sector 19 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+77,2024,77,PS,2024-09-29,SECTOR 21 B CHANDIGARH,Chandigarh Accident Report 2024,"SECTOR 21 B CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+78,2024,81,PS,2024-10-09,NEAR LOCAL BUS STOP,Chandigarh Accident Report 2024,"NEAR LOCAL BUS STOP, Chandigarh, India",,,PENDING_NOT_GEOCODED
+79,2024,48,SOUTH SECTOR 34,2024-04-10,Near 45/46 light point,Chandigarh Accident Report 2024,"Near 45/46 light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+80,2024,78,SOUTH SECTOR 34,2024-05-29,Near Piccadly CHANDIGARH,Chandigarh Accident Report 2024,"Near Piccadly CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+81,2024,125,SOUTH SECTOR 34,2024-08-10,sector 32/46/33/45 Chowk,Chandigarh Accident Report 2024,"sector 32/46/33/45 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+82,2024,156,SOUTH SECTOR 34,2024-09-24,Sector 44/45 Light Point,Chandigarh Accident Report 2024,"Sector 44/45 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+85,2024,208,SOUTH SECTOR 34,2024-12-23,on foot path road side near main gate Police station,Chandigarh Accident Report 2024,"on foot path road side near main gate Police station, Chandigarh, India",,,PENDING_NOT_GEOCODED
+86,2024,3,SECTOR-31,2024-01-02,POLUTRY FARM LIGHT HALLOMAJRA CHANDIGARH,Chandigarh Accident Report 2024,"POLUTRY FARM LIGHT HALLOMAJRA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+87,2024,12,SECTOR-31,2024-01-28,Infront of Central ware house FCI Indl/Area Ph-2,Chandigarh Accident Report 2024,"Infront of Central ware house FCI Indl/Area Ph-2, Chandigarh, India",,,PENDING_NOT_GEOCODED
+88,2024,39,SECTOR-31,2024-03-02,NEAR CRPF GATE NO 2 HALLOMAJRA CHANDIGARH,Chandigarh Accident Report 2024,"NEAR CRPF GATE NO 2 HALLOMAJRA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+89,2024,63,SECTOR-31,2024-03-28,AIRPORT LIGHT POINT HALLOMAJRA CHANDIGARH,Chandigarh Accident Report 2024,"AIRPORT LIGHT POINT HALLOMAJRA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+92,2024,152,SECTOR-31,2024-08-10,Hallo Majra Light point,Chandigarh Accident Report 2024,"Hallo Majra Light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+94,2024,163,SECTOR-31,2024-08-26,Near Power Grid,Chandigarh Accident Report 2024,"Near Power Grid, Chandigarh, India",,,PENDING_NOT_GEOCODED
+99,2024,27,WEST SECTOR 11,2024-02-27,"Ward 5, Chandigarh",Chandigarh Accident Report 2024,"Ward 5, Chandigarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+101,2024,54,WEST SECTOR 11,2024-04-17,Near Wine shop Gate NO 2,Chandigarh Accident Report 2024,"Near Wine shop Gate NO 2, Chandigarh, India",,,PENDING_NOT_GEOCODED
+102,2024,59,WEST SECTOR 11,2024-04-29,In between Khuda Lahora bridge,Chandigarh Accident Report 2024,"In between Khuda Lahora bridge, Chandigarh, India",,,PENDING_NOT_GEOCODED
+103,2024,61,WEST SECTOR 11,2024-05-03,Near HNo 12 Sector 15A,Chandigarh Accident Report 2024,"Near HNo 12 Sector 15A, Chandigarh, India",,,PENDING_NOT_GEOCODED
+105,2024,73,WEST SECTOR 11,2024-06-17,"Vidya Marg, Sector 15",Chandigarh Accident Report 2024,"Vidya Marg, Sector 15, Chandigarh, India",,,PENDING_NOT_GEOCODED
+106,2024,116,WEST SECTOR 11,2024-09-07,14/15 light point 14/15 light point CHANDIGARH,Chandigarh Accident Report 2024,"14/15 light point 14/15 light point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+107,2024,120,WEST SECTOR 11,2024-09-19,Back side S D School near h no 2173 turn CHANDIGARH,Chandigarh Accident Report 2024,"Back side S D School near h no 2173 turn CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+108,2024,133,WEST SECTOR 11,2024-10-21,"B 179-180, Vidya Marg",Chandigarh Accident Report 2024,"B 179-180, Vidya Marg, Chandigarh, India",,,PENDING_NOT_GEOCODED
+109,2024,151,WEST SECTOR 11,2024-12-11,Near Dhanas Lake Turn road,Chandigarh Accident Report 2024,"Near Dhanas Lake Turn road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+110,2024,16,SECTOR-36,2024-02-07,"Near HNo 2520, Sec-35/C, CHD",Chandigarh Accident Report 2024,"Near HNo 2520, Sec-35/C, CHD, Chandigarh, India",,,PENDING_NOT_GEOCODED
+112,2024,85,SECTOR-36,2024-04-30,Infront ISBT Road Sector-43,Chandigarh Accident Report 2024,"Infront ISBT Road Sector-43, Chandigarh, India",,,PENDING_NOT_GEOCODED
+113,2024,179,SECTOR-36,2024-08-26,Sector 35/43 Dividing Road,Chandigarh Accident Report 2024,"Sector 35/43 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+114,2024,181,SECTOR-36,2024-08-28,41/42 Dividing Road,Chandigarh Accident Report 2024,"41/42 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+115,2024,190,SECTOR-36,2024-09-08,Sector 43/44 Light Point,Chandigarh Accident Report 2024,"Sector 43/44 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+116,2024,216,SECTOR-36,2024-10-18,In front of Gurudwara Sahib Sector 53 CHANDIGARH,Chandigarh Accident Report 2024,"In front of Gurudwara Sahib Sector 53 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+117,2024,221,SECTOR-36,2024-10-24,Sector 43-44 Dividing Road In front of Hotel Park Grand,Chandigarh Accident Report 2024,"Sector 43-44 Dividing Road In front of Hotel Park Grand, Chandigarh, India",,,PENDING_NOT_GEOCODED
+121,2024,252,SECTOR-36,2024-12-08,Sector 41/42 Dividing Road,Chandigarh Accident Report 2024,"Sector 41/42 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+122,2024,259,SECTOR-36,2024-12-29,"Near Kajheri Chowk Sec 42 side NH5, Sector 53 CHANDIGARH",Chandigarh Accident Report 2024,"Near Kajheri Chowk Sec 42 side NH5, Sector 53 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+124,2024,12,SECTOR-39,2024-01-16,Near Sec 38/38West/39/40 Chowk CHANDIGARH,Chandigarh Accident Report 2024,"Near Sec 38/38West/39/40 Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+125,2024,52,SECTOR-39,2024-03-27,Sec 37/41 Light Point,Chandigarh Accident Report 2024,"Sec 37/41 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+127,2024,110,SECTOR-39,2024-07-09,Sector 41/54 Dividing Road,Chandigarh Accident Report 2024,"Sector 41/54 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+128,2024,111,SECTOR-39,2024-07-11,"Near Badheri Barrier Sector 55,",Chandigarh Accident Report 2024,"Near Badheri Barrier Sector 55,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+129,2024,114,SECTOR-39,2024-07-25,25/38 Dividing Road,Chandigarh Accident Report 2024,"25/38 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+130,2024,130,SECTOR-39,2024-08-17,Near H No 3532 Coal Depot Sector 37 CHANDIGARH,Chandigarh Accident Report 2024,"Near H No 3532 Coal Depot Sector 37 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+131,2024,141,SECTOR-39,2024-09-01,Sec 40/41 L/P Sec 40 Side Near Hanuman Mandir CHANDIGARH,Chandigarh Accident Report 2024,"Sec 40/41 L/P Sec 40 Side Near Hanuman Mandir CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+132,2024,159,SECTOR-39,2024-10-15,Near Vishav Karma Mandir Sector 55 Palsora,Chandigarh Accident Report 2024,"Near Vishav Karma Mandir Sector 55 Palsora, Chandigarh, India",,,PENDING_NOT_GEOCODED
+133,2024,171,SECTOR-39,2024-11-18,"Infront of H No 811, Sector 38A,",Chandigarh Accident Report 2024,"Infront of H No 811, Sector 38A,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+134,2024,192,SECTOR-39,2024-12-30,Near Krishna market Chowk Sector 41 CHANDIGARH,Chandigarh Accident Report 2024,"Near Krishna market Chowk Sector 41 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+135,2024,15,SARANGPUR,2024-02-26,Milk Colony Dhanas L/P,Chandigarh Accident Report 2024,"Milk Colony Dhanas L/P, Chandigarh, India",,,PENDING_NOT_GEOCODED
+136,2024,34,SARANGPUR,2024-04-28,Light Point Milk Colony,Chandigarh Accident Report 2024,"Light Point Milk Colony, Chandigarh, India",,,PENDING_NOT_GEOCODED
+137,2024,63,SARANGPUR,2024-09-17,Near Wine Shop,Chandigarh Accident Report 2024,"Near Wine Shop, Chandigarh, India",,,PENDING_NOT_GEOCODED
+140,2024,82,SARANGPUR,2024-12-20,Light point Sarangpur near Kabari Market CHANDIGARH,Chandigarh Accident Report 2024,"Light point Sarangpur near Kabari Market CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+143,2024,79,MAULI,2024-10-08,"Near Pepsi Turn, Makhan Majra",Chandigarh Accident Report 2024,"Near Pepsi Turn, Makhan Majra, Chandigarh, India",,,PENDING_NOT_GEOCODED
+144,2024,81,MAULI,2024-10-09,KHERA MANDIR MAULI JAGRAN CHANDIGARH,Chandigarh Accident Report 2024,"KHERA MANDIR MAULI JAGRAN CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+146,2024,102,MAULI,2024-12-29,T Point road CHANDIGARH,Chandigarh Accident Report 2024,"T Point road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+148,2024,33,I T PARK,2024-05-03,SHASTRI NAGAR LIGHT POINT SHASTRI NAGAR L/P Chandigarh CHANDIGARH,Chandigarh Accident Report 2024,"SHASTRI NAGAR LIGHT POINT SHASTRI NAGAR L/P Chandigarh CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+151,2024,71,I T PARK,2024-12-12,"Ward 26, Chandigarh",Chandigarh Accident Report 2024,"Ward 26, Chandigarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+152,2024,8,MALOYA,2024-02-06,Near Booth No 729-730,Chandigarh Accident Report 2024,"Near Booth No 729-730, Chandigarh, India",,,PENDING_NOT_GEOCODED
+153,2024,11,MALOYA,2024-02-07,"Sector 38 West, Ward 8",Chandigarh Accident Report 2024,"Sector 38 West, Ward 8, Chandigarh, India",,,PENDING_NOT_GEOCODED
+154,2024,23,MALOYA,2024-03-01,NEAR SMALL PULIA,Chandigarh Accident Report 2024,"NEAR SMALL PULIA, Chandigarh, India",,,PENDING_NOT_GEOCODED
+155,2024,34,MALOYA,2024-03-29,"Pashchim Marg, Sector 38 West",Chandigarh Accident Report 2024,"Pashchim Marg, Sector 38 West, Chandigarh, India",,,PENDING_NOT_GEOCODED
+156,2024,35,MALOYA,2024-03-29,"Pashchim Marg, Sector 38",Chandigarh Accident Report 2024,"Pashchim Marg, Sector 38, Chandigarh, India",,,PENDING_NOT_GEOCODED
+157,2024,43,MALOYA,2024-04-23,Ziri mandi Turn Maloya,Chandigarh Accident Report 2024,"Ziri mandi Turn Maloya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+158,2024,65,MALOYA,2024-07-27,"NEAR MANDI GROUND DMC SEC 38W Ward 8, Chandigarh",Chandigarh Accident Report 2024,"NEAR MANDI GROUND DMC SEC 38W Ward 8, Chandigarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+159,2024,93,MALOYA,2024-11-21,Near Police Station Maloya Maloya CHANDIGARH,Chandigarh Accident Report 2024,"Near Police Station Maloya Maloya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+160,2024,110,MALOYA,2024-12-22,Near Main Road Petrol Pump Sector-38 West CHANDIGARH,Chandigarh Accident Report 2024,"Near Main Road Petrol Pump Sector-38 West CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+161,2024,7,SECTOR 49,2024-02-17,Near Wine Shop Sector 48,Chandigarh Accident Report 2024,"Near Wine Shop Sector 48, Chandigarh, India",,,PENDING_NOT_GEOCODED
+162,2024,14,SECTOR 49,2024-03-11,"near Sec-46,47/48,49 Chowk Opposite Petrol Pump",Chandigarh Accident Report 2024,"near Sec-46,47/48,49 Chowk Opposite Petrol Pump, Chandigarh, India",,,PENDING_NOT_GEOCODED
+163,2024,24,SECTOR 49,2024-05-02,"near gate BSNL Society Sector 50, CHANDIGARH",Chandigarh Accident Report 2024,"near gate BSNL Society Sector 50, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+164,2024,37,SECTOR 49,2024-06-26,Near BJ Enclave Sector 50,Chandigarh Accident Report 2024,"Near BJ Enclave Sector 50, Chandigarh, India",,,PENDING_NOT_GEOCODED
+165,2024,47,SECTOR 49,2024-07-18,Sector 45/46/49/50 Light Point,Chandigarh Accident Report 2024,"Sector 45/46/49/50 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+166,2024,53,SECTOR 49,2024-07-31,"Near Sports Complex Sector 51, BJ Society CHANDIGARH",Chandigarh Accident Report 2024,"Near Sports Complex Sector 51, BJ Society CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+168,2024,71,SECTOR 49,2024-09-03,SECTOR 51 AB CHANDIGARH,Chandigarh Accident Report 2024,"SECTOR 51 AB CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+169,2024,83,SECTOR 49,2024-10-22,2197C BLOCK NO 15 SECTOR 63 CHANDIGARH,Chandigarh Accident Report 2024,"2197C BLOCK NO 15 SECTOR 63 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+170,2024,96,SECTOR 49,2024-12-02,BACK SIDE BURAIL JAIL,Chandigarh Accident Report 2024,"BACK SIDE BURAIL JAIL, Chandigarh, India",,,PENDING_NOT_GEOCODED
+1,2025,32,CENTRAL SECTOR 17,2025-03-20,Residance Area AB Road,Chandigarh Accident Report 2025,"Residance Area AB Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+2,2025,103,CENTRAL SECTOR 17,2025-07-05,in front of Post Office Sector 23A,Chandigarh Accident Report 2025,"in front of Post Office Sector 23A, Chandigarh, India",,,PENDING_NOT_GEOCODED
+5,2025,153,CENTRAL SECTOR 17,2025-10-08,Near Beat Box CHANDIGARH,Chandigarh Accident Report 2025,"Near Beat Box CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+7,2025,7,EAST SECTOR 26,2025-01-15,Dividing Road Sec 27/30,Chandigarh Accident Report 2025,"Dividing Road Sec 27/30, Chandigarh, India",,,PENDING_NOT_GEOCODED
+8,2025,8,EAST SECTOR 26,2025-01-16,"7/26 Light Point Sector 26,",Chandigarh Accident Report 2025,"7/26 Light Point Sector 26,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+9,2025,14,EAST SECTOR 26,2025-01-31,Railway light point towards TPT L/Point near CHANDIGARH,Chandigarh Accident Report 2025,"Railway light point towards TPT L/Point near CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+10,2025,20,EAST SECTOR 26,2025-02-09,"Dividing Road Sector 28/29,",Chandigarh Accident Report 2025,"Dividing Road Sector 28/29,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+12,2025,36,EAST SECTOR 26,2025-03-27,"Sector 28, Ward 18",Chandigarh Accident Report 2025,"Sector 28, Ward 18, Chandigarh, India",,,PENDING_NOT_GEOCODED
+13,2025,57,EAST SECTOR 26,2025-05-31,Grain Market Chowk towards police Line Sector 26,Chandigarh Accident Report 2025,"Grain Market Chowk towards police Line Sector 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+14,2025,59,EAST SECTOR 26,2025-06-07,Near Kothi No 195,Chandigarh Accident Report 2025,"Near Kothi No 195, Chandigarh, India",,,PENDING_NOT_GEOCODED
+15,2025,67,EAST SECTOR 26,2025-06-20,"Near Stair No 04 Sukhna lake Chandi Path, Sector 26",Chandigarh Accident Report 2025,"Near Stair No 04 Sukhna lake Chandi Path, Sector 26, Chandigarh, India",,,PENDING_NOT_GEOCODED
+16,2025,100,EAST SECTOR 26,2025-09-27,"DC Turn Sector 7, Ward 1",Chandigarh Accident Report 2025,"DC Turn Sector 7, Ward 1, Chandigarh, India",,,PENDING_NOT_GEOCODED
+17,2025,130,EAST SECTOR 26,2025-12-02,"Near House No 101 BDC Sector 26E, CHANDIGARH",Chandigarh Accident Report 2025,"Near House No 101 BDC Sector 26E, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+18,2025,5,PS INDUSTRIAL AREA,2025-01-14,"Booth Market Sector 29/C, Ward 20 CHANDIGARH",Chandigarh Accident Report 2025,"Booth Market Sector 29/C, Ward 20 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+19,2025,14,PS INDUSTRIAL AREA,2025-02-09,Infront of Centra Mall Light,Chandigarh Accident Report 2025,"Infront of Centra Mall Light, Chandigarh, India",,,PENDING_NOT_GEOCODED
+20,2025,19,PS INDUSTRIAL AREA,2025-02-15,Dividing Road Sector 29/30 Near H No1523/1,Chandigarh Accident Report 2025,"Dividing Road Sector 29/30 Near H No1523/1, Chandigarh, India",,,PENDING_NOT_GEOCODED
+21,2025,22,PS INDUSTRIAL AREA,2025-02-25,Centra Mall Light Point,Chandigarh Accident Report 2025,"Centra Mall Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+22,2025,25,PS INDUSTRIAL AREA,2025-03-09,TRIBUNE CHOWK SLIP ROAD NEAR HOTEL NOVOTAL,Chandigarh Accident Report 2025,"TRIBUNE CHOWK SLIP ROAD NEAR HOTEL NOVOTAL, Chandigarh, India",,,PENDING_NOT_GEOCODED
+23,2025,27,PS INDUSTRIAL AREA,2025-03-21,"Near Parking CBI Office Sector 30, CHANDIGARH",Chandigarh Accident Report 2025,"Near Parking CBI Office Sector 30, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+24,2025,33,PS INDUSTRIAL AREA,2025-05-02,Sector 29/30 Dividing Road,Chandigarh Accident Report 2025,"Sector 29/30 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+25,2025,35,PS INDUSTRIAL AREA,2025-05-13,CBI Colony CHANDIGARH,Chandigarh Accident Report 2025,"CBI Colony CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+26,2025,37,PS INDUSTRIAL AREA,2025-05-19,"GMCH Sector 32, Chowk towards Near Sector 29/30 Light Point CHANDIGARH",Chandigarh Accident Report 2025,"GMCH Sector 32, Chowk towards Near Sector 29/30 Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+27,2025,42,PS INDUSTRIAL AREA,2025-05-30,"Near Sai Baba Mandir,",Chandigarh Accident Report 2025,"Near Sai Baba Mandir,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+28,2025,46,PS INDUSTRIAL AREA,2025-06-08,"Road Near Geeta Press Ind/Area Phase 1,",Chandigarh Accident Report 2025,"Road Near Geeta Press Ind/Area Phase 1,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+29,2025,58,PS INDUSTRIAL AREA,2025-06-25,"ITI Light Point Ind Area PH I Purv Marg, Sector 28 CHANDIGARH",Chandigarh Accident Report 2025,"ITI Light Point Ind Area PH I Purv Marg, Sector 28 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+30,2025,86,PS INDUSTRIAL AREA,2025-08-27,"Phase 1, Ward 20",Chandigarh Accident Report 2025,"Phase 1, Ward 20, Chandigarh, India",,,PENDING_NOT_GEOCODED
+31,2025,89,PS INDUSTRIAL AREA,2025-09-13,b/w Centra mall L/P to ITI L/P Purv Marg CHANDIGARH,Chandigarh Accident Report 2025,"b/w Centra mall L/P to ITI L/P Purv Marg CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+32,2025,90,PS INDUSTRIAL AREA,2025-09-15,SlipRoad near HalloMajra Chowk CHANDIGARH,Chandigarh Accident Report 2025,"SlipRoad near HalloMajra Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+33,2025,97,PS INDUSTRIAL AREA,2025-11-04,"In Front of H No 1042, Ground Gas Colony, Village Dariya",Chandigarh Accident Report 2025,"In Front of H No 1042, Ground Gas Colony, Village Dariya, Chandigarh, India",,,PENDING_NOT_GEOCODED
+34,2025,113,PS INDUSTRIAL AREA,2025-12-04,"Plot No 701 Industrial Area Phase 1,",Chandigarh Accident Report 2025,"Plot No 701 Industrial Area Phase 1,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+35,2025,9,MANI MAJRA,2025-02-12,KALAGRAM LIGHT POINT MANIMAJRA CHANDIGARH,Chandigarh Accident Report 2025,"KALAGRAM LIGHT POINT MANIMAJRA CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+36,2025,18,MANI MAJRA,2025-03-25,Labour chowk Manimajra,Chandigarh Accident Report 2025,"Labour chowk Manimajra, Chandigarh, India",,,PENDING_NOT_GEOCODED
+37,2025,19,MANI MAJRA,2025-03-25,Near HNo 6128 Duplex MHC,Chandigarh Accident Report 2025,"Near HNo 6128 Duplex MHC, Chandigarh, India",,,PENDING_NOT_GEOCODED
+38,2025,27,MANI MAJRA,2025-04-13,NEAR TUBEWELL POCKET NO 3 MHC CHANDIGARH,Chandigarh Accident Report 2025,"NEAR TUBEWELL POCKET NO 3 MHC CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+39,2025,69,MANI MAJRA,2025-08-18,HOUSING BOARD LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2025,"HOUSING BOARD LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+41,2025,88,MANI MAJRA,2025-11-01,BSNL Exchange Gobindpura,Chandigarh Accident Report 2025,"BSNL Exchange Gobindpura, Chandigarh, India",,,PENDING_NOT_GEOCODED
+42,2025,2,P.S.NORTH,2025-01-02,Matka Chowk towards Sec-9,Chandigarh Accident Report 2025,"Matka Chowk towards Sec-9, Chandigarh, India",,,PENDING_NOT_GEOCODED
+43,2025,21,P.S.NORTH,2025-03-11,Sector-3-4/9-10 round About,Chandigarh Accident Report 2025,"Sector-3-4/9-10 round About, Chandigarh, India",,,PENDING_NOT_GEOCODED
+44,2025,27,P.S.NORTH,2025-03-22,near Small Chowk,Chandigarh Accident Report 2025,"near Small Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+46,2025,31,P.S.NORTH,2025-04-23,NEAR WATER TANK SECTOR 4/9 Dividing Road,Chandigarh Accident Report 2025,"NEAR WATER TANK SECTOR 4/9 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+47,2025,34,P.S.NORTH,2025-05-01,LAYAL FARAM ROAD NAYA GOAN TO CHANDIGARH,Chandigarh Accident Report 2025,"LAYAL FARAM ROAD NAYA GOAN TO CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+48,2025,36,P.S.NORTH,2025-05-12,Sector 9/10Dividing Road Back Side PHQ CHANDIGARH,Chandigarh Accident Report 2025,"Sector 9/10Dividing Road Back Side PHQ CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+49,2025,53,P.S.NORTH,2025-06-23,Back Side Haryana and Punjab Secretariat CHANDIGARH,Chandigarh Accident Report 2025,"Back Side Haryana and Punjab Secretariat CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+50,2025,77,P.S.NORTH,2025-09-06,NEAR TOURISM OFFICE,Chandigarh Accident Report 2025,"NEAR TOURISM OFFICE, Chandigarh, India",,,PENDING_NOT_GEOCODED
+51,2025,88,P.S.NORTH,2025-11-16,"Sector 17, Ward 3",Chandigarh Accident Report 2025,"Sector 17, Ward 3, Chandigarh, India",,,PENDING_NOT_GEOCODED
+52,2025,91,P.S.NORTH,2025-11-26,petrol pump sec 10 Chd,Chandigarh Accident Report 2025,"petrol pump sec 10 Chd, Chandigarh, India",,,PENDING_NOT_GEOCODED
+53,2025,14,PS,2025-02-15,NEAR H NO 2070,Chandigarh Accident Report 2025,"NEAR H NO 2070, Chandigarh, India",,,PENDING_NOT_GEOCODED
+54,2025,28,PS,2025-04-30,"Sector 18, 19, 20 and 21 Sector 21 CHANDIGARH",Chandigarh Accident Report 2025,"Sector 18, 19, 20 and 21 Sector 21 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+55,2025,65,PS,2025-11-06,Sector- 19/27 Dividing Road Sector-19 CHANDIGARH,Chandigarh Accident Report 2025,"Sector- 19/27 Dividing Road Sector-19 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+56,2025,67,PS,2025-11-14,Ward 17 Sector 18,Chandigarh Accident Report 2025,"Ward 17 Sector 18, Chandigarh, India",,,PENDING_NOT_GEOCODED
+57,2025,68,PS,2025-11-15,Sector 20 CHANDIGARH,Chandigarh Accident Report 2025,"Sector 20 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+58,2025,69,PS,2025-11-20,"Ward 16 Sector 20,",Chandigarh Accident Report 2025,"Ward 16 Sector 20,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+59,2025,13,SOUTH SECTOR 34,2025-01-26,near H No 4260 sector 46,Chandigarh Accident Report 2025,"near H No 4260 sector 46, Chandigarh, India",,,PENDING_NOT_GEOCODED
+60,2025,32,SOUTH SECTOR 34,2025-02-28,"sector 32,33,45,46 round about",Chandigarh Accident Report 2025,"sector 32,33,45,46 round about, Chandigarh, India",,,PENDING_NOT_GEOCODED
+62,2025,57,SOUTH SECTOR 34,2025-04-09,Sector 33/34 Light Point,Chandigarh Accident Report 2025,"Sector 33/34 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+63,2025,60,SOUTH SECTOR 34,2025-04-15,near Govt Scool sector 45 A,Chandigarh Accident Report 2025,"near Govt Scool sector 45 A, Chandigarh, India",,,PENDING_NOT_GEOCODED
+64,2025,92,SOUTH SECTOR 34,2025-06-21,Sector 32/33/45/46 Chowk,Chandigarh Accident Report 2025,"Sector 32/33/45/46 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+65,2025,101,SOUTH SECTOR 34,2025-07-12,"32/33, 45/46 Chowk",Chandigarh Accident Report 2025,"32/33, 45/46 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+66,2025,102,SOUTH SECTOR 34,2025-07-12,34-44-45 Chowk CHANDIGARH,Chandigarh Accident Report 2025,"34-44-45 Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+67,2025,157,SOUTH SECTOR 34,2025-10-05,Near 31/32 Light Point Near Fire Station Sector 32 CHANDIGARH,Chandigarh Accident Report 2025,"Near 31/32 Light Point Near Fire Station Sector 32 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+68,2025,158,SOUTH SECTOR 34,2025-10-06,Infront of Govt Senior Secondary School,Chandigarh Accident Report 2025,"Infront of Govt Senior Secondary School, Chandigarh, India",,,PENDING_NOT_GEOCODED
+70,2025,161,SOUTH SECTOR 34,2025-10-11,Sector 32/33/20/30 Chowk,Chandigarh Accident Report 2025,"Sector 32/33/20/30 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+71,2025,163,SOUTH SECTOR 34,2025-10-15,sector 45/46 Dividing road sector 45 Side near Dev Samaj,Chandigarh Accident Report 2025,"sector 45/46 Dividing road sector 45 Side near Dev Samaj, Chandigarh, India",,,PENDING_NOT_GEOCODED
+73,2025,187,SOUTH SECTOR 34,2025-11-24,Near Gate No 1 CHANDIGARH,Chandigarh Accident Report 2025,"Near Gate No 1 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+74,2025,189,SOUTH SECTOR 34,2025-11-29,Sector 45/46 Light point,Chandigarh Accident Report 2025,"Sector 45/46 Light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+75,2025,1,SECTOR-31,2025-01-02,Near Hallo Majra light point,Chandigarh Accident Report 2025,"Near Hallo Majra light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+77,2025,24,SECTOR-31,2025-01-26,main gate 3brd air force,Chandigarh Accident Report 2025,"main gate 3brd air force, Chandigarh, India",,,PENDING_NOT_GEOCODED
+78,2025,35,SECTOR-31,2025-02-04,Airport Light to CHANDIGARH,Chandigarh Accident Report 2025,"Airport Light to CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+79,2025,55,SECTOR-31,2025-03-14,Zirakpur Barrier CHANDIGARH,Chandigarh Accident Report 2025,"Zirakpur Barrier CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+80,2025,61,SECTOR-31,2025-03-25,Near Tata motors Service,Chandigarh Accident Report 2025,"Near Tata motors Service, Chandigarh, India",,,PENDING_NOT_GEOCODED
+81,2025,69,SECTOR-31,2025-04-05,Zirakpur Barrier Outer road Near CRPF Camp,Chandigarh Accident Report 2025,"Zirakpur Barrier Outer road Near CRPF Camp, Chandigarh, India",,,PENDING_NOT_GEOCODED
+82,2025,126,SECTOR-31,2025-07-06,Near Delhi Sweets Ind/Area Ph,Chandigarh Accident Report 2025,"Near Delhi Sweets Ind/Area Ph, Chandigarh, India",,,PENDING_NOT_GEOCODED
+91,2025,237,SECTOR-31,2025-12-17,NearTribune Chowk towards,Chandigarh Accident Report 2025,"NearTribune Chowk towards, Chandigarh, India",,,PENDING_NOT_GEOCODED
+94,2025,5,WEST SECTOR 11,2025-01-17,"Pashchim Marg, Sector 25",Chandigarh Accident Report 2025,"Pashchim Marg, Sector 25, Chandigarh, India",,,PENDING_NOT_GEOCODED
+95,2025,9,WEST SECTOR 11,2025-01-28,"Sector 1, Ward 1 CHANDIGARH",Chandigarh Accident Report 2025,"Sector 1, Ward 1 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+96,2025,16,WEST SECTOR 11,2025-02-14,"Dhillon, Sector 1 CHANDIGARH",Chandigarh Accident Report 2025,"Dhillon, Sector 1 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+97,2025,35,WEST SECTOR 11,2025-03-08,Dhanas Lake Road Near Khuda Lahora Bridge,Chandigarh Accident Report 2025,"Dhanas Lake Road Near Khuda Lahora Bridge, Chandigarh, India",,,PENDING_NOT_GEOCODED
+98,2025,42,WEST SECTOR 11,2025-03-17,Near Wine Shop Market Sector 15 CHANDIGARH,Chandigarh Accident Report 2025,"Near Wine Shop Market Sector 15 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+99,2025,45,WEST SECTOR 11,2025-03-21,"24/25 Light Point, Sector 24",Chandigarh Accident Report 2025,"24/25 Light Point, Sector 24, Chandigarh, India",,,PENDING_NOT_GEOCODED
+100,2025,54,WEST SECTOR 11,2025-04-05,Khuda Lahoda to Dhanas road,Chandigarh Accident Report 2025,"Khuda Lahoda to Dhanas road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+101,2025,61,WEST SECTOR 11,2025-04-24,"Panjab University, Vidya Marg",Chandigarh Accident Report 2025,"Panjab University, Vidya Marg, Chandigarh, India",,,PENDING_NOT_GEOCODED
+102,2025,64,WEST SECTOR 11,2025-05-02,Khuda Lahora to Naya Gaon Road Near Govt Model High School CHANDIGARH,Chandigarh Accident Report 2025,"Khuda Lahora to Naya Gaon Road Near Govt Model High School CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+103,2025,67,WEST SECTOR 11,2025-05-07,"KV Light/P Sector 12,Ward 2",Chandigarh Accident Report 2025,"KV Light/P Sector 12,Ward 2, Chandigarh, India",,,PENDING_NOT_GEOCODED
+104,2025,76,WEST SECTOR 11,2025-05-27,PGI CHOWK SECTOR 11,Chandigarh Accident Report 2025,"PGI CHOWK SECTOR 11, Chandigarh, India",,,PENDING_NOT_GEOCODED
+105,2025,84,WEST SECTOR 11,2025-06-06,Road Nayagaon to Khuda Alisher Near Yellow Hotal Nayagaon CHANDIGARH,Chandigarh Accident Report 2025,"Road Nayagaon to Khuda Alisher Near Yellow Hotal Nayagaon CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+106,2025,91,WEST SECTOR 11,2025-06-18,Near Nayagaon Barrier,Chandigarh Accident Report 2025,"Near Nayagaon Barrier, Chandigarh, India",,,PENDING_NOT_GEOCODED
+107,2025,116,WEST SECTOR 11,2025-07-18,Near 66 KV Light Point,Chandigarh Accident Report 2025,"Near 66 KV Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+108,2025,117,WEST SECTOR 11,2025-07-21,PGI GATE NO 4 SECTOR 11/12 DIVIDNG CHANDIGARH,Chandigarh Accident Report 2025,"PGI GATE NO 4 SECTOR 11/12 DIVIDNG CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+109,2025,119,WEST SECTOR 11,2025-07-21,INFRONT OF HOUSE 225 SECTOR 15 A CHANDIGARH,Chandigarh Accident Report 2025,"INFRONT OF HOUSE 225 SECTOR 15 A CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+110,2025,121,WEST SECTOR 11,2025-08-01,"Ward 2, Chandigarh",Chandigarh Accident Report 2025,"Ward 2, Chandigarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+111,2025,141,WEST SECTOR 11,2025-09-06,"Madhya Marg, Sector 12",Chandigarh Accident Report 2025,"Madhya Marg, Sector 12, Chandigarh, India",,,PENDING_NOT_GEOCODED
+112,2025,145,WEST SECTOR 11,2025-09-13,NEAR CHOUDHARY MEDICAL STORE SECTOR 15,Chandigarh Accident Report 2025,"NEAR CHOUDHARY MEDICAL STORE SECTOR 15, Chandigarh, India",,,PENDING_NOT_GEOCODED
+113,2025,147,WEST SECTOR 11,2025-09-15,"Udyan Path, Sector 15",Chandigarh Accident Report 2025,"Udyan Path, Sector 15, Chandigarh, India",,,PENDING_NOT_GEOCODED
+114,2025,158,WEST SECTOR 11,2025-10-18,Near Dhanas Lake,Chandigarh Accident Report 2025,"Near Dhanas Lake, Chandigarh, India",,,PENDING_NOT_GEOCODED
+115,2025,163,WEST SECTOR 11,2025-10-30,15/16 Light Point CHANDIGARH,Chandigarh Accident Report 2025,"15/16 Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+116,2025,172,WEST SECTOR 11,2025-11-11,Khuda Lahora to Naya Gayagaon CHANDIGARH,Chandigarh Accident Report 2025,"Khuda Lahora to Naya Gayagaon CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+117,2025,183,WEST SECTOR 11,2025-12-04,Sec 15 A CHANDIGARH,Chandigarh Accident Report 2025,"Sec 15 A CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+118,2025,188,WEST SECTOR 11,2025-12-11,CTP 24/23 Dividing road,Chandigarh Accident Report 2025,"CTP 24/23 Dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+120,2025,38,SECTOR-36,2025-02-24,"Main road near D Park Sector 52, Ward 12 CHANDIGARH",Chandigarh Accident Report 2025,"Main road near D Park Sector 52, Ward 12 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+121,2025,42,SECTOR-36,2025-03-03,"Exit gate, Bus Stand CHANDIGARH",Chandigarh Accident Report 2025,"Exit gate, Bus Stand CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+122,2025,48,SECTOR-36,2025-03-07,Entry Gate CHANDIGARH,Chandigarh Accident Report 2025,"Entry Gate CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+123,2025,53,SECTOR-36,2025-03-09,D Park Turn Sector 52,Chandigarh Accident Report 2025,"D Park Turn Sector 52, Chandigarh, India",,,PENDING_NOT_GEOCODED
+124,2025,55,SECTOR-36,2025-03-11,Near 1510 Sector-43 Cbandigarh CHANDIGARH,Chandigarh Accident Report 2025,"Near 1510 Sector-43 Cbandigarh CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+125,2025,94,SECTOR-36,2025-04-05,Sector 43-44 Light Point Sector-43 CHANDIGARH,Chandigarh Accident Report 2025,"Sector 43-44 Light Point Sector-43 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+126,2025,108,SECTOR-36,2025-04-18,Infront of Entry Gate Local Bus Stande ISBT Sec-43,Chandigarh Accident Report 2025,"Infront of Entry Gate Local Bus Stande ISBT Sec-43, Chandigarh, India",,,PENDING_NOT_GEOCODED
+127,2025,121,SECTOR-36,2025-05-19,Infront of ISBT-43 Sector-43/52 Dividing Road CHANDIGARH,Chandigarh Accident Report 2025,"Infront of ISBT-43 Sector-43/52 Dividing Road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+130,2025,150,SECTOR-36,2025-07-03,Infront of Topiary Garden,Chandigarh Accident Report 2025,"Infront of Topiary Garden, Chandigarh, India",,,PENDING_NOT_GEOCODED
+131,2025,152,SECTOR-36,2025-07-05,Kajheri Chowk Slip Road Sec43,Chandigarh Accident Report 2025,"Kajheri Chowk Slip Road Sec43, Chandigarh, India",,,PENDING_NOT_GEOCODED
+132,2025,181,SECTOR-36,2025-08-22,Flower Market CHANDIGARH,Chandigarh Accident Report 2025,"Flower Market CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+133,2025,190,SECTOR-36,2025-09-13,"Sector 43, Ward 12",Chandigarh Accident Report 2025,"Sector 43, Ward 12, Chandigarh, India",,,PENDING_NOT_GEOCODED
+135,2025,194,SECTOR-36,2025-09-23,Kisan Bhawan Chowk Sector 22 Side CHANDIGARH,Chandigarh Accident Report 2025,"Kisan Bhawan Chowk Sector 22 Side CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+136,2025,197,SECTOR-36,2025-09-25,52/53 Road CHANDIGARH,Chandigarh Accident Report 2025,"52/53 Road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+137,2025,213,SECTOR-36,2025-10-18,Back side parking,Chandigarh Accident Report 2025,"Back side parking, Chandigarh, India",,,PENDING_NOT_GEOCODED
+138,2025,223,SECTOR-36,2025-11-04,Kajheri chowk CHANDIGARH,Chandigarh Accident Report 2025,"Kajheri chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+139,2025,239,SECTOR-36,2025-11-24,"Dakshin Marg, Sector 35",Chandigarh Accident Report 2025,"Dakshin Marg, Sector 35, Chandigarh, India",,,PENDING_NOT_GEOCODED
+140,2025,240,SECTOR-36,2025-11-25,"23/36 Dividing road Dakshin Marg, Sector 23 CHANDIGARH",Chandigarh Accident Report 2025,"23/36 Dividing road Dakshin Marg, Sector 23 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+141,2025,255,SECTOR-36,2025-12-09,"Dakshin Marg, Sector 23/36 D/R",Chandigarh Accident Report 2025,"Dakshin Marg, Sector 23/36 D/R, Chandigarh, India",,,PENDING_NOT_GEOCODED
+142,2025,258,SECTOR-36,2025-12-12,Near Attawa chowk,Chandigarh Accident Report 2025,"Near Attawa chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+143,2025,266,SECTOR-36,2025-12-27,42/43 Dividing road,Chandigarh Accident Report 2025,"42/43 Dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+144,2025,3,SECTOR-39,2025-01-02,Sec 37/38 dividing road Near 37/38/24/25 Bhaskar Chowk,Chandigarh Accident Report 2025,"Sec 37/38 dividing road Near 37/38/24/25 Bhaskar Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+145,2025,4,SECTOR-39,2025-01-03,"Sec 40/41/54/55 Chowk Towards Sector 55, Ward 11",Chandigarh Accident Report 2025,"Sec 40/41/54/55 Chowk Towards Sector 55, Ward 11, Chandigarh, India",,,PENDING_NOT_GEOCODED
+146,2025,12,SECTOR-39,2025-01-27,Near Sent Piter School,Chandigarh Accident Report 2025,"Near Sent Piter School, Chandigarh, India",,,PENDING_NOT_GEOCODED
+147,2025,18,SECTOR-39,2025-02-01,Road near market Sec 40B/Sec 40C CHANDIGARH,Chandigarh Accident Report 2025,"Road near market Sec 40B/Sec 40C CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+148,2025,25,SECTOR-39,2025-02-13,"Sector 55/56/39/40 Chowk, towards Sec 55 side,",Chandigarh Accident Report 2025,"Sector 55/56/39/40 Chowk, towards Sec 55 side,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+149,2025,57,SECTOR-39,2025-04-18,Infront of Both No 303 Sector 37D CHANDIGARH,Chandigarh Accident Report 2025,"Infront of Both No 303 Sector 37D CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+150,2025,68,SECTOR-39,2025-05-25,"Sector 39/40 light point,",Chandigarh Accident Report 2025,"Sector 39/40 light point,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+151,2025,74,SECTOR-39,2025-06-06,Near Park Sector 38C,Chandigarh Accident Report 2025,"Near Park Sector 38C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+152,2025,89,SECTOR-39,2025-07-06,Near Public park Near Bus stop Sector 39 CHANDIGARH,Chandigarh Accident Report 2025,"Near Public park Near Bus stop Sector 39 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+153,2025,94,SECTOR-39,2025-07-16,Sec 25/38 Dividing Road Near Bhaskar Chowk CHANDIGARH,Chandigarh Accident Report 2025,"Sec 25/38 Dividing Road Near Bhaskar Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+154,2025,107,SECTOR-39,2025-08-14,Near bus stop Sector 56/122 Dividing road CHANDIGARH,Chandigarh Accident Report 2025,"Near bus stop Sector 56/122 Dividing road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+155,2025,113,SECTOR-39,2025-08-24,"Sector 40/41 Light Point Sector 41, Ward 10 CHANDIGARH",Chandigarh Accident Report 2025,"Sector 40/41 Light Point Sector 41, Ward 10 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+156,2025,124,SECTOR-39,2025-09-24,"Sector 39/40/55/56 Chowk Pashchim Marg, Sector 40",Chandigarh Accident Report 2025,"Sector 39/40/55/56 Chowk Pashchim Marg, Sector 40, Chandigarh, India",,,PENDING_NOT_GEOCODED
+157,2025,126,SECTOR-39,2025-10-02,"Near Chowk Sector 41/42/53/54, CHANDIGARH",Chandigarh Accident Report 2025,"Near Chowk Sector 41/42/53/54, CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+158,2025,130,SECTOR-39,2025-10-21,Sector 39/40 Light Point,Chandigarh Accident Report 2025,"Sector 39/40 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+159,2025,144,SECTOR-39,2025-12-14,38-40-41 Sector 37 Side,Chandigarh Accident Report 2025,"38-40-41 Sector 37 Side, Chandigarh, India",,,PENDING_NOT_GEOCODED
+160,2025,8,SARANGPUR,2025-01-15,infront of namdhari marble dhanas CHANDIGARH,Chandigarh Accident Report 2025,"infront of namdhari marble dhanas CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+161,2025,13,SARANGPUR,2025-02-05,Near Milk Colony Light Point,Chandigarh Accident Report 2025,"Near Milk Colony Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+162,2025,34,SARANGPUR,2025-05-06,"main gate botanical garden Sarangpur, Chandigarh",Chandigarh Accident Report 2025,"main gate botanical garden Sarangpur, Chandigarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+163,2025,79,SARANGPUR,2025-09-22,Toga Light Point CHANDIGARH,Chandigarh Accident Report 2025,"Toga Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+164,2025,1,MAULI,2025-01-07,T Point Raipur Kalan,Chandigarh Accident Report 2025,"T Point Raipur Kalan, Chandigarh, India",,,PENDING_NOT_GEOCODED
+165,2025,13,MAULI,2025-01-27,HALLO MAJRA LIGHT POINT,Chandigarh Accident Report 2025,"HALLO MAJRA LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+166,2025,53,MAULI,2025-07-03,Near Hallo Majra Light Point,Chandigarh Accident Report 2025,"Near Hallo Majra Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+167,2025,93,MAULI,2025-08-26,Slip Road Near Hallomajra Light Point CHANDIGARH,Chandigarh Accident Report 2025,"Slip Road Near Hallomajra Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+168,2025,100,MAULI,2025-09-09,Foothpath near HNo 1873,Chandigarh Accident Report 2025,"Foothpath near HNo 1873, Chandigarh, India",,,PENDING_NOT_GEOCODED
+169,2025,120,MAULI,2025-11-20,"Rajiv Colony Road,",Chandigarh Accident Report 2025,"Rajiv Colony Road,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+170,2025,125,MAULI,2025-12-01,"Near Nirankari Bhawan, Mauli Jagran CHANDIGARH",Chandigarh Accident Report 2025,"Near Nirankari Bhawan, Mauli Jagran CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+171,2025,28,I T PARK,2025-04-03,GANESH NURSARY SHASTRI NAGARMM CHANDIGARH,Chandigarh Accident Report 2025,"GANESH NURSARY SHASTRI NAGARMM CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+173,2025,32,MALOYA,2025-03-12,Near MRF Garbage Dadu majra CHANDIGARH,Chandigarh Accident Report 2025,"Near MRF Garbage Dadu majra CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+174,2025,38,MALOYA,2025-03-31,NEAR DHANAS BRIDGE,Chandigarh Accident Report 2025,"NEAR DHANAS BRIDGE, Chandigarh, India",,,PENDING_NOT_GEOCODED
+175,2025,44,MALOYA,2025-04-21,"Ward 7, Chandigarh",Chandigarh Accident Report 2025,"Ward 7, Chandigarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+176,2025,55,MALOYA,2025-05-17,"Sector 39, Ward 9",Chandigarh Accident Report 2025,"Sector 39, Ward 9, Chandigarh, India",,,PENDING_NOT_GEOCODED
+177,2025,107,MALOYA,2025-08-22,Near Karan Taxi Stand,Chandigarh Accident Report 2025,"Near Karan Taxi Stand, Chandigarh, India",,,PENDING_NOT_GEOCODED
+178,2025,109,MALOYA,2025-09-04,"Maloya, Ward 6 CHANDIGARH",Chandigarh Accident Report 2025,"Maloya, Ward 6 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+179,2025,115,MALOYA,2025-09-19,Infront of Gurudwara Santsar Sahib Sec-38W CHANDIGARH,Chandigarh Accident Report 2025,"Infront of Gurudwara Santsar Sahib Sec-38W CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+180,2025,129,MALOYA,2025-10-28,NEAR OLD GURUDAWARA,Chandigarh Accident Report 2025,"NEAR OLD GURUDAWARA, Chandigarh, India",,,PENDING_NOT_GEOCODED
+182,2025,146,MALOYA,2025-11-30,Infront ShootingRange Sec-25,Chandigarh Accident Report 2025,"Infront ShootingRange Sec-25, Chandigarh, India",,,PENDING_NOT_GEOCODED
+183,2025,154,MALOYA,2025-12-25,"Sector 38 West, Ward 8",Chandigarh Accident Report 2025,"Sector 38 West, Ward 8, Chandigarh, India",,,PENDING_NOT_GEOCODED
+184,2025,4,SECTOR 49,2025-01-10,T point Near Wine shop Sector 48,Chandigarh Accident Report 2025,"T point Near Wine shop Sector 48, Chandigarh, India",,,PENDING_NOT_GEOCODED
+185,2025,7,SECTOR 49,2025-01-27,near DISPENSARY,Chandigarh Accident Report 2025,"near DISPENSARY, Chandigarh, India",,,PENDING_NOT_GEOCODED
+187,2025,43,SECTOR 49,2025-07-10,"Near Govt School, Near Progressive Society",Chandigarh Accident Report 2025,"Near Govt School, Near Progressive Society, Chandigarh, India",,,PENDING_NOT_GEOCODED
+188,2025,51,SECTOR 49,2025-08-03,45/46 49/50 Gaushala Chowk,Chandigarh Accident Report 2025,"45/46 49/50 Gaushala Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+189,2025,56,SECTOR 49,2025-08-17,Near Chowk Sector 45/46/49/50,Chandigarh Accident Report 2025,"Near Chowk Sector 45/46/49/50, Chandigarh, India",,,PENDING_NOT_GEOCODED
+1,2026,98,CENTRAL SECTOR 17,2026-07-30,Sec 17/18 Dividing Road,Chandigarh Accident Report 2026,"Sec 17/18 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+2,2026,127,CENTRAL SECTOR 17,2026-09-16,Slip Road Kisan Bhawan Chowk Sector 23 CHANDIGARH,Chandigarh Accident Report 2026,"Slip Road Kisan Bhawan Chowk Sector 23 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+3,2026,146,CENTRAL SECTOR 17,2026-10-13,Near ISBT Outer Gate Sec-17,Chandigarh Accident Report 2026,"Near ISBT Outer Gate Sec-17, Chandigarh, India",,,PENDING_NOT_GEOCODED
+5,2026,152,CENTRAL SECTOR 17,2026-10-31,"Jan Marg, Sector 16",Chandigarh Accident Report 2026,"Jan Marg, Sector 16, Chandigarh, India",,,PENDING_NOT_GEOCODED
+6,2026,29,EAST SECTOR 26,2026-02-20,"Sector 26E, Ward 19",Chandigarh Accident Report 2026,"Sector 26E, Ward 19, Chandigarh, India",,,PENDING_NOT_GEOCODED
+7,2026,37,EAST SECTOR 26,2026-04-04,Near Union Bank Madhya Marg,Chandigarh Accident Report 2026,"Near Union Bank Madhya Marg, Chandigarh, India",,,PENDING_NOT_GEOCODED
+8,2026,43,EAST SECTOR 26,2026-04-18,"Near Kirpal Aasharam Dividing Road 27/28, Sector-27",Chandigarh Accident Report 2026,"Near Kirpal Aasharam Dividing Road 27/28, Sector-27, Chandigarh, India",,,PENDING_NOT_GEOCODED
+9,2026,60,EAST SECTOR 26,2026-05-16,Near patrol Pump Madhya Marg Sec-28B CHANDIGARH,Chandigarh Accident Report 2026,"Near patrol Pump Madhya Marg Sec-28B CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+10,2026,69,EAST SECTOR 26,2026-05-30,near jain mandhir,Chandigarh Accident Report 2026,"near jain mandhir, Chandigarh, India",,,PENDING_NOT_GEOCODED
+11,2026,89,EAST SECTOR 26,2026-07-12,KOMO House CHANDIGARH,Chandigarh Accident Report 2026,"KOMO House CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+12,2026,90,EAST SECTOR 26,2026-07-12,in front of La Villa club back side showroom CHANDIGARH,Chandigarh Accident Report 2026,"in front of La Villa club back side showroom CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+13,2026,92,EAST SECTOR 26,2026-07-16,near Petrol Pump,Chandigarh Accident Report 2026,"near Petrol Pump, Chandigarh, India",,,PENDING_NOT_GEOCODED
+14,2026,94,EAST SECTOR 26,2026-07-20,Police station east chowk,Chandigarh Accident Report 2026,"Police station east chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+15,2026,101,EAST SECTOR 26,2026-08-09,Near Market Committee office Sector 26 CHANDIGARH,Chandigarh Accident Report 2026,"Near Market Committee office Sector 26 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+17,2026,13,PS INDUSTRIAL AREA,2026-01-24,Near Beat Box Sector 30,Chandigarh Accident Report 2026,"Near Beat Box Sector 30, Chandigarh, India",,,PENDING_NOT_GEOCODED
+18,2026,25,PS INDUSTRIAL AREA,2026-02-05,plot no 71 CHANDIGARH,Chandigarh Accident Report 2026,"plot no 71 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+19,2026,30,PS INDUSTRIAL AREA,2026-02-14,"Near Plot no 141,142",Chandigarh Accident Report 2026,"Near Plot no 141,142, Chandigarh, India",,,PENDING_NOT_GEOCODED
+20,2026,41,PS INDUSTRIAL AREA,2026-04-16,near IndusInd Bank,Chandigarh Accident Report 2026,"near IndusInd Bank, Chandigarh, India",,,PENDING_NOT_GEOCODED
+21,2026,44,PS INDUSTRIAL AREA,2026-04-28,"Near Tribune Chowk,",Chandigarh Accident Report 2026,"Near Tribune Chowk,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+23,2026,47,PS INDUSTRIAL AREA,2026-05-10,"Phase 1, Ward 20",Chandigarh Accident Report 2026,"Phase 1, Ward 20, Chandigarh, India",,,PENDING_NOT_GEOCODED
+24,2026,53,PS INDUSTRIAL AREA,2026-05-23,ITI Light Point toward Centra Mall Light Point CHANDIGARH,Chandigarh Accident Report 2026,"ITI Light Point toward Centra Mall Light Point CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+26,2026,64,PS INDUSTRIAL AREA,2026-07-10,Near Chandigarh Sweets,Chandigarh Accident Report 2026,"Near Chandigarh Sweets, Chandigarh, India",,,PENDING_NOT_GEOCODED
+27,2026,70,PS INDUSTRIAL AREA,2026-08-11,Near SDM East Light Point,Chandigarh Accident Report 2026,"Near SDM East Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+28,2026,88,PS INDUSTRIAL AREA,2026-09-17,Near Gate no 2 Elante Mall,Chandigarh Accident Report 2026,"Near Gate no 2 Elante Mall, Chandigarh, India",,,PENDING_NOT_GEOCODED
+29,2026,101,PS INDUSTRIAL AREA,2026-10-17,Near Centra Mall Light Point,Chandigarh Accident Report 2026,"Near Centra Mall Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+30,2026,104,PS INDUSTRIAL AREA,2026-10-20,Garcha L/P Vill Daria,Chandigarh Accident Report 2026,"Garcha L/P Vill Daria, Chandigarh, India",,,PENDING_NOT_GEOCODED
+31,2026,105,PS INDUSTRIAL AREA,2026-10-26,Near Nexa Showroom,Chandigarh Accident Report 2026,"Near Nexa Showroom, Chandigarh, India",,,PENDING_NOT_GEOCODED
+34,2026,33,MANI MAJRA,2026-02-25,NEAR HOUSING BOARD L/P TO CHANDIGARH,Chandigarh Accident Report 2026,"NEAR HOUSING BOARD L/P TO CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+36,2026,55,MANI MAJRA,2026-05-15,"Back side Kabristhan,",Chandigarh Accident Report 2026,"Back side Kabristhan,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+37,2026,72,MANI MAJRA,2026-07-12,GALI NO 06 INFRONT OF PUBLIC TOILET CHANDIGARH,Chandigarh Accident Report 2026,"GALI NO 06 INFRONT OF PUBLIC TOILET CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+38,2026,4,P.S.NORTH,2026-01-16,"Sector 17, Ward 3",Chandigarh Accident Report 2026,"Sector 17, Ward 3, Chandigarh, India",,,PENDING_NOT_GEOCODED
+39,2026,14,P.S.NORTH,2026-02-06,"Vigyan Path, Sector 4",Chandigarh Accident Report 2026,"Vigyan Path, Sector 4, Chandigarh, India",,,PENDING_NOT_GEOCODED
+40,2026,16,P.S.NORTH,2026-02-15,"Sec 5/8 Divinding road Vigyan Path, Sector 5 CHANDIGARH",Chandigarh Accident Report 2026,"Sec 5/8 Divinding road Vigyan Path, Sector 5 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+41,2026,28,P.S.NORTH,2026-04-08,"Sector 5, Ward 1 CHANDIGARH",Chandigarh Accident Report 2026,"Sector 5, Ward 1 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+44,2026,36,P.S.NORTH,2026-05-03,"Sector 9, Ward 1 CHANDIGARH",Chandigarh Accident Report 2026,"Sector 9, Ward 1 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+46,2026,60,P.S.NORTH,2026-06-05,KAIMBWALA TURN,Chandigarh Accident Report 2026,"KAIMBWALA TURN, Chandigarh, India",,,PENDING_NOT_GEOCODED
+47,2026,68,P.S.NORTH,2026-06-18,"Sector-8 Inner Market, Gurudwara Road CHANDIGARH",Chandigarh Accident Report 2026,"Sector-8 Inner Market, Gurudwara Road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+50,2026,26,PS,2026-03-16,19/27 dividing road,Chandigarh Accident Report 2026,"19/27 dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+52,2026,60,PS,2026-11-05,SECTOR 20/30 LIGHT POINT,Chandigarh Accident Report 2026,"SECTOR 20/30 LIGHT POINT, Chandigarh, India",,,PENDING_NOT_GEOCODED
+53,2026,6,SOUTH SECTOR 34,2026-01-15,Sector 20/33 Dividing Road Sector 33 Side CHANDIGARH,Chandigarh Accident Report 2026,"Sector 20/33 Dividing Road Sector 33 Side CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+54,2026,18,SOUTH SECTOR 34,2026-02-04,infront of Gate no 2 GMCH Hospital CHANDIGARH,Chandigarh Accident Report 2026,"infront of Gate no 2 GMCH Hospital CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+55,2026,20,SOUTH SECTOR 34,2026-02-06,"sector 34/44 Dividing road ,",Chandigarh Accident Report 2026,"sector 34/44 Dividing road ,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+57,2026,28,SOUTH SECTOR 34,2026-02-17,Cycle Track Near Dev Samaj Collage Sector 45,Chandigarh Accident Report 2026,"Cycle Track Near Dev Samaj Collage Sector 45, Chandigarh, India",,,PENDING_NOT_GEOCODED
+58,2026,29,SOUTH SECTOR 34,2026-02-20,Sector 33/45 Dividing Road near Park Sector 33C,Chandigarh Accident Report 2026,"Sector 33/45 Dividing Road near Park Sector 33C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+59,2026,30,SOUTH SECTOR 34,2026-03-03,near sector 33/45 Light point,Chandigarh Accident Report 2026,"near sector 33/45 Light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+60,2026,33,SOUTH SECTOR 34,2026-03-05,near SD college sector 32,Chandigarh Accident Report 2026,"near SD college sector 32, Chandigarh, India",,,PENDING_NOT_GEOCODED
+61,2026,43,SOUTH SECTOR 34,2026-03-22,Sector 33/45 Dividing road towards sector 33,Chandigarh Accident Report 2026,"Sector 33/45 Dividing road towards sector 33, Chandigarh, India",,,PENDING_NOT_GEOCODED
+63,2026,52,SOUTH SECTOR 34,2026-04-15,near Market sector 34,Chandigarh Accident Report 2026,"near Market sector 34, Chandigarh, India",,,PENDING_NOT_GEOCODED
+64,2026,73,SOUTH SECTOR 34,2026-05-24,near light point Sector 33/34 dividing road CHANDIGARH,Chandigarh Accident Report 2026,"near light point Sector 33/34 dividing road CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+66,2026,104,SOUTH SECTOR 34,2026-08-03,sector 45/44 Road near AKSIPS School CHANDIGARH,Chandigarh Accident Report 2026,"sector 45/44 Road near AKSIPS School CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+67,2026,123,SOUTH SECTOR 34,2026-08-13,Near Nirman Theatre Sector 32 B/C Dividing road,Chandigarh Accident Report 2026,"Near Nirman Theatre Sector 32 B/C Dividing road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+68,2026,141,SOUTH SECTOR 34,2026-09-12,near Landmark hospital sector 33 CHANDIGARH,Chandigarh Accident Report 2026,"near Landmark hospital sector 33 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+69,2026,143,SOUTH SECTOR 34,2026-09-14,Sector 33/34 Light point,Chandigarh Accident Report 2026,"Sector 33/34 Light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+71,2026,152,SOUTH SECTOR 34,2026-09-27,Sector 33/34 Dividing Road,Chandigarh Accident Report 2026,"Sector 33/34 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+72,2026,158,SOUTH SECTOR 34,2026-10-04,Near sector 33 market,Chandigarh Accident Report 2026,"Near sector 33 market, Chandigarh, India",,,PENDING_NOT_GEOCODED
+73,2026,168,SOUTH SECTOR 34,2026-10-20,NEAR VERKA BOOTH C/D TURN SECTOR 34/C,Chandigarh Accident Report 2026,"NEAR VERKA BOOTH C/D TURN SECTOR 34/C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+74,2026,4,SECTOR-31,2026-01-14,Tribune Chowk CHANDIGARH,Chandigarh Accident Report 2026,"Tribune Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+79,2026,66,SECTOR-31,2026-04-17,Near Kalibari light Point,Chandigarh Accident Report 2026,"Near Kalibari light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+82,2026,74,SECTOR-31,2026-05-02,Hallo Majra Light point towards poultry farm Chowk,Chandigarh Accident Report 2026,"Hallo Majra Light point towards poultry farm Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+85,2026,102,SECTOR-31,2026-06-30,Hallo Majra Light Point,Chandigarh Accident Report 2026,"Hallo Majra Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+86,2026,108,SECTOR-31,2026-07-09,Near Bus Shelter,Chandigarh Accident Report 2026,"Near Bus Shelter, Chandigarh, India",,,PENDING_NOT_GEOCODED
+90,2026,131,SECTOR-31,2026-08-17,Sector 31/32 Light Point,Chandigarh Accident Report 2026,"Sector 31/32 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+94,2026,189,SECTOR-31,2026-10-11,"Main Road infront of शाय ाना Hotel, Raipur Khurd",Chandigarh Accident Report 2026,"Main Road infront of शाय ाना Hotel, Raipur Khurd, Chandigarh, India",,,PENDING_NOT_GEOCODED
+95,2026,205,SECTOR-31,2026-11-01,Ambala Road Near Tribune Chowk CHANDIGARH,Chandigarh Accident Report 2026,"Ambala Road Near Tribune Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+96,2026,6,WEST SECTOR 11,2026-01-10,GMSH Sector 16 Chowk,Chandigarh Accident Report 2026,"GMSH Sector 16 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+97,2026,26,WEST SECTOR 11,2026-01-28,Linking Road B/W KAS To kansal CHANDIGARH,Chandigarh Accident Report 2026,"Linking Road B/W KAS To kansal CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+98,2026,30,WEST SECTOR 11,2026-02-09,Near Punjab University Gate No 01 CHANDIGARH,Chandigarh Accident Report 2026,"Near Punjab University Gate No 01 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+99,2026,36,WEST SECTOR 11,2026-02-17,Near PEC Light Point,Chandigarh Accident Report 2026,"Near PEC Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+100,2026,43,WEST SECTOR 11,2026-03-05,Near 15/16 Dividing Road,Chandigarh Accident Report 2026,"Near 15/16 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+101,2026,46,WEST SECTOR 11,2026-03-14,near H 297 CHANDIGARH,Chandigarh Accident Report 2026,"near H 297 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+102,2026,53,WEST SECTOR 11,2026-04-08,SMALL CHOWK NEAR DHANAS LAKE BRIDGE,Chandigarh Accident Report 2026,"SMALL CHOWK NEAR DHANAS LAKE BRIDGE, Chandigarh, India",,,PENDING_NOT_GEOCODED
+103,2026,64,WEST SECTOR 11,2026-05-16,15/24 DIVIDING ROAD SEC 24 CHANDIGARH,Chandigarh Accident Report 2026,"15/24 DIVIDING ROAD SEC 24 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+104,2026,74,WEST SECTOR 11,2026-06-04,"Sector 14, Ward 2",Chandigarh Accident Report 2026,"Sector 14, Ward 2, Chandigarh, India",,,PENDING_NOT_GEOCODED
+105,2026,118,WEST SECTOR 11,2026-09-19,Near 14/15/24/25 Chowk,Chandigarh Accident Report 2026,"Near 14/15/24/25 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+106,2026,125,WEST SECTOR 11,2026-09-24,ROAD NEAR KAURNA SADAN SECTOR 11 CHANDIGARH,Chandigarh Accident Report 2026,"ROAD NEAR KAURNA SADAN SECTOR 11 CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+107,2026,128,WEST SECTOR 11,2026-09-25,Near Gurudwara Nayagaon road,Chandigarh Accident Report 2026,"Near Gurudwara Nayagaon road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+108,2026,5,SECTOR-36,2026-01-07,"Sector 42, Ward 10",Chandigarh Accident Report 2026,"Sector 42, Ward 10, Chandigarh, India",,,PENDING_NOT_GEOCODED
+110,2026,37,SECTOR-36,2026-03-08,Sector-43/44 Light point,Chandigarh Accident Report 2026,"Sector-43/44 Light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+111,2026,53,SECTOR-36,2026-04-02,"Chandigarh ISBT, Sector 43",Chandigarh Accident Report 2026,"Chandigarh ISBT, Sector 43, Chandigarh, India",,,PENDING_NOT_GEOCODED
+113,2026,83,SECTOR-36,2026-05-23,"Udyan Path, Sector 42",Chandigarh Accident Report 2026,"Udyan Path, Sector 42, Chandigarh, India",,,PENDING_NOT_GEOCODED
+114,2026,98,SECTOR-36,2026-06-23,Roundabout CHANDIGARH,Chandigarh Accident Report 2026,"Roundabout CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+115,2026,131,SECTOR-36,2026-08-08,Sector-41/42 Dividing Road,Chandigarh Accident Report 2026,"Sector-41/42 Dividing Road, Chandigarh, India",,,PENDING_NOT_GEOCODED
+116,2026,135,SECTOR-36,2026-08-12,"Sector 43, Ward 12",Chandigarh Accident Report 2026,"Sector 43, Ward 12, Chandigarh, India",,,PENDING_NOT_GEOCODED
+118,2026,152,SECTOR-36,2026-09-12,"Near Petrol Pump Sector 52,",Chandigarh Accident Report 2026,"Near Petrol Pump Sector 52,, Chandigarh, India",,,PENDING_NOT_GEOCODED
+119,2026,198,SECTOR-36,2026-10-31,"Shanti Path, Sector 36",Chandigarh Accident Report 2026,"Shanti Path, Sector 36, Chandigarh, India",,,PENDING_NOT_GEOCODED
+120,2026,200,SECTOR-36,2026-11-01,Near House No 2738,Chandigarh Accident Report 2026,"Near House No 2738, Chandigarh, India",,,PENDING_NOT_GEOCODED
+121,2026,3,SECTOR-39,2026-01-10,Near Light Point Sec 40/41,Chandigarh Accident Report 2026,"Near Light Point Sec 40/41, Chandigarh, India",,,PENDING_NOT_GEOCODED
+122,2026,4,SECTOR-39,2026-01-15,Sector 38/40 light point,Chandigarh Accident Report 2026,"Sector 38/40 light point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+123,2026,11,SECTOR-39,2026-01-22,Sector 40/41 Light Point,Chandigarh Accident Report 2026,"Sector 40/41 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+124,2026,20,SECTOR-39,2026-02-05,"Sector 37A, Sector 37",Chandigarh Accident Report 2026,"Sector 37A, Sector 37, Chandigarh, India",,,PENDING_NOT_GEOCODED
+125,2026,25,SECTOR-39,2026-02-17,Near petrol pump,Chandigarh Accident Report 2026,"Near petrol pump, Chandigarh, India",,,PENDING_NOT_GEOCODED
+126,2026,26,SECTOR-39,2026-02-22,Near police station sec 39A/D,Chandigarh Accident Report 2026,"Near police station sec 39A/D, Chandigarh, India",,,PENDING_NOT_GEOCODED
+127,2026,58,SECTOR-39,2026-04-22,Near Taxi Stand Sector 37C,Chandigarh Accident Report 2026,"Near Taxi Stand Sector 37C, Chandigarh, India",,,PENDING_NOT_GEOCODED
+129,2026,64,SECTOR-39,2026-05-01,Near Sec 39/40/55/56 Chowk,Chandigarh Accident Report 2026,"Near Sec 39/40/55/56 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED
+130,2026,130,SECTOR-39,2026-08-16,Near Buterla turn Sector 41,Chandigarh Accident Report 2026,"Near Buterla turn Sector 41, Chandigarh, India",,,PENDING_NOT_GEOCODED
+131,2026,134,SECTOR-39,2026-08-21,Near Bus stop Sector 40B market CHANDIGARH,Chandigarh Accident Report 2026,"Near Bus stop Sector 40B market CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+132,2026,136,SECTOR-39,2026-08-23,Near Parjapati Bhawan,Chandigarh Accident Report 2026,"Near Parjapati Bhawan, Chandigarh, India",,,PENDING_NOT_GEOCODED
+133,2026,150,SECTOR-39,2026-09-09,Infront of Fish market Near Krishna market CHANDIGARH,Chandigarh Accident Report 2026,"Infront of Fish market Near Krishna market CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+134,2026,3,SARANGPUR,2026-01-10,Near NMIMS University,Chandigarh Accident Report 2026,"Near NMIMS University, Chandigarh, India",,,PENDING_NOT_GEOCODED
+135,2026,31,SARANGPUR,2026-02-19,Near Tubewell CHANDIGARH,Chandigarh Accident Report 2026,"Near Tubewell CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+136,2026,57,SARANGPUR,2026-05-22,"DLF Mullanpur, Sarangpur",Chandigarh Accident Report 2026,"DLF Mullanpur, Sarangpur, Chandigarh, India",,,PENDING_NOT_GEOCODED
+137,2026,66,SARANGPUR,2026-07-13,Near Turn Community Center,Chandigarh Accident Report 2026,"Near Turn Community Center, Chandigarh, India",,,PENDING_NOT_GEOCODED
+139,2026,85,SARANGPUR,2026-10-05,"Khuda Lahora, Chandigarh",Chandigarh Accident Report 2026,"Khuda Lahora, Chandigarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+140,2026,11,MAULI,2026-01-13,Sunder Nagar Light Point Mauli Jagran CHANDIGARH,Chandigarh Accident Report 2026,"Sunder Nagar Light Point Mauli Jagran CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+141,2026,45,MAULI,2026-02-23,"Near H no 1868 Vikas Nagar, Mauli Jagran CHANDIGARH",Chandigarh Accident Report 2026,"Near H no 1868 Vikas Nagar, Mauli Jagran CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+142,2026,98,MAULI,2026-07-16,Road on Light Point,Chandigarh Accident Report 2026,"Road on Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+143,2026,100,MAULI,2026-07-21,Road near Idgah Dargah,Chandigarh Accident Report 2026,"Road near Idgah Dargah, Chandigarh, India",,,PENDING_NOT_GEOCODED
+144,2026,125,MAULI,2026-08-31,near Sant niraknkari Bhawan,Chandigarh Accident Report 2026,"near Sant niraknkari Bhawan, Chandigarh, India",,,PENDING_NOT_GEOCODED
+145,2026,133,MAULI,2026-09-11,near water tanker slip Road Raipur Khurd CHANDIGARH,Chandigarh Accident Report 2026,"near water tanker slip Road Raipur Khurd CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+146,2026,54,I T PARK,2026-06-10,NEAR DLF IT PARK,Chandigarh Accident Report 2026,"NEAR DLF IT PARK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+147,2026,62,I T PARK,2026-07-22,SHASTRI NAGAR LIGHT POINT CHANDIGARH,Chandigarh Accident Report 2026,"SHASTRI NAGAR LIGHT POINT CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+148,2026,84,I T PARK,2026-09-09,infront of net smart compant,Chandigarh Accident Report 2026,"infront of net smart compant, Chandigarh, India",,,PENDING_NOT_GEOCODED
+149,2026,107,I T PARK,2026-10-23,railways light point towards,Chandigarh Accident Report 2026,"railways light point towards, Chandigarh, India",,,PENDING_NOT_GEOCODED
+150,2026,37,MALOYA,2026-02-27,Near Shahpur Light Point Going Towarde25/38 Light Point,Chandigarh Accident Report 2026,"Near Shahpur Light Point Going Towarde25/38 Light Point, Chandigarh, India",,,PENDING_NOT_GEOCODED
+151,2026,45,MALOYA,2026-03-13,"25/38 light point to sahpur Sahpur Ligur Point , Sector 38",Chandigarh Accident Report 2026,"25/38 light point to sahpur Sahpur Ligur Point , Sector 38, Chandigarh, India",,,PENDING_NOT_GEOCODED
+152,2026,49,MALOYA,2026-03-24,NEAR CHANDNI CHOWK,Chandigarh Accident Report 2026,"NEAR CHANDNI CHOWK, Chandigarh, India",,,PENDING_NOT_GEOCODED
+153,2026,79,MALOYA,2026-06-06,Near Rdha Swami Satsang Bhawan Maloya CHANDIGARH,Chandigarh Accident Report 2026,"Near Rdha Swami Satsang Bhawan Maloya CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+154,2026,82,MALOYA,2026-06-12,"Ward 6, Chandigarh",Chandigarh Accident Report 2026,"Ward 6, Chandigarh, Chandigarh, India",,,PENDING_NOT_GEOCODED
+155,2026,9,SECTOR 49,2026-02-10,Sector 45/50 D/road Near Goashala Chowk CHANDIGARH,Chandigarh Accident Report 2026,"Sector 45/50 D/road Near Goashala Chowk CHANDIGARH, Chandigarh, India",,,PENDING_NOT_GEOCODED
+159,2026,58,SECTOR 49,2026-10-09,Sector 45/46/50/49 Chowk,Chandigarh Accident Report 2026,"Sector 45/46/50/49 Chowk, Chandigarh, India",,,PENDING_NOT_GEOCODED

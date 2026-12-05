@@ -1,0 +1,162 @@
+{
+  "source": "news_incident_master_1516.csv",
+  "source_records": 1516,
+  "usable_text_records": 1516,
+  "excluded_empty_or_short_text": 0,
+  "method": "TF-IDF (unigrams+bigrams) + KMeans",
+  "k": 8,
+  "silhouette_cosine": 0.0559,
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "records": 196,
+      "top_terms": [
+        "theft",
+        "theft property",
+        "property",
+        "snatching",
+        "robbery",
+        "mohali",
+        "police",
+        "chandigarh",
+        "held",
+        "stolen",
+        "arrested",
+        "case"
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "records": 43,
+      "top_terms": [
+        "office",
+        "stabbed",
+        "woman",
+        "mohali office",
+        "woman stabbed",
+        "murder",
+        "death",
+        "stabbed death",
+        "ex",
+        "mohali",
+        "fatal",
+        "murder fatal"
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "records": 407,
+      "top_terms": [
+        "crime",
+        "crime general",
+        "general",
+        "times crime",
+        "police",
+        "mohali",
+        "chandigarh",
+        "arrested",
+        "general fatal",
+        "hindustan times",
+        "hindustan",
+        "times"
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "records": 109,
+      "top_terms": [
+        "times theft",
+        "theft",
+        "theft property",
+        "hindustan times",
+        "hindustan",
+        "times",
+        "property",
+        "mohali",
+        "snatching",
+        "held",
+        "chandigarh",
+        "gold"
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "records": 279,
+      "top_terms": [
+        "accident",
+        "road",
+        "road accident",
+        "accident fatal",
+        "fatal",
+        "times road",
+        "killed",
+        "mohali",
+        "accidents",
+        "chandigarh",
+        "hindustan",
+        "hindustan times"
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "records": 120,
+      "top_terms": [
+        "fraud",
+        "fraud property",
+        "property",
+        "rs",
+        "chandigarh",
+        "cyber",
+        "crore",
+        "scam",
+        "idfc",
+        "bank",
+        "cbi",
+        "cyber fraud"
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "records": 45,
+      "top_terms": [
+        "assault",
+        "sexual",
+        "sexual assault",
+        "rape",
+        "times sexual",
+        "raped",
+        "girl",
+        "rape case",
+        "chandigarh",
+        "gang rape",
+        "gang",
+        "accused sexual"
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "records": 317,
+      "top_terms": [
+        "murder",
+        "murder fatal",
+        "fatal",
+        "killed",
+        "times murder",
+        "mohali",
+        "murder case",
+        "case",
+        "accused",
+        "chandigarh",
+        "times",
+        "hindustan times"
+      ]
+    }
+  ],
+  "route_geolocation_status_counts": {
+    "not_verified": 1032,
+    "headline_only_needs_article_check": 432,
+    "web_article_checked": 27,
+    "inherited_from_existing_dataset_needs_validation": 25
+  },
+  "warning": "Text clusters describe themes only. They do not verify incident locations, incident truth, or route-level risk."
+}

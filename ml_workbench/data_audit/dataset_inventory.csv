@@ -1,0 +1,3 @@
+dataset,rows,grain,geography,target_available,supervised_ready
+accident_firs,1309,one reported FIR record,police station and free-text location; incomplete,No verified risk/outcome target,No
+crime_annual_category,72,crime category × financial year,Chandigarh city/UT aggregate,Published counts only,No

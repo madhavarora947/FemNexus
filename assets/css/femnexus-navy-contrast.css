@@ -1,0 +1,181 @@
+/* FemNexus consistent midnight navy + accessible contrast layer. Visual-only overrides. */
+:root{--fn-bg:#071b2a;--fn-bg2:#0b2436;--fn-panel:#102d42;--fn-panel2:#15384f;--fn-text:#f5f1e8;--fn-muted:#c2d0da;--fn-teal:#18a99e;--fn-line:#355469;--fn-gold:#f2c96b;}
+html{background:var(--fn-bg)!important;color-scheme:dark;}
+body,.auth-wrap,.feedback-page,.website-review-body,.website-review-page,.emergency-container,.ml-wrap,.ml-page,.page-wrap,.main-content,main{background:var(--fn-bg)!important;color:var(--fn-text)!important;}
+body{color:var(--fn-text)!important;}
+.topbar,.emergency-header,.ml-topbar,.feedback-topbar,header.site-header{background:#061725!important;color:var(--fn-text)!important;border-color:var(--fn-line)!important;}
+.brand,.brand small,.topbar nav a,.emergency-brand,.emergency-nav a,.ml-brand,.ml-brand small,.ml-topbar nav a,.feedback-topbar nav a{color:var(--fn-text)!important;}
+.hero,.auth-wrap,.emergency-hero,.feedback-page,.website-review-page,.ml-hero,.section,.section-alt,.content-section{background:var(--fn-bg)!important;color:var(--fn-text)!important;}
+.hero h1,.hero h2,.hero h3,.hero p,.hero-sub,.eyebrow,.section-heading,.section-heading h2,.section-heading p{color:var(--fn-text)!important;}
+.hero h1 span,.eyebrow{color:#42d5c8!important;}
+/* All information cards use a shared navy surface; avoid touching map tiles/canvas. */
+.hero-panel,.card,.stat-card,.auth-card,.account-details,.emergency-card,.emergency-note,.feedback-intro,.feedback-form-card,.review-wrap,.review-hero,.review-form-card,.panel,.stat,.notice,.service-pill,.eval-item,.account-card,.account-panel,.profile-card,.settings-card,.safety-card,.form-card,.route-card,.route-option,.route-alternative,.route-result,.route-summary,.route-details,.facility-panel,.facility-results,.weather-card,.weather-panel,.risk-card,.risk-indicator,.map-panel,.map-card,.system-card,.check-card,.table-wrap,.results-card,.content-card,.dashboard-card,.ml-card,.info-card{background:var(--fn-panel)!important;color:var(--fn-text)!important;border-color:var(--fn-line)!important;box-shadow:0 12px 32px rgba(0,0,0,.20)!important;}
+/* Legacy white blocks in route results, account, emergency and system-check pages. */
+[style*="background: #fff"],[style*="background:#fff"],[style*="background: white"],[style*="background-color: #fff"],[style*="background-color:#fff"],[style*="background-color: white"]{background-color:var(--fn-panel)!important;color:var(--fn-text)!important;}
+/* Readable text on dark surfaces */
+h1,h2,h3,h4,h5,h6,p,li,label,small,strong,b,span,dt,dd,th,td,legend,figcaption,.muted,.small-note,.hero-sub,.auth-sub,.auth-bottom,.section-description,.nearby-facilities>p,.facility-note,.emergency-footer,.feedback-form-card .lead,.feedback-form-card label,.feedback-foot,.ml-hero p,.panel-head p,.map-legend,.metric-row small,.metric-status,.panel-foot,.trust-note{color:var(--fn-text)!important;}
+small,.muted,.small-note,.auth-sub,.auth-card label small,.metric-row small,.metric-status,.panel-foot,.trust-note,.feedback-foot,.ml-hero p,.section-description,.nearby-facilities>p{color:var(--fn-muted)!important;}
+a{color:#62d8d0;}
+a:hover{color:var(--fn-gold);}
+/* Controls: dark fields, bright labels and legible placeholder text. */
+input,select,textarea,button:not(.btn):not(.service-button):not(.call-112),.auth-card input,.feedback-form-card input,.feedback-form-card select,.feedback-form-card textarea{background:#071d2d!important;color:var(--fn-text)!important;border-color:#49677c!important;}
+input::placeholder,textarea::placeholder{color:#a9bbc8!important;opacity:1!important;}
+input:focus,select:focus,textarea:focus{border-color:#35c9bd!important;box-shadow:0 0 0 3px rgba(53,201,189,.18)!important;}
+.btn.primary,.auth-submit,.feedback-submit,.service-button,.facility-actions a,.btn.primary:visited{background:var(--fn-teal)!important;color:#041b28!important;border-color:var(--fn-teal)!important;}
+.btn.secondary{background:#17394f!important;color:var(--fn-text)!important;border-color:#547186!important;}
+.call-112,.call-112:hover,.emergency .btn,.emergency-button{background:#c92338!important;color:#fff!important;}
+.pill,.tag,.theme-chip,.feedback-rating span{background:#1b4057!important;color:#f5f1e8!important;border-color:#49677c!important;}
+.account-dropdown,.dropdown-menu,.topbar nav .account-dropdown{background:#102d42!important;color:var(--fn-text)!important;border-color:#49677c!important;}
+.account-dropdown *,.dropdown-menu *{color:var(--fn-text)!important;}
+.account-dropdown a:hover,.dropdown-menu a:hover{background:#1b4057!important;color:var(--fn-gold)!important;}
+table{background:var(--fn-panel)!important;color:var(--fn-text)!important;border-color:var(--fn-line)!important;}
+th{background:#193c53!important;color:#fff!important;}
+td,tr{background:transparent!important;color:var(--fn-text)!important;border-color:var(--fn-line)!important;}
+hr,.metric-row,.account-details p{border-color:var(--fn-line)!important;}
+footer,.emergency-footer{background:#061725!important;color:var(--fn-muted)!important;border-color:var(--fn-line)!important;}
+/* Keep Leaflet map imagery and controls in their native readable light styling. */
+.leaflet-container,.leaflet-container *{color:inherit;}
+.leaflet-control,.leaflet-control a,.leaflet-popup-content-wrapper,.leaflet-popup-tip{color:#172c3b!important;}
+@media(max-width:760px){.hero{background:var(--fn-bg)!important}.topbar nav{gap:12px}}
+
+
+/* ===== Readability corrections for page-specific light panels ===== */
+/* Keep all content panels in the midnight-navy palette so cream text never sits on white. */
+#routeWeatherPanel,#facilityTools,.live-location-controls,.sos-section,
+.hero-emergency-numbers,.nearby-facilities,.emergency-note,
+.account-contact-box,.account-preparedness-card,.account-profile-card,
+.review-trust,.review-card,.feedback-form-card,.review-form-card,
+.area-info-panel,.reports-card,.infrastructure-assessment,
+.route-results,.result-box,.weather-card,.weather-panel,.facility-panel,
+.facility-results,.facility-list,.route-option,.route-result,
+.route-summary,.route-details,.route-alternative,.map-picker-controls,
+.form-card,.card {
+  background-color:var(--fn-panel)!important;
+  color:var(--fn-text)!important;
+  border-color:var(--fn-line)!important;
+}
+#routeWeatherPanel *,#facilityTools *,
+.live-location-controls *, .sos-section *,
+.hero-emergency-numbers *, .nearby-facilities *, .emergency-note *,
+.account-contact-box *, .account-preparedness-card *, .account-profile-card *,
+.review-trust *, .review-card *, .feedback-form-card *,
+.area-info-panel *, .reports-card *, .infrastructure-assessment *,
+.route-results *, .result-box *, .facility-tools *,
+.weather-card *, .weather-panel *, .route-option *, .route-result * {
+  color:var(--fn-text);
+}
+/* Muted/help text remains softer but still meets readable contrast on navy. */
+.form-note,.facility-note,.rating-hint,.review-form-meta,.feedback-foot,
+.account-status,.account-details small,.review-trust p,.review-card p,
+#weatherUpdated,#weatherStatus,#facilityStatus,.map-caption {
+  color:var(--fn-muted)!important;
+}
+/* Input labels, text fields, dropdowns and placeholders. */
+label,.review-text-label,.rating-hint,legend {
+  color:var(--fn-text)!important;
+}
+input,select,textarea,
+.website-review-form input,.website-review-form textarea,
+.account-contact-box input,.account-contact-box select {
+  background:#071d2d!important;
+  color:#fff8e9!important;
+  border:1px solid #49677c!important;
+}
+input::placeholder,textarea::placeholder {
+  color:#b7c7d1!important;opacity:1!important;
+}
+/* Navigation and emergency actions must remain high contrast. */
+.topbar nav a.emergency,.review-emergency-link,
+.sos-button,.stop-button,.facility-actions a,
+.btn.primary,.feedback-submit,.auth-submit {
+  color:#fff!important;
+}
+.topbar nav a.emergency,.call-112,.sos-button {
+  background:#c92338!important;border-color:#c92338!important;
+}
+.stop-button,.btn.secondary,.femnexus-back-button {
+  color:#f5f1e8!important;background:#17394f!important;border-color:#547186!important;
+}
+/* Review rating tiles are intentionally light; use dark ink inside them. */
+.review-rating-option,.review-rating-options label,
+.rating-option,.feedback-rating-option {
+  background:#f5f1e8!important;color:#172c3b!important;border-color:#cbd6dc!important;
+}
+.review-rating-option *, .review-rating-options label *,
+.rating-option *, .feedback-rating-option * {color:#172c3b!important;}
+/* Status banners use explicit readable foregrounds. */
+.account-status.success,.result-box.success,.success {color:#b9f4dc!important;background:#103d36!important;}
+.account-status.error,.result-box.error,.error {color:#ffd1d1!important;background:#4a2029!important;}
+/* Ensure the account menu stays navy with readable ivory text. */
+.account-dropdown,.account-dropdown * {color:#f5f1e8!important;}
+.account-dropdown {background:#102d42!important;border-color:#49677c!important;}
+.account-dropdown a:hover,.account-dropdown button:hover {background:#1b4057!important;color:#f2c96b!important;}
+/* Route safety cards: improve text contrast */
+.route-safety-evidence {
+    background: #f8fbfd !important;
+    color: #173044 !important;
+    border-color: #d8e4eb !important;
+}
+
+.route-safety-evidence strong {
+    color: #102b3d !important;
+}
+
+.route-safety-evidence .form-note {
+    color: #405b70 !important;
+}
+
+.route-safety-evidence div {
+    color: #087f8c;
+}
+/* In-app navigation panel: retain navy theme with readable text */
+.fn-navigation-panel {
+    background: #102b3d !important;
+    color: #f5f0e6 !important;
+    border: 1px solid #426176 !important;
+}
+
+.fn-navigation-panel h3,
+.fn-navigation-panel strong,
+.fn-navigation-panel p,
+.fn-navigation-panel span,
+.fn-navigation-panel summary,
+.fn-navigation-panel li {
+    color: #f5f0e6 !important;
+}
+
+.fn-navigation-panel .fn-navigation-kicker {
+    color: #f4c95d !important;
+}
+
+.fn-navigation-panel .fn-navigation-note,
+.fn-navigation-panel .fn-navigation-meta,
+.fn-navigation-panel .fn-navigation-list small {
+    color: #c5d4df !important;
+}
+
+.fn-navigation-panel .fn-navigation-directions {
+    background: #17394f !important;
+    border: 1px solid #426176 !important;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.fn-navigation-panel .fn-navigation-list li.is-current {
+    color: #42d6c8 !important;
+}
+
+.fn-navigation-panel .fn-navigation-exit {
+    color: #ffffff !important;
+    background: #102b3d !important;
+}
+/* Weather cards */
+#weatherPoints article {
+    color: #173044 !important;
+    background: #ffffff !important;
+}
+
+#weatherPoints article strong,
+#weatherPoints article div {
+    color: #173044 !important;
+}

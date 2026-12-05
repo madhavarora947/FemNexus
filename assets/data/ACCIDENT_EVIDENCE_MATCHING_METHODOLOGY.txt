@@ -1,0 +1,20 @@
+SafeRoute Chandigarh Accident FIR Evidence Integration
+======================================================
+
+Source records: 1,309 Chandigarh accident FIR entries, 2020-2026.
+Sector candidate rule:
+- Look only at accident_location_as_reported.
+- Accept a candidate only if exactly one distinct, explicit "SECTOR NN" token appears
+  and that sector label exists in the supplied Chandigarh GeoJSON.
+- Exclude locations that mention multiple sectors (e.g. Sector 18/19/20).
+- Do not infer a sector from police station, locality, nearby landmark, or a fuzzy match.
+
+Result:
+- 351 records have one explicit sector text reference.
+- 958 records remain unmatched or ambiguous.
+- Candidate matches are NOT verified against coordinates or official sector boundaries.
+- The map presents candidate-reference counts with an explicit warning.
+- These counts are not complete sector accident totals and must not be treated as
+  crime/accident probability or a validated safety score.
+- 2026 data is partial-year.
+- victim_count_recorded is a source field and is not confirmed as injuries or fatalities.

@@ -1,0 +1,61 @@
+SAFEROUTE — COMBINED DATA INVENTORY
+===================================
+
+This project ZIP preserves the uploaded latest SafeRoute application and adds
+the extracted 1,516-record incident/news CSV package.
+
+EXISTING DATA (already in this project)
+---------------------------------------
+assets/data/Chandigarh_Sectors.geojson
+assets/data/Chandigarh_Accident_FIR_Records_2020_2026.csv
+assets/data/SafeRoute_Chandigarh_Annual_Crime_Totals_2018_2024.csv
+assets/data/SafeRoute_Chandigarh_Crime_By_Category_2018_2024.csv
+assets/data/SafeRoute_Chandigarh_Master_Areas.csv
+assets/data/SafeRoute_Chandigarh_Area_Data_Status.csv
+
+NEWLY ADDED EXTRACTED INCIDENT DATA
+-----------------------------------
+assets/data/news_incidents/SafeRoute_1516_Curated_Master_All_Records.csv
+assets/data/news_incidents/SafeRoute_Area_Level_Route_Review_Candidates.csv
+assets/data/news_incidents/SafeRoute_Multi_Event_Splitting_Review_Queue.csv
+assets/data/news_incidents/SafeRoute_Nonspatial_Context_Records.csv
+assets/data/news_incidents/SafeRoute_Excluded_or_Pending_Review_Records.csv
+assets/data/news_incidents/SafeRoute_Explicit_Eligibility_Yes_Review_Required.csv
+assets/data/news_incidents/SafeRoute_Field_Missingness.csv
+assets/data/news_incidents/SafeRoute_Extraction_Audit.json
+assets/data/news_incidents/README_SafeRoute_CSV_Extraction.txt
+
+IMPORTANT DATA RULES
+--------------------
+- The curated master contains all 1,516 source records.
+- Review CSVs are overlapping subsets; do not append them back to the master,
+  or the same source records will be counted more than once.
+- Only 14 records were selected as area-level review candidates by the source
+  route-use rules. They are candidates, not verified point coordinates.
+- 12 multi-event records require splitting/review.
+- 1,481 records are in the excluded/pending review queue.
+- Only 5 records have route_risk_eligible='yes'; that flag still requires
+  checking route_risk_use and the evidence fields.
+- 1,010 records have centroid_placeholder_flag=true; do not map these as
+  real incident coordinates.
+- 1,472 records lack a verified incident date.
+- No missing location/date/coordinate or risk label has been invented.
+- The incident/news CSV package is not automatically imported into MySQL.
+  No database change or re-import is required just to use these files.
+- These records are event/news evidence, not a balanced supervised ML dataset.
+  Do not treat unreported periods as confirmed zero incidents.
+
+
+DATABASE INTEGRATION STATUS
+---------------------------
+The curated 1,516-record master is also imported into MySQL by:
+  database/news_incidents_setup.sql
+Target table:
+  news_incidents
+Read-only API:
+  api/news_incidents.php?area=Sector%208
+
+The dashboard now queries this table when an area polygon is selected.
+Area-level candidate evidence is displayed separately. It is not part of the
+numeric risk score until source, incident, date, duplicate and geographic
+validation is complete.

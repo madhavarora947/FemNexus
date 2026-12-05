@@ -1,0 +1,44 @@
+{
+  "accident_fir_records": 1309,
+  "accident_year_counts": {
+    "2020": 158,
+    "2021": 209,
+    "2022": 240,
+    "2023": 182,
+    "2024": 170,
+    "2025": 191,
+    "2026": 159
+  },
+  "accident_missing_counts": {
+    "year": 0,
+    "record_serial_no": 0,
+    "police_station_as_reported": 0,
+    "fir_number": 0,
+    "accident_date": 0,
+    "fir_sections_as_reported": 189,
+    "accident_time_range_as_reported": 76,
+    "accident_location_as_reported": 239,
+    "victim_count_recorded": 86,
+    "source_report": 0,
+    "data_period_status": 0,
+    "possible_duplicate_fir": 0
+  },
+  "accident_event_only": true,
+  "accident_negative_or_non_event_rows_present": false,
+  "crime_rows": 72,
+  "crime_financial_years": [
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24"
+  ],
+  "crime_categories": 12,
+  "crime_geographic_levels": [
+    "Chandigarh city / UT aggregate"
+  ],
+  "crime_annual_observations": 6,
+  "supervised_risk_training_ready": false,
+  "reason": "Accident FIR data contains reported events only, without a defined set of non-accident observations or exposure denominator. Crime data is six city-wide annual aggregates, not sector/time-level labelled observations."
+}

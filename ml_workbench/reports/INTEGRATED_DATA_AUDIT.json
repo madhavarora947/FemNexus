@@ -1,0 +1,69 @@
+{
+  "package": "SafeRoute Integrated Dataset + ML Preparation",
+  "created_utc_note": "Generated in this session; source data retained as supplied.",
+  "accident_fir": {
+    "rows": 1309,
+    "exact_duplicate_rows": 0,
+    "valid_dates": 1309,
+    "invalid_or_missing_dates": 0,
+    "missing_location_text": 239,
+    "missing_time_text": 76,
+    "missing_fir_sections": 189,
+    "possible_duplicate_fir_flagged_in_source": 0,
+    "year_counts": {
+      "2020": 158,
+      "2021": 209,
+      "2022": 240,
+      "2023": 182,
+      "2024": 170,
+      "2025": 191,
+      "2026": 159
+    }
+  },
+  "news_incidents": {
+    "rows": 1516,
+    "exact_duplicate_rows": 0,
+    "unique_ids": 1516,
+    "resolved_coordinate_pairs": 0,
+    "centroid_placeholder_rows": 1010,
+    "route_risk_eligible_flag_counts": {
+      "no_until_verified_coordinates_and_incident_relevance": 1516
+    },
+    "route_risk_use_counts": {
+      "exclude_until_verified": 1513,
+      "eligible_only_as_two_separate_sector_area_records_after_event_split": 1,
+      "exclude_from_route_level_crime_mapping; retain_for_nonspatial_crime_statistics": 1,
+      "eligible_at_village_or_area_level_only_not_exact_point": 1
+    }
+  },
+  "crime_aggregates": {
+    "rows": 72,
+    "financial_years": 6,
+    "categories": 12,
+    "geographic_level": [
+      "Chandigarh city / UT aggregate"
+    ],
+    "missing_or_dash_numeric_rows": 5
+  },
+  "official_blackspots": {
+    "source_rows": 96,
+    "source_marked_route_proximity_eligible": 92,
+    "valid_coordinate_rows_after_bounds_check": 92,
+    "excluded_rows": 4
+  },
+  "chandigarh_area_reference_rows": 63,
+  "supervised_route_risk_training_ready": false,
+  "supervised_training_blocker": "No verified sector/road-segment time-period dataset with both positive and observed negative outcomes plus exposure denominator. News incidents have no resolved coordinate pairs and are excluded from route-level mapping.",
+  "safe_ml_uses_now": [
+    "Accident event descriptive feature engineering (no target label)",
+    "Descriptive annual crime trend analysis at Chandigarh city/UT aggregate level",
+    "Exploratory DBSCAN clustering of source-marked official blackspot coordinates",
+    "Spatial proximity features from official blackspot points, with source caveat"
+  ],
+  "do_not_claim": [
+    "Supervised accident/crime probability prediction",
+    "Validated route safety prediction accuracy",
+    "Sector-level crime rates from city-wide totals",
+    "News incident route-level mapping using placeholder coordinates"
+  ]
+}

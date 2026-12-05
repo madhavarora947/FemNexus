@@ -1,0 +1,20 @@
+SAFEROUTE ACCIDENT SECTOR PROXY - METHOD
+=========================================
+
+The FIR source contains 1,309 records (2020-2026); 425 location descriptions
+contain an explicit sector reference. A record mentioning more than one sector
+is counted once in each explicitly named sector. A route is sampled against
+Chandigarh sector polygons. The average historical FIR count of intersected
+sectors is transformed with log scaling against the maximum observed sector
+count, then combined 60:40 with official published-blackspot proximity.
+
+This is an area-level exposure proxy, not a calibrated accident probability,
+not a prediction of future crashes, and not an exact count of crashes on the
+road centreline. The FIR source includes a partial 2026 period. Sector parsing
+and the sector boundary layer require local verification. Mohali is outside
+the Chandigarh sector polygon coverage and uses published blackspots only.
+
+Crime remains unscored: supplied official crime statistics are Chandigarh
+city/UT aggregates, not route-level. News-derived records are not verified
+enough for spatial scoring. Traffic remains unscored because there is no live
+traffic feed. The indicator is partial and must be described as such.

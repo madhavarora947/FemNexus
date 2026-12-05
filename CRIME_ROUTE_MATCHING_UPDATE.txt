@@ -1,0 +1,20 @@
+SAFEROUTE CRIME ROUTE-MATCHING UPDATE
+====================================
+
+What changed
+- Route polylines are now sampled at <=50 metre intervals before sector polygon matching.
+- This is more reliable than sampling a fixed number of points based on vertex count.
+- Matching uses the four reviewed sector polygons in assets/data/crime_sector_evidence.json.
+- Matched events contribute severity-weighted and recency-weighted evidence.
+- Recency uses a transparent two-year half-life.
+- Evidence index formula: weighted burden = sum(severity_points * 0.5^(event_age_days/730)); exposure index = min(100, round(weighted_burden * 10)); evidence score = 100 - exposure index.
+- Crime evidence is included in the available-evidence indicator only when at least one reviewed event intersects the route.
+
+Critical limitations
+- Current reviewed crime evidence contains four unique events in Sectors 8, 11, 37 and 42 only.
+- Sector-level event matching is not exact street/road matching.
+- A route with no matched event is UNKNOWN, not crime-free.
+- The dataset is not a complete official crime register and the score is not a calibrated probability or future-crime prediction.
+- Routes outside these four evidence sectors cannot receive a reliable crime comparison from this dataset.
+
+The model must not claim a definitive safest route until broader, consistently geocoded and validated crime data are available.

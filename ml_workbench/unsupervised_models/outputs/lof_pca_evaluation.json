@@ -1,0 +1,26 @@
+{
+  "source": "accident_event_features_NO_LABEL.csv",
+  "records_analysed": 1309,
+  "features_used": [
+    "year_feature",
+    "month_feature",
+    "day_of_week_feature",
+    "is_weekend_feature",
+    "victim_count_recorded"
+  ],
+  "lof": {
+    "n_neighbors": 20,
+    "anomaly_records": 16,
+    "anomaly_fraction": 0.0122,
+    "warning": "LOF flags locally unusual records; not accident probability or severity prediction."
+  },
+  "pca": {
+    "components": 2,
+    "explained_variance_ratio": [
+      0.359236,
+      0.227772
+    ],
+    "total_variance_explained": 0.587008
+  },
+  "label_status": "NO_LABEL preserved; no supervised target inferred."
+}

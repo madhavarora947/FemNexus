@@ -1,0 +1,110 @@
+{
+  "source": "official_blackspot_spatial_points_eligible_92.csv",
+  "eligible_coordinate_records_used": 92,
+  "dbscan": {
+    "eps_metres": 300,
+    "min_samples": 2,
+    "clusters_excluding_noise": 1,
+    "noise_records": 90,
+    "cluster_sizes": {
+      "-1": 90,
+      "0": 2
+    },
+    "radius_sensitivity": [
+      {
+        "eps_metres": 300,
+        "clusters_excluding_noise": 1,
+        "noise_records": 90,
+        "cluster_sizes": {
+          "-1": 90,
+          "0": 2
+        }
+      },
+      {
+        "eps_metres": 500,
+        "clusters_excluding_noise": 5,
+        "noise_records": 80,
+        "cluster_sizes": {
+          "-1": 80,
+          "0": 4,
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        }
+      },
+      {
+        "eps_metres": 1000,
+        "clusters_excluding_noise": 12,
+        "noise_records": 52,
+        "cluster_sizes": {
+          "-1": 52,
+          "0": 3,
+          "1": 5,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 3,
+          "6": 5,
+          "7": 5,
+          "8": 2,
+          "9": 3,
+          "10": 3,
+          "11": 2
+        }
+      },
+      {
+        "eps_metres": 2000,
+        "clusters_excluding_noise": 8,
+        "noise_records": 7,
+        "cluster_sizes": {
+          "-1": 7,
+          "0": 16,
+          "1": 26,
+          "2": 4,
+          "3": 22,
+          "4": 9,
+          "5": 3,
+          "6": 3,
+          "7": 2
+        }
+      },
+      {
+        "eps_metres": 3000,
+        "clusters_excluding_noise": 5,
+        "noise_records": 5,
+        "cluster_sizes": {
+          "-1": 5,
+          "0": 38,
+          "1": 38,
+          "2": 7,
+          "3": 2,
+          "4": 2
+        }
+      },
+      {
+        "eps_metres": 5000,
+        "clusters_excluding_noise": 3,
+        "noise_records": 1,
+        "cluster_sizes": {
+          "-1": 1,
+          "0": 85,
+          "1": 4,
+          "2": 2
+        }
+      }
+    ]
+  },
+  "kmeans": {
+    "k": 5,
+    "cluster_sizes": {
+      "0": 29,
+      "1": 31,
+      "2": 15,
+      "3": 13,
+      "4": 4
+    },
+    "meaning": "Unsupervised geographic group IDs; not risk levels."
+  },
+  "caveat": "Input is a source-marked eligible blackspot reference list, not a complete road network or independently validated risk labels."
+}

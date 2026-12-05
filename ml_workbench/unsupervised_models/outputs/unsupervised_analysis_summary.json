@@ -1,0 +1,303 @@
+{
+  "generated_at_utc": "2026-11-15T10:56:18.036108+00:00",
+  "models": {
+    "spatial_clustering": {
+      "source": "official_blackspot_spatial_points_eligible_92.csv",
+      "eligible_coordinate_records_used": 92,
+      "dbscan": {
+        "eps_metres": 300,
+        "min_samples": 2,
+        "clusters_excluding_noise": 1,
+        "noise_records": 90,
+        "cluster_sizes": {
+          "-1": 90,
+          "0": 2
+        },
+        "radius_sensitivity": [
+          {
+            "eps_metres": 300,
+            "clusters_excluding_noise": 1,
+            "noise_records": 90,
+            "cluster_sizes": {
+              "-1": 90,
+              "0": 2
+            }
+          },
+          {
+            "eps_metres": 500,
+            "clusters_excluding_noise": 5,
+            "noise_records": 80,
+            "cluster_sizes": {
+              "-1": 80,
+              "0": 4,
+              "1": 2,
+              "2": 2,
+              "3": 2,
+              "4": 2
+            }
+          },
+          {
+            "eps_metres": 1000,
+            "clusters_excluding_noise": 12,
+            "noise_records": 52,
+            "cluster_sizes": {
+              "-1": 52,
+              "0": 3,
+              "1": 5,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 3,
+              "6": 5,
+              "7": 5,
+              "8": 2,
+              "9": 3,
+              "10": 3,
+              "11": 2
+            }
+          },
+          {
+            "eps_metres": 2000,
+            "clusters_excluding_noise": 8,
+            "noise_records": 7,
+            "cluster_sizes": {
+              "-1": 7,
+              "0": 16,
+              "1": 26,
+              "2": 4,
+              "3": 22,
+              "4": 9,
+              "5": 3,
+              "6": 3,
+              "7": 2
+            }
+          },
+          {
+            "eps_metres": 3000,
+            "clusters_excluding_noise": 5,
+            "noise_records": 5,
+            "cluster_sizes": {
+              "-1": 5,
+              "0": 38,
+              "1": 38,
+              "2": 7,
+              "3": 2,
+              "4": 2
+            }
+          },
+          {
+            "eps_metres": 5000,
+            "clusters_excluding_noise": 3,
+            "noise_records": 1,
+            "cluster_sizes": {
+              "-1": 1,
+              "0": 85,
+              "1": 4,
+              "2": 2
+            }
+          }
+        ]
+      },
+      "kmeans": {
+        "k": 5,
+        "cluster_sizes": {
+          "0": 29,
+          "1": 31,
+          "2": 15,
+          "3": 13,
+          "4": 4
+        },
+        "meaning": "Unsupervised geographic group IDs; not risk levels."
+      },
+      "caveat": "Input is a source-marked eligible blackspot reference list, not a complete road network or independently validated risk labels."
+    },
+    "lof_pca": {
+      "source": "accident_event_features_NO_LABEL.csv",
+      "records_analysed": 1309,
+      "features_used": [
+        "year_feature",
+        "month_feature",
+        "day_of_week_feature",
+        "is_weekend_feature",
+        "victim_count_recorded"
+      ],
+      "lof": {
+        "n_neighbors": 20,
+        "anomaly_records": 16,
+        "anomaly_fraction": 0.0122,
+        "warning": "LOF flags locally unusual records; not accident probability or severity prediction."
+      },
+      "pca": {
+        "components": 2,
+        "explained_variance_ratio": [
+          0.359236,
+          0.227772
+        ],
+        "total_variance_explained": 0.587008
+      },
+      "label_status": "NO_LABEL preserved; no supervised target inferred."
+    },
+    "news_tfidf_kmeans": {
+      "source": "news_incident_master_1516.csv",
+      "source_records": 1516,
+      "usable_text_records": 1516,
+      "excluded_empty_or_short_text": 0,
+      "method": "TF-IDF (unigrams+bigrams) + KMeans",
+      "k": 8,
+      "silhouette_cosine": 0.0559,
+      "clusters": [
+        {
+          "cluster_id": 0,
+          "records": 196,
+          "top_terms": [
+            "theft",
+            "theft property",
+            "property",
+            "snatching",
+            "robbery",
+            "mohali",
+            "police",
+            "chandigarh",
+            "held",
+            "stolen",
+            "arrested",
+            "case"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "records": 43,
+          "top_terms": [
+            "office",
+            "stabbed",
+            "woman",
+            "mohali office",
+            "woman stabbed",
+            "murder",
+            "death",
+            "stabbed death",
+            "ex",
+            "mohali",
+            "fatal",
+            "murder fatal"
+          ]
+        },
+        {
+          "cluster_id": 2,
+          "records": 407,
+          "top_terms": [
+            "crime",
+            "crime general",
+            "general",
+            "times crime",
+            "police",
+            "mohali",
+            "chandigarh",
+            "arrested",
+            "general fatal",
+            "hindustan times",
+            "hindustan",
+            "times"
+          ]
+        },
+        {
+          "cluster_id": 3,
+          "records": 109,
+          "top_terms": [
+            "times theft",
+            "theft",
+            "theft property",
+            "hindustan times",
+            "hindustan",
+            "times",
+            "property",
+            "mohali",
+            "snatching",
+            "held",
+            "chandigarh",
+            "gold"
+          ]
+        },
+        {
+          "cluster_id": 4,
+          "records": 279,
+          "top_terms": [
+            "accident",
+            "road",
+            "road accident",
+            "accident fatal",
+            "fatal",
+            "times road",
+            "killed",
+            "mohali",
+            "accidents",
+            "chandigarh",
+            "hindustan",
+            "hindustan times"
+          ]
+        },
+        {
+          "cluster_id": 5,
+          "records": 120,
+          "top_terms": [
+            "fraud",
+            "fraud property",
+            "property",
+            "rs",
+            "chandigarh",
+            "cyber",
+            "crore",
+            "scam",
+            "idfc",
+            "bank",
+            "cbi",
+            "cyber fraud"
+          ]
+        },
+        {
+          "cluster_id": 6,
+          "records": 45,
+          "top_terms": [
+            "assault",
+            "sexual",
+            "sexual assault",
+            "rape",
+            "times sexual",
+            "raped",
+            "girl",
+            "rape case",
+            "chandigarh",
+            "gang rape",
+            "gang",
+            "accused sexual"
+          ]
+        },
+        {
+          "cluster_id": 7,
+          "records": 317,
+          "top_terms": [
+            "murder",
+            "murder fatal",
+            "fatal",
+            "killed",
+            "times murder",
+            "mohali",
+            "murder case",
+            "case",
+            "accused",
+            "chandigarh",
+            "times",
+            "hindustan times"
+          ]
+        }
+      ],
+      "route_geolocation_status_counts": {
+        "not_verified": 1032,
+        "headline_only_needs_article_check": 432,
+        "web_article_checked": 27,
+        "inherited_from_existing_dataset_needs_validation": 25
+      },
+      "warning": "Text clusters describe themes only. They do not verify incident locations, incident truth, or route-level risk."
+    }
+  }
+}

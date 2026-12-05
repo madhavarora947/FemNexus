@@ -1,0 +1,48 @@
+SAFEROUTE — ML + LIVE WEATHER IMPLEMENTATION NOTES
+
+WEATHER IMPLEMENTATION
+- Route weather panel appears above the emergency facilities panel on the route map.
+- After a route is calculated or a different route is selected, the browser samples the route start, midpoint and end.
+- It requests current conditions and near-term precipitation probability from Open-Meteo Forecast API.
+- No API key is required. Internet access is required.
+- Weather fields shown: temperature, apparent temperature, weather description, current precipitation, next-hour precipitation probability, wind speed and relative humidity.
+- Partial results are displayed if one route-point request fails.
+- This is situational weather context, not a validated road-safety score or an alert service.
+- The weather panel is not currently used to claim an ML prediction.
+
+ML DATA STATUS — IMPORTANT
+Available:
+1. 1,309 Chandigarh accident FIR event records (2020–2026), event-only; 239 locations missing.
+2. 72 Chandigarh city/UT crime category-year rows (6 financial years × 12 categories).
+3. 6 city-wide annual crime totals.
+4. 1,516 news/incident candidate records; most are not verified point events and are not route-score eligible.
+5. Sector boundary GeoJSON is available for map geography, but source data do not yet provide fully verified sector/month outcome labels.
+
+Not currently suitable for supervised sector/route risk prediction:
+- No verified non-event observations for comparable sector/month or road-segment/month periods.
+- Accident FIRs are positive event reports only; absence of an FIR is not a confirmed non-event.
+- City-wide annual crime counts cannot be distributed to sectors.
+- Missing or unverified location is unknown, never zero-risk.
+- No model accuracy should be reported until labels and validation are defensible.
+
+NEXT ML DATA COLLECTION REQUIREMENTS
+- Agree on one unit: sector × month or road segment × month.
+- Obtain consistent accident and crime counts for each unit and period, including explicitly observed zero-event periods.
+- Obtain exposure denominators (traffic volume, road length, population/footfall or observation duration).
+- Geocode and manually validate source locations; retain source URL/report and confidence.
+- Build chronological train/test splits to avoid future-data leakage.
+- Compare Logistic Regression, Random Forest and XGBoost (if installed); report precision, recall, F1, ROC-AUC where defined, confusion matrix and class balance.
+- Keep the transparent weighted heuristic as a separate baseline.
+- YOLO pothole detection is a separate computer-vision task and requires labelled road images; do not mix its metrics with route-risk classification.
+
+DATA PREPARATION
+From project root:
+  pip install pandas
+  python ml_workbench/prepare_all_datasets.py
+Outputs are written to ml_workbench/prepared/. The script creates descriptive features only and does not fabricate target labels.
+
+MODEL COMPARISON
+Once a genuine labelled CSV with a binary risk_event target is available:
+  pip install -r ml_workbench/models/requirements-ml.txt
+  python ml_workbench/models/compare_supervised_models.py --input path/to/verified_labelled_dataset.csv
+The runner refuses missing, invalid or single-class labels. Its current split is stratified random; for deployment claims, use a chronological holdout as well.

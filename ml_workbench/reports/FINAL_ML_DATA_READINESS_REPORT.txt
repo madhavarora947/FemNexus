@@ -1,0 +1,42 @@
+SAFEROUTE — FINAL INTEGRATED DATASET AND ML READINESS REPORT
+
+DATASETS INCLUDED
+- Accident FIR records: 1309 records (2020–2026).
+- News/incident master: 1516 records.
+- Crime category aggregates: 72 rows across 6 financial years and 12 categories.
+- Official blackspots: 96 source rows; 92 marked eligible with numeric coordinates within broad Chandigarh/Mohali bounds.
+- Chandigarh area reference: 63 records, plus sector GeoJSON.
+
+AUDIT FINDINGS
+Accidents:
+- Exact duplicate rows: 0.
+- Valid parsed dates: 1309/1309.
+- Missing location text: 239.
+- Missing time text: 76.
+- Missing FIR sections: 189.
+- All original accident records are retained in raw and derived data.
+
+News:
+- Exact duplicate rows: 0.
+- Unique IDs: 1516.
+- Resolved coordinate pairs: 0.
+- Placeholder-centroid flagged rows: 1010.
+- The master file is retained, but news records are not safe for route-level crime mapping in the current package.
+
+Crime:
+- Geography: Chandigarh city/UT aggregate.
+- Annual aggregates cannot be allocated to individual sectors or routes.
+- Missing/published dash values remain missing, not zero.
+
+ML READINESS DECISION
+This package is prepared for reproducible feature engineering, descriptive analysis and exploratory spatial clustering.
+It is NOT valid for supervised route-risk classification yet. Do not fabricate target labels or treat unobserved areas/times as zero-risk.
+A supervised model requires consistent sector/month or road-segment/month observations, verified incident outcomes, documented non-event observations, and exposure data.
+
+RUN
+From the SafeRoute project root:
+  python -m pip install -r ml_workbench/requirements-ml.txt
+  python ml_workbench/scripts/prepare_integrated_datasets.py
+
+Outputs are written to ml_workbench/datasets/processed and ml_workbench/reports.
+The DBSCAN output is exploratory clustering of official-source blackspots, not a prediction of future crashes or safety.

@@ -1,0 +1,13 @@
+field,missing_count,missing_percent
+year,0,0.0
+record_serial_no,0,0.0
+police_station_as_reported,0,0.0
+fir_number,0,0.0
+accident_date,0,0.0
+fir_sections_as_reported,189,14.44
+accident_time_range_as_reported,76,5.81
+accident_location_as_reported,239,18.26
+victim_count_recorded,86,6.57
+source_report,0,0.0
+data_period_status,0,0.0
+possible_duplicate_fir,0,0.0

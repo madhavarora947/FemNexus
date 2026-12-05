@@ -1,0 +1,240 @@
+year,record_serial_no,police_station_as_reported,fir_number,accident_date,fir_sections_as_reported,accident_time_range_as_reported,accident_location_as_reported,victim_count_recorded,source_report,data_period_status,possible_duplicate_fir,accident_date_parsed,location_missing,date_invalid,duplicate_fir_key
+2020,18,PS INDUSTRIAL AREA,12,2020-01-11,279,00:00 to 23:10,,,Chandigarh Accident Report 2020,annual_report,False,2020-01-11,True,False,False
+2020,20,PS INDUSTRIAL AREA,149,2020-07-26,279;337,00:00 to 00:00,,,Chandigarh Accident Report 2020,annual_report,False,2020-07-26,True,False,False
+2020,21,PS INDUSTRIAL AREA,161,2020-08-18,,,,,Chandigarh Accident Report 2020,annual_report,False,2020-08-18,True,False,False
+2020,22,PS INDUSTRIAL AREA,199,2020-10-31,,,,,Chandigarh Accident Report 2020,annual_report,False,2020-10-31,True,False,False
+2020,32,MANI MAJRA,119,2020-08-06,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-08-06,True,False,False
+2020,37,P.S.NORTH,2,2020-01-11,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-01-11,True,False,False
+2020,38,P.S.NORTH,3,2020-01-12,279;337,00:00 to 00:00,,,Chandigarh Accident Report 2020,annual_report,False,2020-01-12,True,False,False
+2020,45,P.S.NORTH,80,2020-09-07,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-09-07,True,False,False
+2020,52,SOUTH SECTOR 34,39,2020-03-14,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-03-14,True,False,False
+2020,54,SOUTH SECTOR 34,124,2020-07-04,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-07-04,True,False,False
+2020,56,SOUTH SECTOR 34,166,2020-08-14,279;337,09:25 to 17:10,,0.0,Chandigarh Accident Report 2020,annual_report,False,2020-08-14,True,False,False
+2020,60,SOUTH SECTOR 34,212,2020-10-28,,19:47 to 00:50,,0.0,Chandigarh Accident Report 2020,annual_report,False,2020-10-28,True,False,False
+2020,74,WEST SECTOR 11,125,2020-10-15,279;337,21:10 to 21:14,,2.0,Chandigarh Accident Report 2020,annual_report,False,2020-10-15,True,False,False
+2020,83,SECTOR-36,12,2020-01-25,279;337,08:00 to 08:00,,0.0,Chandigarh Accident Report 2020,annual_report,False,2020-01-25,True,False,False
+2020,88,SECTOR-36,120,2020-06-04,279,19:45 to 19:45,,0.0,Chandigarh Accident Report 2020,annual_report,False,2020-06-04,True,False,False
+2020,92,SECTOR-36,146,2020-07-26,279;337,18:30 to 18:30,,0.0,Chandigarh Accident Report 2020,annual_report,False,2020-07-26,True,False,False
+2020,94,SECTOR-36,195,2020-10-18,279;337,06:30 to 06:30,,0.0,Chandigarh Accident Report 2020,annual_report,False,2020-10-18,True,False,False
+2020,98,SECTOR-36,236,2020-12-20,279;337,22:30 to 22:30,,0.0,Chandigarh Accident Report 2020,annual_report,False,2020-12-20,True,False,False
+2020,100,SECTOR-39,25,2020-01-24,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-01-24,True,False,False
+2020,102,SECTOR-39,55,2020-02-18,279;337,22:10 to 22:20,,1.0,Chandigarh Accident Report 2020,annual_report,False,2020-02-18,True,False,False
+2020,104,SECTOR-39,160,2020-05-06,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-05-06,True,False,False
+2020,105,SECTOR-39,181,2020-05-23,185;279,,,,Chandigarh Accident Report 2020,annual_report,False,2020-05-23,True,False,False
+2020,106,SECTOR-39,202,2020-06-19,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-06-19,True,False,False
+2020,110,SECTOR-39,236,2020-08-01,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-08-01,True,False,False
+2020,111,SECTOR-39,247,2020-08-06,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-08-06,True,False,False
+2020,112,SECTOR-39,256,2020-08-14,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-08-14,True,False,False
+2020,113,SECTOR-39,260,2020-08-19,279;337;338,,,,Chandigarh Accident Report 2020,annual_report,False,2020-08-19,True,False,False
+2020,117,SECTOR-39,343,2020-11-01,279;337,00:00 to 00:00,,0.0,Chandigarh Accident Report 2020,annual_report,False,2020-11-01,True,False,False
+2020,136,I T PARK,37,2020-02-29,279;429,07:59 to 14:50,,0.0,Chandigarh Accident Report 2020,annual_report,False,2020-02-29,True,False,False
+2020,139,I T PARK,197,2020-10-31,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-10-31,True,False,False
+2020,145,MALOYA,84,2020-05-07,,17:20 to 17:30,,,Chandigarh Accident Report 2020,annual_report,False,2020-05-07,True,False,False
+2020,146,MALOYA,112,2020-07-29,279;337,,,,Chandigarh Accident Report 2020,annual_report,False,2020-07-29,True,False,False
+2020,149,MALOYA,126,2020-08-26,279;337,07:40 to 07:49,,,Chandigarh Accident Report 2020,annual_report,False,2020-08-26,True,False,False
+2021,37,PS INDUSTRIAL AREA,12,2021-01-21,279;337,18:00 to 18:00,,,Chandigarh Accident Report 2021,annual_report,False,2021-01-21,True,False,False
+2021,61,MANI MAJRA,123,2021-07-09,279,,,,Chandigarh Accident Report 2021,annual_report,False,2021-07-09,True,False,False
+2021,84,P.S.NORTH,92,2021-12-06,279;336,,,,Chandigarh Accident Report 2021,annual_report,False,2021-12-06,True,False,False
+2021,86,PS,22,2021-04-26,,,,,Chandigarh Accident Report 2021,annual_report,False,2021-04-26,True,False,False
+2021,88,PS,41,2021-07-18,,,,,Chandigarh Accident Report 2021,annual_report,False,2021-07-18,True,False,False
+2021,91,PS,49,2021-08-26,279;337,,,,Chandigarh Accident Report 2021,annual_report,False,2021-08-26,True,False,False
+2021,101,SOUTH SECTOR 34,127,2021-08-13,,,,,Chandigarh Accident Report 2021,annual_report,False,2021-08-13,True,False,False
+2021,105,SOUTH SECTOR 34,165,2021-10-13,279;337,,,,Chandigarh Accident Report 2021,annual_report,False,2021-10-13,True,False,False
+2021,107,SECTOR-31,15,2021-01-25,279;337,,,,Chandigarh Accident Report 2021,annual_report,False,2021-01-25,True,False,False
+2021,127,SECTOR-31,193,2021-12-23,279;337,,,,Chandigarh Accident Report 2021,annual_report,False,2021-12-23,True,False,False
+2021,134,WEST SECTOR 11,127,2021-09-21,279;337,22:30 to 22:30,,1.0,Chandigarh Accident Report 2021,annual_report,False,2021-09-21,True,False,False
+2021,141,SECTOR-36,17,2021-02-02,279;337,20:30 to 20:30,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-02-02,True,False,False
+2021,142,SECTOR-36,33,2021-03-03,279;337,21:15 to 21:15,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-03-03,True,False,False
+2021,145,SECTOR-36,43,2021-03-11,279;337,00:00 to 00:00,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-03-11,True,False,False
+2021,151,SECTOR-36,139,2021-08-08,,13:30 to 13:30,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-08-08,True,False,False
+2021,154,SECTOR-36,181,2021-09-30,279;337,00:00 to 00:00,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-09-30,True,False,False
+2021,155,SECTOR-36,191,2021-10-14,279,16:00 to 16:00,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-10-14,True,False,False
+2021,156,SECTOR-36,192,2021-10-15,279;427,22:00 to 22:00,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-10-15,True,False,False
+2021,157,SECTOR-36,196,2021-10-19,,00:00 to 00:00,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-10-19,True,False,False
+2021,158,SECTOR-36,204,2021-10-22,279;337,17:45 to 17:45,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-10-22,True,False,False
+2021,159,SECTOR-36,207,2021-10-28,279;337,12:40 to 12:40,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-10-28,True,False,False
+2021,165,SECTOR-39,8,2021-01-09,279;337,20:10 to 20:50,,2.0,Chandigarh Accident Report 2021,annual_report,False,2021-01-09,True,False,False
+2021,172,SECTOR-39,75,2021-03-18,185;279;337,00:00 to 00:00,,2.0,Chandigarh Accident Report 2021,annual_report,False,2021-03-18,True,False,False
+2021,173,SECTOR-39,86,2021-03-28,,13:30 to 13:55,,1.0,Chandigarh Accident Report 2021,annual_report,False,2021-03-28,True,False,False
+2021,178,SECTOR-39,199,2021-07-30,279;337,00:00 to 00:00,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-07-30,True,False,False
+2021,181,SECTOR-39,253,2021-09-24,279;337,09:13 to 12:40,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-09-24,True,False,False
+2021,182,SECTOR-39,262,2021-10-02,279;337,01:40 to 01:46,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-10-02,True,False,False
+2021,185,SECTOR-39,316,2021-12-28,279;337,21:00 to 21:22,,0.0,Chandigarh Accident Report 2021,annual_report,False,2021-12-28,True,False,False
+2021,191,MAULI,156,2021-12-18,279;337,,,,Chandigarh Accident Report 2021,annual_report,False,2021-12-18,True,False,False
+2021,193,I T PARK,63,2021-07-22,279;337,,,,Chandigarh Accident Report 2021,annual_report,False,2021-07-22,True,False,False
+2021,196,I T PARK,94,2021-12-04,,,,,Chandigarh Accident Report 2021,annual_report,False,2021-12-04,True,False,False
+2021,198,MALOYA,35,2021-03-30,279;337,17:40 to 17:41,,,Chandigarh Accident Report 2021,annual_report,False,2021-03-30,True,False,False
+2022,2,CENTRAL SECTOR 17,46,2022-02-28,,00:45 to 01:00,,,Chandigarh Accident Report 2022,annual_report,False,2022-02-28,True,False,False
+2022,12,CENTRAL SECTOR 17,165,2022-11-03,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-11-03,True,False,False
+2022,39,PS INDUSTRIAL AREA,37,2022-02-16,279;337,12:30 to 13:00,,0.0,Chandigarh Accident Report 2022,annual_report,False,2022-02-16,True,False,False
+2022,41,PS INDUSTRIAL AREA,44,2022-03-04,279;337,22:45 to 22:45,,,Chandigarh Accident Report 2022,annual_report,False,2022-03-04,True,False,False
+2022,84,P.S.NORTH,5,2022-01-10,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-01-10,True,False,False
+2022,85,P.S.NORTH,21,2022-02-19,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-02-19,True,False,False
+2022,86,P.S.NORTH,25,2022-02-27,279,,,,Chandigarh Accident Report 2022,annual_report,False,2022-02-27,True,False,False
+2022,92,P.S.NORTH,58,2022-05-23,279;337;185,,,,Chandigarh Accident Report 2022,annual_report,False,2022-05-23,True,False,False
+2022,94,P.S.NORTH,91,2022-09-09,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-09-09,True,False,False
+2022,96,P.S.NORTH,101,2022-09-29,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-09-29,True,False,False
+2022,97,P.S.NORTH,104,2022-10-04,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-10-04,True,False,False
+2022,98,P.S.NORTH,105,2022-10-05,,,,,Chandigarh Accident Report 2022,annual_report,False,2022-10-05,True,False,False
+2022,99,P.S.NORTH,108,2022-11-09,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-11-09,True,False,False
+2022,100,P.S.NORTH,112,2022-12-22,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-12-22,True,False,False
+2022,105,PS,41,2022-04-30,279;323;354;506;509,,,,Chandigarh Accident Report 2022,annual_report,False,2022-04-30,True,False,False
+2022,115,SOUTH SECTOR 34,77,2022-05-06,279;337,13:00 to 21:35,,0.0,Chandigarh Accident Report 2022,annual_report,False,2022-05-06,True,False,False
+2022,116,SOUTH SECTOR 34,95,2022-06-04,,09:00 to 17:30,,0.0,Chandigarh Accident Report 2022,annual_report,False,2022-06-04,True,False,False
+2022,126,SECTOR-31,26,2022-03-01,279,,,,Chandigarh Accident Report 2022,annual_report,False,2022-03-01,True,False,False
+2022,128,SECTOR-31,30,2022-03-15,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-03-15,True,False,False
+2022,129,SECTOR-31,32,2022-03-15,279,,,,Chandigarh Accident Report 2022,annual_report,False,2022-03-15,True,False,False
+2022,137,SECTOR-31,96,2022-06-23,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-06-23,True,False,False
+2022,143,SECTOR-31,142,2022-09-11,279;427,,,,Chandigarh Accident Report 2022,annual_report,False,2022-09-11,True,False,False
+2022,150,SECTOR-31,195,2022-11-24,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-11-24,True,False,False
+2022,161,WEST SECTOR 11,74,2022-07-03,,21:30 to 21:40,,1.0,Chandigarh Accident Report 2022,annual_report,False,2022-07-03,True,False,False
+2022,175,SECTOR-36,22,2022-01-26,279;337,15:15 to 15:15,,0.0,Chandigarh Accident Report 2022,annual_report,False,2022-01-26,True,False,False
+2022,176,SECTOR-36,31,2022-02-11,185;279,19:20 to 19:20,,0.0,Chandigarh Accident Report 2022,annual_report,False,2022-02-11,True,False,False
+2022,181,SECTOR-36,98,2022-05-13,279;337,17:00 to 17:00,,0.0,Chandigarh Accident Report 2022,annual_report,False,2022-05-13,True,False,False
+2022,185,SECTOR-36,133,2022-07-23,279;337,23:50 to 23:50,,0.0,Chandigarh Accident Report 2022,annual_report,False,2022-07-23,True,False,False
+2022,186,SECTOR-36,149,2022-08-16,185;279;337,02:15 to 02:15,,0.0,Chandigarh Accident Report 2022,annual_report,False,2022-08-16,True,False,False
+2022,188,SECTOR-36,244,2022-09-22,279;337,10:30 to 10:30,,0.0,Chandigarh Accident Report 2022,annual_report,False,2022-09-22,True,False,False
+2022,193,SECTOR-36,293,2022-11-04,279;337,19:15 to 19:15,,0.0,Chandigarh Accident Report 2022,annual_report,False,2022-11-04,True,False,False
+2022,203,SECTOR-39,153,2022-09-29,279;337,23:00 to 04:14,,1.0,Chandigarh Accident Report 2022,annual_report,False,2022-09-29,True,False,False
+2022,204,SECTOR-39,160,2022-10-08,279;337,14:10 to 16:10,,1.0,Chandigarh Accident Report 2022,annual_report,False,2022-10-08,True,False,False
+2022,213,MAULI,71,2022-05-27,279;337,,,,Chandigarh Accident Report 2022,annual_report,False,2022-05-27,True,False,False
+2022,215,MAULI,112,2022-09-03,,20:15 to 20:15,,2.0,Chandigarh Accident Report 2022,annual_report,False,2022-09-03,True,False,False
+2022,226,MALOYA,91,2022-07-30,,,,,Chandigarh Accident Report 2022,annual_report,False,2022-07-30,True,False,False
+2023,1,CENTRAL SECTOR 17,4,2023-01-05,279;427,,,,Chandigarh Accident Report 2023,annual_report,False,2023-01-05,True,False,False
+2023,4,CENTRAL SECTOR 17,32,2023-03-12,59,,,,Chandigarh Accident Report 2023,annual_report,False,2023-03-12,True,False,False
+2023,57,P.S.NORTH,4,2023-01-28,279,09:30 to 13:25,,1.0,Chandigarh Accident Report 2023,annual_report,False,2023-01-28,True,False,False
+2023,70,PS,94,2023-11-02,279;337,,,,Chandigarh Accident Report 2023,annual_report,False,2023-11-02,True,False,False
+2023,77,SOUTH SECTOR 34,85,2023-06-02,279;337,,,,Chandigarh Accident Report 2023,annual_report,False,2023-06-02,True,False,False
+2023,78,SOUTH SECTOR 34,113,2023-07-24,279;337,19:20 to 19:40,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-07-24,True,False,False
+2023,89,SECTOR-31,54,2023-04-25,279,,,,Chandigarh Accident Report 2023,annual_report,False,2023-04-25,True,False,False
+2023,92,SECTOR-31,136,2023-08-16,,21:00 to 11:00,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-08-16,True,False,False
+2023,93,SECTOR-31,171,2023-10-12,,16:45 to 18:10,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-10-12,True,False,False
+2023,94,SECTOR-31,173,2023-10-16,279;337,14:08 to 17:18,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-10-16,True,False,False
+2023,95,SECTOR-31,175,2023-10-22,185;279,03:10 to 08:40,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-10-22,True,False,False
+2023,96,SECTOR-31,180,2023-11-14,279,20:00 to 19:25,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-11-14,True,False,False
+2023,97,SECTOR-31,191,2023-11-27,,11:00 to 19:05,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-11-27,True,False,False
+2023,98,SECTOR-31,212,2023-12-30,,13:18 to 19:05,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-12-30,True,False,False
+2023,99,WEST SECTOR 11,3,2023-01-03,279;337,,,,Chandigarh Accident Report 2023,annual_report,False,2023-01-03,True,False,False
+2023,101,WEST SECTOR 11,32,2023-02-20,279,13:45 to 13:45,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-02-20,True,False,False
+2023,113,WEST SECTOR 11,202,2023-11-28,279;337,,,,Chandigarh Accident Report 2023,annual_report,False,2023-11-28,True,False,False
+2023,115,SECTOR-36,61,2023-02-05,279;337,14:00 to 14:00,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-02-05,True,False,False
+2023,116,SECTOR-36,93,2023-04-10,279;337,14:00 to 14:00,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-04-10,True,False,False
+2023,117,SECTOR-36,96,2023-04-18,279;337,02:40 to 02:40,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-04-18,True,False,False
+2023,118,SECTOR-36,101,2023-04-23,279;337,13:30 to 13:33,,1.0,Chandigarh Accident Report 2023,annual_report,False,2023-04-23,True,False,False
+2023,120,SECTOR-36,258,2023-08-18,279;337,07:35 to 07:35,,1.0,Chandigarh Accident Report 2023,annual_report,False,2023-08-18,True,False,False
+2023,122,SECTOR-36,267,2023-08-23,279;337,09:00 to 09:00,,1.0,Chandigarh Accident Report 2023,annual_report,False,2023-08-23,True,False,False
+2023,123,SECTOR-36,275,2023-08-30,,00:00 to 00:00,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-08-30,True,False,False
+2023,125,SECTOR-36,387,2023-10-27,279;337,23:30 to 23:30,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-10-27,True,False,False
+2023,126,SECTOR-36,403,2023-11-04,,21:25 to 21:25,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-11-04,True,False,False
+2023,127,SECTOR-36,439,2023-11-27,279;337,09:00 to 09:00,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-11-27,True,False,False
+2023,128,SECTOR-36,448,2023-12-07,279,16:15 to 16:15,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-12-07,True,False,False
+2023,129,SECTOR-36,449,2023-12-11,279;337,14:00 to 14:00,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-12-11,True,False,False
+2023,130,SECTOR-36,473,2023-12-24,279;337,00:00 to 00:00,,1.0,Chandigarh Accident Report 2023,annual_report,False,2023-12-24,True,False,False
+2023,131,SECTOR-36,481,2023-12-27,279;337,11:40 to 11:40,,1.0,Chandigarh Accident Report 2023,annual_report,False,2023-12-27,True,False,False
+2023,133,SECTOR-39,33,2023-03-12,,00:00 to 03:01,,2.0,Chandigarh Accident Report 2023,annual_report,False,2023-03-12,True,False,False
+2023,134,SECTOR-39,46,2023-03-25,279;337,00:00 to 16:30,,1.0,Chandigarh Accident Report 2023,annual_report,False,2023-03-25,True,False,False
+2023,136,SECTOR-39,84,2023-05-13,,14:30 to 15:00,,1.0,Chandigarh Accident Report 2023,annual_report,False,2023-05-13,True,False,False
+2023,141,SECTOR-39,147,2023-08-26,279;337,00:00 to 00:00,,0.0,Chandigarh Accident Report 2023,annual_report,False,2023-08-26,True,False,False
+2023,146,SECTOR-39,184,2023-11-08,279;337,20:00 to 21:50,,2.0,Chandigarh Accident Report 2023,annual_report,False,2023-11-08,True,False,False
+2023,151,SARANGPUR,95,2023-09-23,279;337,,,,Chandigarh Accident Report 2023,annual_report,False,2023-09-23,True,False,False
+2023,160,I T PARK,11,2023-03-07,279;337,,,,Chandigarh Accident Report 2023,annual_report,False,2023-03-07,True,False,False
+2024,1,CENTRAL SECTOR 17,20,2024-02-20,279;337,,,,Chandigarh Accident Report 2024,annual_report,False,2024-02-20,True,False,False
+2024,4,CENTRAL SECTOR 17,124,2024-07-05,125,,,,Chandigarh Accident Report 2024,annual_report,False,2024-07-05,True,False,False
+2024,7,CENTRAL SECTOR 17,200,2024-11-18,125,,,,Chandigarh Accident Report 2024,annual_report,False,2024-11-18,True,False,False
+2024,50,MANI MAJRA,85,2024-06-03,279;337;427,05:00 to 05:40,,10.0,Chandigarh Accident Report 2024,annual_report,False,2024-06-03,True,False,False
+2024,52,MANI MAJRA,104,2024-07-05,125,,,,Chandigarh Accident Report 2024,annual_report,False,2024-07-05,True,False,False
+2024,75,PS,71,2024-09-03,125;281,02:00 to 02:20,,4.0,Chandigarh Accident Report 2024,annual_report,False,2024-09-03,True,False,False
+2024,83,SOUTH SECTOR 34,178,2024-11-19,125,,,,Chandigarh Accident Report 2024,annual_report,False,2024-11-19,True,False,False
+2024,84,SOUTH SECTOR 34,200,2024-12-16,125,,,,Chandigarh Accident Report 2024,annual_report,False,2024-12-16,True,False,False
+2024,90,SECTOR-31,84,2024-04-29,279;337,02:00 to 02:15,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-04-29,True,False,False
+2024,91,SECTOR-31,87,2024-05-06,279;333;337;338;353,18:35 to 22:00,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-05-06,True,False,False
+2024,93,SECTOR-31,156,2024-08-14,125,04:15 to 15:15,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-08-14,True,False,False
+2024,95,SECTOR-31,195,2024-10-03,125,19:00 to 02:30,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-10-03,True,False,False
+2024,96,SECTOR-31,211,2024-10-18,125,10:30 to 10:30,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-10-18,True,False,False
+2024,97,SECTOR-31,241,2024-11-29,125,22:30 to 22:30,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-11-29,True,False,False
+2024,98,SECTOR-31,242,2024-12-03,125,22:00 to 22:00,,1.0,Chandigarh Accident Report 2024,annual_report,False,2024-12-03,True,False,False
+2024,100,WEST SECTOR 11,46,2024-04-03,,17:30 to 23:50,,1.0,Chandigarh Accident Report 2024,annual_report,False,2024-04-03,True,False,False
+2024,104,WEST SECTOR 11,67,2024-05-23,279;337,08:30 to 09:45,,2.0,Chandigarh Accident Report 2024,annual_report,False,2024-05-23,True,False,False
+2024,111,SECTOR-36,43,2024-03-07,,21:00 to 21:00,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-03-07,True,False,False
+2024,118,SECTOR-36,227,2024-10-28,125,13:15 to 13:15,,1.0,Chandigarh Accident Report 2024,annual_report,False,2024-10-28,True,False,False
+2024,119,SECTOR-36,235,2024-11-06,106;125(a);281,10:45 to 10:45,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-11-06,True,False,False
+2024,120,SECTOR-36,236,2024-11-06,125,09:15 to 09:15,,1.0,Chandigarh Accident Report 2024,annual_report,False,2024-11-06,True,False,False
+2024,123,SECTOR-39,9,2024-01-09,279,23:15 to 23:25,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-01-09,True,False,False
+2024,126,SECTOR-39,72,2024-04-25,279,00:00 to 00:00,,1.0,Chandigarh Accident Report 2024,annual_report,False,2024-04-25,True,False,False
+2024,138,SARANGPUR,72,2024-10-28,106,,,,Chandigarh Accident Report 2024,annual_report,False,2024-10-28,True,False,False
+2024,139,SARANGPUR,77,2024-11-16,106;281,,,,Chandigarh Accident Report 2024,annual_report,False,2024-11-16,True,False,False
+2024,141,MAULI,38,2024-04-06,279;304,19:51 to 19:51,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-04-06,True,False,False
+2024,142,MAULI,61,2024-06-29,279;337,,,,Chandigarh Accident Report 2024,annual_report,False,2024-06-29,True,False,False
+2024,145,MAULI,92,2024-11-01,125,17:30 to 19:00,,5.0,Chandigarh Accident Report 2024,annual_report,False,2024-11-01,True,False,False
+2024,147,I T PARK,13,2024-03-15,279;336,19:15 to 19:25,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-03-15,True,False,False
+2024,149,I T PARK,44,2024-07-03,279;337,,,,Chandigarh Accident Report 2024,annual_report,False,2024-07-03,True,False,False
+2024,150,I T PARK,45,2024-07-08,,,,,Chandigarh Accident Report 2024,annual_report,False,2024-07-08,True,False,False
+2024,167,SECTOR 49,59,2024-08-12,11;281;325,23:38 to 23:38,,0.0,Chandigarh Accident Report 2024,annual_report,False,2024-08-12,True,False,False
+2025,3,CENTRAL SECTOR 17,109,2025-07-13,106;281,,,,Chandigarh Accident Report 2025,annual_report,False,2025-07-13,True,False,False
+2025,4,CENTRAL SECTOR 17,124,2025-08-08,125,,,,Chandigarh Accident Report 2025,annual_report,False,2025-08-08,True,False,False
+2025,6,CENTRAL SECTOR 17,159,2025-11-15,106;281,09:00 to 09:32,,1.0,Chandigarh Accident Report 2025,annual_report,False,2025-11-15,True,False,False
+2025,11,EAST SECTOR 26,31,2025-03-06,125,23:00 to 23:00,,1.0,Chandigarh Accident Report 2025,annual_report,False,2025-03-06,True,False,False
+2025,40,MANI MAJRA,70,2025-08-25,125,12:37 to 12:38,,4.0,Chandigarh Accident Report 2025,annual_report,False,2025-08-25,True,False,False
+2025,45,P.S.NORTH,30,2025-04-12,125,13:45 to 15:30,,1.0,Chandigarh Accident Report 2025,annual_report,False,2025-04-12,True,False,False
+2025,61,SOUTH SECTOR 34,33,2025-03-02,125;281,,,,Chandigarh Accident Report 2025,annual_report,False,2025-03-02,True,False,False
+2025,69,SOUTH SECTOR 34,160,2025-10-07,125,,,,Chandigarh Accident Report 2025,annual_report,False,2025-10-07,True,False,False
+2025,72,SOUTH SECTOR 34,165,2025-10-19,125;281,,,,Chandigarh Accident Report 2025,annual_report,False,2025-10-19,True,False,False
+2025,76,SECTOR-31,4,2025-01-03,125;281,01:24 to 06:10,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-01-03,True,False,False
+2025,83,SECTOR-31,141,2025-07-25,125,17:00 to 23:55,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-07-25,True,False,False
+2025,84,SECTOR-31,158,2025-08-06,,19:15 to 23:20,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-08-06,True,False,False
+2025,85,SECTOR-31,183,2025-09-15,106;125(a);281,03:25 to 09:40,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-09-15,True,False,False
+2025,86,SECTOR-31,192,2025-10-08,125,09:15 to 14:55,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-10-08,True,False,False
+2025,87,SECTOR-31,197,2025-10-19,106,04:35 to 12:25,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-10-19,True,False,False
+2025,88,SECTOR-31,200,2025-10-25,106,12:15 to 20:55,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-10-25,True,False,False
+2025,89,SECTOR-31,201,2025-10-25,125,07:30 to 20:30,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-10-25,True,False,False
+2025,90,SECTOR-31,218,2025-11-18,106,14:50 to 14:50,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-11-18,True,False,False
+2025,92,SECTOR-31,238,2025-12-21,106,18:00 to 21:50,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-12-21,True,False,False
+2025,93,SECTOR-31,239,2025-12-24,106,10:15 to 14:40,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-12-24,True,False,False
+2025,119,SECTOR-36,24,2025-02-08,125,10:23 to 10:23,,4.0,Chandigarh Accident Report 2025,annual_report,False,2025-02-08,True,False,False
+2025,128,SECTOR-36,128,2025-06-01,106;125(a);281,17:30 to 17:30,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-06-01,True,False,False
+2025,129,SECTOR-36,130,2025-06-06,125,22:25 to 22:25,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-06-06,True,False,False
+2025,134,SECTOR-36,192,2025-09-19,125,13:40 to 13:40,,2.0,Chandigarh Accident Report 2025,annual_report,False,2025-09-19,True,False,False
+2025,172,I T PARK,31,2025-04-14,125;281,09:50 to 10:00,,1.0,Chandigarh Accident Report 2025,annual_report,False,2025-04-14,True,False,False
+2025,181,MALOYA,132,2025-11-06,125;281,07:30 to 07:53,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-11-06,True,False,False
+2025,186,SECTOR 49,35,2025-06-20,125,20:15 to 20:30,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-06-20,True,False,False
+2025,190,SECTOR 49,58,2025-08-28,106,10:00 to 10:00,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-08-28,True,False,False
+2025,191,SECTOR 49,73,2025-11-03,125,07:50 to 07:50,,0.0,Chandigarh Accident Report 2025,annual_report,False,2025-11-03,True,False,False
+2026,4,CENTRAL SECTOR 17,150,2026-10-25,125,04:00 to 04:40,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-10-25,True,False,False
+2026,16,EAST SECTOR 26,131,2026-11-05,125,13:00 to 13:30,,1.0,Chandigarh Accident Report 2026,partial_year,False,2026-11-05,True,False,False
+2026,22,PS INDUSTRIAL AREA,45,2026-04-28,106,22:30 to 19:26,,,Chandigarh Accident Report 2026,partial_year,False,2026-04-28,True,False,False
+2026,25,PS INDUSTRIAL AREA,59,2026-06-09,125,00:48 to 00:48,,1.0,Chandigarh Accident Report 2026,partial_year,False,2026-06-09,True,False,False
+2026,32,MANI MAJRA,6,2026-01-16,125,21:30 to 21:30,,5.0,Chandigarh Accident Report 2026,partial_year,False,2026-01-16,True,False,False
+2026,33,MANI MAJRA,30,2026-02-13,125,22:15 to 22:15,,1.0,Chandigarh Accident Report 2026,partial_year,False,2026-02-13,True,False,False
+2026,35,MANI MAJRA,45,2026-04-23,125,17:15 to 17:15,,1.0,Chandigarh Accident Report 2026,partial_year,False,2026-04-23,True,False,False
+2026,42,P.S.NORTH,30,2026-04-14,125,12:10 to 12:45,,3.0,Chandigarh Accident Report 2026,partial_year,False,2026-04-14,True,False,False
+2026,43,P.S.NORTH,31,2026-04-19,106,10:12 to 11:00,,2.0,Chandigarh Accident Report 2026,partial_year,False,2026-04-19,True,False,False
+2026,45,P.S.NORTH,55,2026-06-01,125,15:48 to 15:48,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-06-01,True,False,False
+2026,48,P.S.NORTH,104,2026-09-03,125,,,,Chandigarh Accident Report 2026,partial_year,False,2026-09-03,True,False,False
+2026,49,P.S.NORTH,107,2026-09-16,106;281,03:15 to 03:15,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-09-16,True,False,False
+2026,51,PS,36,2026-06-20,125,08:40 to 08:59,,2.0,Chandigarh Accident Report 2026,partial_year,False,2026-06-20,True,False,False
+2026,56,SOUTH SECTOR 34,25,2026-02-15,125,00:05 to 00:30,,3.0,Chandigarh Accident Report 2026,partial_year,False,2026-02-15,True,False,False
+2026,62,SOUTH SECTOR 34,49,2026-04-05,125,00:00 to 00:00,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-04-05,True,False,False
+2026,65,SOUTH SECTOR 34,78,2026-06-02,125,,,,Chandigarh Accident Report 2026,partial_year,False,2026-06-02,True,False,False
+2026,70,SOUTH SECTOR 34,146,2026-09-19,125,04:00 to 04:30,,2.0,Chandigarh Accident Report 2026,partial_year,False,2026-09-19,True,False,False
+2026,75,SECTOR-31,15,2026-01-28,106,12:00 to 00:15,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-01-28,True,False,False
+2026,76,SECTOR-31,20,2026-02-02,125,14:20 to 22:30,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-02-02,True,False,False
+2026,77,SECTOR-31,26,2026-02-09,106,02:55 to 06:52,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-02-09,True,False,False
+2026,78,SECTOR-31,65,2026-04-16,125,06:50 to 10:45,,1.0,Chandigarh Accident Report 2026,partial_year,False,2026-04-16,True,False,False
+2026,80,SECTOR-31,70,2026-04-30,106,23:14 to 04:30,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-04-30,True,False,False
+2026,81,SECTOR-31,72,2026-04-30,125,20:20 to 16:20,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-04-30,True,False,False
+2026,83,SECTOR-31,76,2026-05-08,125,12:00 to 22:06,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-05-08,True,False,False
+2026,84,SECTOR-31,85,2026-05-27,125,13:20 to 21:50,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-05-27,True,False,False
+2026,87,SECTOR-31,110,2026-07-17,125,06:30 to 22:42,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-07-17,True,False,False
+2026,88,SECTOR-31,113,2026-07-20,106,06:40 to 17:44,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-07-20,True,False,False
+2026,89,SECTOR-31,130,2026-08-16,125,19:30 to 21:45,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-08-16,True,False,False
+2026,91,SECTOR-31,149,2026-09-08,125,08:15 to 00:05,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-09-08,True,False,False
+2026,92,SECTOR-31,152,2026-09-09,125,21:00 to 02:50,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-09-09,True,False,False
+2026,93,SECTOR-31,183,2026-10-06,125,15:28 to 00:45,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-10-06,True,False,False
+2026,109,SECTOR-36,6,2026-01-13,106;125(a);281,02:20 to 02:50,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-01-13,True,False,False
+2026,112,SECTOR-36,58,2026-04-19,125,08:05 to 08:05,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-04-19,True,False,False
+2026,117,SECTOR-36,151,2026-09-10,125,23:00 to 23:00,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-09-10,True,False,False
+2026,128,SECTOR-39,60,2026-04-25,125,21:15 to 22:35,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-04-25,True,False,False
+2026,138,SARANGPUR,83,2026-09-29,125,22:00 to 22:05,,1.0,Chandigarh Accident Report 2026,partial_year,False,2026-09-29,True,False,False
+2026,156,SECTOR 49,18,2026-03-06,125,20:30 to 20:30,,2.0,Chandigarh Accident Report 2026,partial_year,False,2026-03-06,True,False,False
+2026,157,SECTOR 49,32,2026-04-18,125,14:30 to 14:30,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-04-18,True,False,False
+2026,158,SECTOR 49,42,2026-07-27,125,19:25 to 19:30,,0.0,Chandigarh Accident Report 2026,partial_year,False,2026-07-27,True,False,False

@@ -1,0 +1,64 @@
+
+/* FemNexus Midnight Navy – visual-only global theme */
+:root{
+ --fn-bg:#071827;--fn-bg2:#0b2235;--fn-panel:#102b40;--fn-panel2:#15364c;
+ --fn-text:#f4f1e8;--fn-muted:#c0ccd5;--fn-teal:#19a99e;--fn-gold:#f4c95d;
+ --fn-border:rgba(210,228,238,.18);
+}
+html,body{background:#071827!important;color:var(--fn-text)!important}
+body{background:linear-gradient(145deg,#061522 0%,#0a2033 55%,#0b2638 100%) fixed!important}
+body>*{color:var(--fn-text)}
+.topbar,.emergency-header,.ml-topbar,.feedback-topbar{
+ background:#071827!important;color:var(--fn-text)!important;border-color:var(--fn-border)!important
+}
+.brand,.brand small,.topbar nav a,.emergency-brand,.emergency-nav a,.ml-brand,.ml-brand small,.ml-topbar nav a{
+ color:var(--fn-text)!important
+}
+.topbar nav a:hover,.emergency-nav a:hover,.ml-topbar nav a:hover{color:var(--fn-gold)!important}
+.hero,.auth-wrap,.feedback-page,.website-review-page,.website-review-body{
+ background:linear-gradient(145deg,#071827 0%,#0b2235 58%,#0d293d 100%)!important;color:var(--fn-text)!important
+}
+.hero h1,.hero h2,.hero h3,.section h1,.section h2,.section h3,
+.auth-card h1,.emergency-hero h1,.emergency-services h2,.nearby-facilities h2,
+.emergency-note h2,.feedback-form-card h2,.review-hero h1,.review-card h2,
+.ml-hero h1,.ml-hero h2,.panel h2{color:#fff8e9!important}
+.hero h1 span,.eyebrow,.emergency-eyebrow{color:#4bd0c2!important}
+.hero-sub,.trust-note,.muted,.section-description,.nearby-facilities>p,
+.emergency-hero>p:not(.emergency-eyebrow),.emergency-hero small,
+.auth-sub,.auth-bottom,.auth-card label small,.feedback-form-card .lead,
+.ml-hero p:not(.eyebrow),.small-note,.ml-footer{color:var(--fn-muted)!important}
+.hero-panel,.card,.stat-card,.form-card,.route-option,.route-results,
+.auth-card,.account-details,.emergency-hero,.emergency-card,.emergency-note,
+.feedback-intro,.feedback-form-card,.review-card,.review-hero,.website-review-form,
+.ml-wrap .stat,.ml-wrap .panel,.ml-wrap .service-pill,.result-box,
+.reports-card,.area-info-panel,.infrastructure-assessment,.fn-navigation-panel,
+.location-suggestions,.account-dropdown,.account-menu{
+ background:#102b40!important;color:var(--fn-text)!important;border:1px solid var(--fn-border)!important;
+ box-shadow:0 14px 38px rgba(0,0,0,.24)!important
+}
+.auth-card label,.feedback-form-card label,.review-text-label,
+.emergency-card h3,.emergency-card p,.emergency-number-note,
+.stat strong,.stat span,.panel,.panel h2,.panel p,.panel label,
+.route-option,.card p,.card h2,.card h3,.form-card label{color:var(--fn-text)!important}
+.auth-card input,.feedback-form-card input,.feedback-form-card select,
+.feedback-form-card textarea,.website-review-form input,.website-review-form textarea,
+.form-card input,.form-card select,.form-card textarea{
+ background:#081d2e!important;color:#fff8e9!important;border:1px solid #476174!important
+}
+input::placeholder,textarea::placeholder{color:#aabac6!important;opacity:1}
+.account-dropdown a,.account-dropdown button,.account-logout{color:#fff8e9!important}
+.account-dropdown a:hover,.account-dropdown button:hover{background:#1b4055!important;color:var(--fn-gold)!important}
+.btn.primary,.auth-submit,.feedback-submit,.review-submit,.service-button,.emergency-card-primary{
+ background:#159f96!important;color:#fff!important;border-color:transparent!important
+}
+.btn.secondary,.service-secondary-link{background:#18384e!important;color:#fff8e9!important;border:1px solid #557084!important}
+.topbar nav .emergency,.call-112,.sos-button,.emergency{background:#b92332!important;color:#fff!important}
+footer,.emergency-footer{background:#071827!important;color:var(--fn-muted)!important}
+table,th,td{color:var(--fn-text)!important;border-color:var(--fn-border)!important}
+th{background:#18384e!important}
+tr:nth-child(even){background:rgba(255,255,255,.035)!important}
+a{ text-underline-offset:3px }
+@media(max-width:760px){
+ .hero{background:linear-gradient(145deg,#071827,#0b2235)!important}
+ .topbar nav{background:#071827!important}
+}
